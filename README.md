@@ -108,7 +108,7 @@ Finlens는 **구조화된 공시 필드로 후보를 좁히고, 검색한 원문
 |---|---|---|
 | NF2001 | 응답 시간 | 연결 준비와 질문 처리를 구분. 5질문 평균 A 11.31초 / B 2.10초 / C 2.31초. C는 준비된 문서 캐시 사용이므로 RAG의 속도 개선 효과로 해석하지 않음 |
 | NF2002 | 수집 캐시 | 반복 질의 실측에서 계획·선별·본문 수집·임베딩 쓰기 모두 0회. 같은 상품 색인도 추가 임베딩 0 |
-| NF2003 | API 키 관리 | `.env` 사용, `.env.example` 제공, 제출 대상의 실제 인증값 검사 결과 노출 0 |
+| NF2003 | API 키 관리 | 실행 환경의 `.env` 사용·Git 제외, 제출 대상의 실제 인증값 검사 결과 노출 0 |
 | NF2004 | 내부 정보 비노출 | 원본 예외·전체 프롬프트·인증 URL 파라미터를 화면/응답 기록에서 제외. 오류 주입 테스트 |
 | NF2005 | 모듈 분리 | 수집·색인·검색어·선별·본문 수집·검색·생성·UI·평가를 분리 |
 | NF2006 | 외부 API 예절 | 타임아웃·재시도·호출 간격·User-Agent, 공식 도메인과 robots 확인. 네이버 실호출은 미검증 |
@@ -446,8 +446,7 @@ rag-domain-service/
 ├── data/                           # 서비스·동결평가 공시 스냅샷
 ├── docs/                           # 상세 산출물·캡처·실측 JSON/로그
 ├── rag_config.toml
-├── requirements.txt
-└── .env.example
+└── requirements.txt
 ```
 
 [수집 스크립트](fss_collection.py), [색인 스크립트](index_products.py), [그래프](official_rag.py), [테스트](tests/), [평가 정의](evaluation/)를 함께 제공합니다. 초기 학습용 문서 준비 화면 모듈은 참조 코드로 남아 있으며 실서비스 문서 처리는 `official_rag.py` 내부에서 이어집니다.
@@ -464,10 +463,19 @@ Python 3.12 기준으로 프로젝트 폴더에서 실행합니다.
 ```bash
 python -m venv .venv
 ./.venv/Scripts/python.exe -m pip install -r requirements.txt
-cp .env.example .env
 ```
 
-`.env`에 본인의 `FSS_API_KEY`, `GMS_KEY`를 설정합니다. 답변 모델 기본값은 `gpt-5.4-nano`, 임베딩은 `text-embedding-3-small`입니다. 네이버는 `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`을 모두 넣는 선택 설정입니다. 모델·임베딩 호출은 API 사용량을 소비합니다.
+프로젝트 루트에 `.env` 파일을 **직접 생성**하고 다음 항목을 설정합니다. 아래 표에는 변수 이름과 용도만 기록했으며 실제 인증값은 포함하지 않습니다. `.env`는 Git에서 제외합니다.
+
+| 변수 | 구분 | 설정 내용 |
+|---|---|---|
+| `FSS_API_KEY` | 새 상품 수집 시 필수 | 본인이 발급받은 금융감독원 API 인증키 |
+| `GMS_KEY` | 임베딩·답변 생성 시 필수 | 본인이 발급받은 GMS 인증키 |
+| `EMBEDDING_MODEL` | 색인·검색 시 필수 | 현재 색인과 같은 `text-embedding-3-small` |
+| `CHAT_MODEL` | 답변 모델 | 현재 검증 모델 `gpt-5.4-nano` |
+| `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | 선택 | 네이버 웹문서 검색을 추가할 때만 함께 설정 |
+
+모델·임베딩 호출은 API 사용량을 소비합니다. 기존 공시 JSON으로 색인만 재현하는 경우 금융감독원 API를 다시 호출하지 않습니다.
 
 ### 9.2 데이터 준비와 색인
 

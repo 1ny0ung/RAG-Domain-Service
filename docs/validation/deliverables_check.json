@@ -1,0 +1,54 @@
+{
+  "review_basis": "요구사항 명세 6장 산출물 항목",
+  "documents": {
+    "requirements": {
+      "path": "docs/REQUIREMENTS.md",
+      "exists": true,
+      "domain_and_item_count": true,
+      "mandatory_requirements": true,
+      "advanced_requirements": true
+    },
+    "pipeline_design": {
+      "path": "docs/ARCHITECTURE.md",
+      "exists": true,
+      "two_collections_and_metadata": true,
+      "prompts_and_output_formats": true,
+      "flow_settings_and_decisions": true
+    },
+    "validation": {
+      "path": "docs/VALIDATION.md",
+      "exists": true,
+      "screens_and_test_results": true,
+      "self_peer_and_submission_checklists": true,
+      "advanced_comparison": true
+    },
+    "readme": {
+      "path": "README.md",
+      "exists": true,
+      "overview_run_prepare_sources_advanced": true,
+      "manual_env_creation": true,
+      "removed_deleted_file_references": true,
+      "embedded_screenshots": 4
+    }
+  },
+  "all_four_documents_tracked": true,
+  "local_links_checked": 50,
+  "broken_local_links": [],
+  "environment_status": {
+    "env_file_present": true,
+    "runtime_reads_actual_env": true,
+    "gms_configured": true,
+    "embedding_model_configured": true,
+    "fss_configured": true,
+    "tracked_environment_files": 0
+  },
+  "incomplete_human_evidence": [
+    "교육장 공식 셀프 체크 양식과 대조",
+    "실제 교육생 상호 점검 결과"
+  ],
+  "verification_scope_limits": [
+    "공식 PDF 1개 상품·2개 문서",
+    "네이버 실제 통신 미검증"
+  ],
+  "paid_api_calls": 0
+}
