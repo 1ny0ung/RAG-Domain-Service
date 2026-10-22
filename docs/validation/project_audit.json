@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "products": 435,
+  "companies": 97,
+  "rate_options": 2816,
+  "product_meta_count": 435,
+  "product_docs_count": 12,
+  "official_document_count": 2,
+  "official_product_coverage": 1,
+  "active_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+  "frozen_sha256": "ca9725272ad0ed41c782a209d6649be934bf8ea19adfb04cbb34ce2d76a5138b",
+  "credential_leaks": [],
+  "paid_api_calls": 0
+}

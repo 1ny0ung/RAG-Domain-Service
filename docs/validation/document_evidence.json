@@ -1,0 +1,156 @@
+{
+  "origin": "docs/validation/answers/results.json / A03 / official_rag",
+  "question": "카카오뱅크 정기예금을 중도해지하면 금리쿠폰의 우대금리도 받을 수 있어?",
+  "query_plan": {
+    "prompt_version": "document-queries-v1",
+    "product_id": "deposit:0015130:10-01-20-388-0002",
+    "bank_name": "주식회사 카카오뱅크",
+    "product_name": "카카오뱅크 정기예금",
+    "question": "카카오뱅크 정기예금을 중도해지하면 금리쿠폰의 우대금리도 받을 수 있어?",
+    "queries": [
+      {
+        "purpose": "product",
+        "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 상품설명서"
+      },
+      {
+        "purpose": "question",
+        "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 상품설명서 중도해지"
+      },
+      {
+        "purpose": "question",
+        "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 중도해지 시 금리쿠폰 우대금리 적용 여부"
+      },
+      {
+        "purpose": "question",
+        "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 약관 중도해지 이율(중도해지 금리) 및 우대조건 처리"
+      }
+    ]
+  },
+  "candidate_search": {
+    "provider": "registered_catalog",
+    "queries": [
+      "주식회사 카카오뱅크 카카오뱅크 정기예금 상품설명서",
+      "주식회사 카카오뱅크 카카오뱅크 정기예금 상품설명서 중도해지",
+      "주식회사 카카오뱅크 카카오뱅크 정기예금 중도해지 시 금리쿠폰 우대금리 적용 여부",
+      "주식회사 카카오뱅크 카카오뱅크 정기예금 약관 중도해지 이율(중도해지 금리) 및 우대조건 처리"
+    ],
+    "cache_hit": false,
+    "live_search_performed": false,
+    "warnings": [],
+    "candidate_count": 5
+  },
+  "candidate_count": 5,
+  "selected_count": 2,
+  "decisions": [
+    {
+      "candidate_id": "C01",
+      "title": "카카오뱅크 정기예금 상품설명서",
+      "url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+      "snippet": "정기예금의 상품설명서. 중도해지금리 표, 금리쿠폰, 긴급출금과 만기 처리 조항을 포함함.",
+      "version_note": "2026.09.23 기준 문서. 현재 적용 여부는 가입 시점 조건과 함께 확인.",
+      "document_date": "2026-09-23",
+      "is_official": true,
+      "required_product_document": true,
+      "llm_selected": true,
+      "selected": true,
+      "selection_rule": "required_product_document",
+      "reason": "선택 상품(카카오뱅크 정기예금)의 공식 상품설명서로, 중도해지 시 금리쿠폰/우대금리 적용 및 중도해지금리, 만기 처리 조항 등 질문과 직접 관련된 근거를 확인할 수 있음(필수 문서: required_product_document=true)."
+    },
+    {
+      "candidate_id": "C02",
+      "title": "카카오뱅크 정기예금 특약",
+      "url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+      "snippet": "동일 상품의 특약. 금리 적용, 금리쿠폰, 긴급출금, 중도해지와 만기 후 금리의 적용 기준을 다룸.",
+      "version_note": "2026.09.23 시행 문서. 세부 금리 숫자는 가입 당시 고시 기준 확인.",
+      "document_date": "2026-09-23",
+      "is_official": true,
+      "required_product_document": true,
+      "llm_selected": true,
+      "selected": true,
+      "selection_rule": "required_product_document",
+      "reason": "선택 상품의 공식 특약으로, 금리 적용·금리쿠폰·중도해지 및 만기 후 금리 적용 기준을 다루어 ‘중도해지 시 금리쿠폰의 우대금리도 받을 수 있는지’ 여부 판단에 필요(필수 문서: required_product_document=true)."
+    },
+    {
+      "candidate_id": "C03",
+      "title": "카카오뱅크 자유적금 공식 상품 안내",
+      "url": "https://www.kakaobank.com/products/savings",
+      "snippet": "자유적금의 자동이체 우대, 금리와 중도해지 안내. 정기예금과는 다른 상품.",
+      "version_note": "개정 시점 미확인",
+      "document_date": "미확인",
+      "is_official": true,
+      "required_product_document": false,
+      "llm_selected": false,
+      "selected": false,
+      "selection_rule": "prompt2",
+      "reason": "‘자유적금’ 안내 문서로 정기예금과 다른 상품이며, 질문의 대상(카카오뱅크 정기예금) 약관·조건을 확인하기 어려워 제외."
+    },
+    {
+      "candidate_id": "C05",
+      "title": "의외로 헷갈리는 사람이 많아요! 예금과 적금 - 카카오뱅크 공식 블로그",
+      "url": "https://blog.kakaobank.com/posts/life-time-deposit-savings",
+      "snippet": "예금과 적금의 개념, 입출금 방식, 이자 산정 구조를 설명하는 일반 금융교육 글. 특정 정기예금의 중도해지 약관은 아님.",
+      "version_note": "개정 시점 미확인",
+      "document_date": "미확인",
+      "is_official": true,
+      "required_product_document": false,
+      "llm_selected": false,
+      "selected": false,
+      "selection_rule": "prompt2",
+      "reason": "정기예금/적금의 일반 개념 설명(교육성 글)로, 특정 정기예금의 중도해지 및 금리쿠폰 우대 적용 조항을 제공하지 않아 제외."
+    },
+    {
+      "candidate_id": "C04",
+      "title": "제주은행, 선이자 지급식 스마일드림 정기예금 출시",
+      "url": "https://www.ceoscoredaily.com/page/view/2023121214180350342",
+      "snippet": "제주은행 스마일드림 정기예금을 소개하는 출시 기사. 선택한 은행과 상품이 모두 다름.",
+      "version_note": "2023년 출시 기사.",
+      "document_date": "미확인",
+      "is_official": false,
+      "required_product_document": false,
+      "llm_selected": false,
+      "selected": false,
+      "selection_rule": "outside_official_sources",
+      "reason": "제주은행 정기예금 관련 출시 기사로 선택 상품(카카오뱅크 정기예금)과 은행/상품이 달라 관련성 낮고 비공식 자료이므로 제외."
+    }
+  ],
+  "indexed_documents": [
+    {
+      "title": "카카오뱅크 정기예금 상품설명서",
+      "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+      "page_count": 5,
+      "chunk_count": 8,
+      "body_cache_hit": true,
+      "document_date": "2026-09-23",
+      "collected_at": "2026-10-22T12:17:05+09:00"
+    },
+    {
+      "title": "카카오뱅크 정기예금 특약",
+      "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+      "page_count": 2,
+      "chunk_count": 4,
+      "body_cache_hit": true,
+      "document_date": "2026-09-23",
+      "collected_at": "2026-10-22T12:17:05+09:00"
+    }
+  ],
+  "required_documents_completed": true,
+  "body_collection_completed": true,
+  "indexing_completed": true,
+  "query_cache_hit": true,
+  "source_mode": "registered_catalog",
+  "live_search_performed": false,
+  "chunk_ids": [
+    "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:0",
+    "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:1",
+    "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:2:0",
+    "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:3:0",
+    "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:4:0",
+    "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:5:0",
+    "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:5:1",
+    "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:5:2",
+    "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:1:0",
+    "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:1:1",
+    "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:2:0",
+    "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:2:1"
+  ]
+}

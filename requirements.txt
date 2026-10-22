@@ -1,0 +1,22 @@
+# -*- coding: utf-8 -*-
+# 금융 도메인 RAG 서비스 의존성
+#
+#     pip install -r requirements.txt
+#
+# 1~7단계 (Streamlit)
+streamlit==1.62.0
+
+# 0단계 · 5단계부터 — LLM 호출
+langchain-openai==1.4.3
+langchain-core==1.6.0        # 프로젝트 requirements와 같은 버전으로 고정 (오후에 다시 설치할 때 버전이 바뀌지 않게)
+python-dotenv==1.2.3
+
+# 8단계 — 위키백과 API 샘플
+requests==2.34.2
+
+langchain-chroma==1.1.0
+chromadb==1.5.9
+
+langgraph==1.2.10
+# 공식 상품설명서·특약 PDF 본문 추출
+pypdf==6.10.0

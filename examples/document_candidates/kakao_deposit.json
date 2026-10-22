@@ -1,0 +1,57 @@
+{
+  "source_mode": "registered_official_pdf_catalog",
+  "description": "검증한 공식 다운로드 PDF와 선별 후보를 등록한 출처 목록. 웹 전체 검색 API 결과가 아님.",
+  "captured_at": "2026-10-22T11:21:33+09:00",
+  "product_id": "deposit:0015130:10-01-20-388-0002",
+  "example_question": "카카오뱅크 정기예금의 중도해지 이율은 어떻게 정해져?",
+  "searched_queries": [
+    "카카오뱅크 정기예금 상품설명서",
+    "카카오뱅크 정기예금 중도해지 이율"
+  ],
+  "official_domains": [
+    "kakaobank.com",
+    "og.kakaobank.io"
+  ],
+  "required_product_document_ids": [
+    "C01",
+    "C02"
+  ],
+  "usage_note": "공식 다운로드 문서의 원출처·문서 기준일·수집일을 기록하고 로컬 학습용으로 보관. 재배포 이용허락 범위는 별도 확인 필요.",
+  "candidates": [
+    {
+      "candidate_id": "C01",
+      "title": "카카오뱅크 정기예금 상품설명서",
+      "url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+      "snippet": "정기예금의 상품설명서. 중도해지금리 표, 금리쿠폰, 긴급출금과 만기 처리 조항을 포함함.",
+      "version_note": "2026.09.23 기준 문서. 현재 적용 여부는 가입 시점 조건과 함께 확인.",
+      "document_date": "2026-09-23"
+    },
+    {
+      "candidate_id": "C02",
+      "title": "카카오뱅크 정기예금 특약",
+      "url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+      "snippet": "동일 상품의 특약. 금리 적용, 금리쿠폰, 긴급출금, 중도해지와 만기 후 금리의 적용 기준을 다룸.",
+      "version_note": "2026.09.23 시행 문서. 세부 금리 숫자는 가입 당시 고시 기준 확인.",
+      "document_date": "2026-09-23"
+    },
+    {
+      "candidate_id": "C03",
+      "title": "카카오뱅크 자유적금 공식 상품 안내",
+      "url": "https://www.kakaobank.com/products/savings",
+      "snippet": "자유적금의 자동이체 우대, 금리와 중도해지 안내. 정기예금과는 다른 상품."
+    },
+    {
+      "candidate_id": "C04",
+      "title": "제주은행, 선이자 지급식 스마일드림 정기예금 출시",
+      "url": "https://www.ceoscoredaily.com/page/view/2023121214180350342",
+      "snippet": "제주은행 스마일드림 정기예금을 소개하는 출시 기사. 선택한 은행과 상품이 모두 다름.",
+      "version_note": "2023년 출시 기사."
+    },
+    {
+      "candidate_id": "C05",
+      "title": "의외로 헷갈리는 사람이 많아요! 예금과 적금 - 카카오뱅크 공식 블로그",
+      "url": "https://blog.kakaobank.com/posts/life-time-deposit-savings",
+      "snippet": "예금과 적금의 개념, 입출금 방식, 이자 산정 구조를 설명하는 일반 금융교육 글. 특정 정기예금의 중도해지 약관은 아님."
+    }
+  ]
+}

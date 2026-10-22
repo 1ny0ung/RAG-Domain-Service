@@ -1,0 +1,119 @@
+{
+  "executed_at": "2026-10-22T16:23:05.595010+09:00",
+  "chunk_index_experiment": [
+    {
+      "chunk_size": 600,
+      "chunk_overlap": 100,
+      "configured_chunks": 17,
+      "indexed_chunks": 17,
+      "newly_embedded_chunks": 17,
+      "copied_identical_embeddings": 0
+    },
+    {
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "configured_chunks": 12,
+      "indexed_chunks": 12,
+      "newly_embedded_chunks": 0,
+      "copied_identical_embeddings": 12
+    },
+    {
+      "chunk_size": 1600,
+      "chunk_overlap": 200,
+      "configured_chunks": 8,
+      "indexed_chunks": 8,
+      "newly_embedded_chunks": 8,
+      "copied_identical_embeddings": 0
+    }
+  ],
+  "top_k_question": "카카오뱅크 정기예금의 긴급출금은 몇 회까지 가능하고 출금 후 잔액은 얼마 이상이어야 해?",
+  "top_k_comparison": [
+    {
+      "configured_top_k": 2,
+      "returned_count": 2,
+      "documents": [
+        {
+          "chunk_id": "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:2:0",
+          "title": "카카오뱅크 정기예금 특약",
+          "page": 2,
+          "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d"
+        },
+        {
+          "chunk_id": "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:1:0",
+          "title": "카카오뱅크 정기예금 특약",
+          "page": 1,
+          "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d"
+        }
+      ]
+    },
+    {
+      "configured_top_k": 6,
+      "returned_count": 6,
+      "documents": [
+        {
+          "chunk_id": "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:2:0",
+          "title": "카카오뱅크 정기예금 특약",
+          "page": 2,
+          "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d"
+        },
+        {
+          "chunk_id": "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:1:0",
+          "title": "카카오뱅크 정기예금 특약",
+          "page": 1,
+          "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d"
+        },
+        {
+          "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:0",
+          "title": "카카오뱅크 정기예금 상품설명서",
+          "page": 1,
+          "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12"
+        },
+        {
+          "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:2:0",
+          "title": "카카오뱅크 정기예금 상품설명서",
+          "page": 2,
+          "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12"
+        },
+        {
+          "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:1",
+          "title": "카카오뱅크 정기예금 상품설명서",
+          "page": 1,
+          "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12"
+        },
+        {
+          "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:4:0",
+          "title": "카카오뱅크 정기예금 상품설명서",
+          "page": 4,
+          "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12"
+        }
+      ]
+    }
+  ],
+  "repeat_question_cache": {
+    "cache_hit": true,
+    "query_planner_calls": 0,
+    "selector_calls": 0,
+    "body_fetch_calls": 0,
+    "embedding_write_calls": 0
+  },
+  "repeat_metadata_index": {
+    "status": "success",
+    "data_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+    "product_count": 435,
+    "embedded_count": 0,
+    "unchanged_count": 435,
+    "metadata_refreshed_count": 0,
+    "removed_count": 0,
+    "completed_at": "2026-10-22T16:23:04.661940+09:00",
+    "embedding_model": "text-embedding-3-small",
+    "collection": "product_meta"
+  },
+  "service_document_count_before": 12,
+  "service_document_count_after": 12,
+  "graph_nodes": [
+    "__end__",
+    "__start__",
+    "generate",
+    "retrieve"
+  ]
+}

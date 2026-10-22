@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv*/
+__pycache__/
+*.py[cod]
+data/*
+!data/bank_deposits_page1.json
+!data/deposits_all.json
+storage/
+.vscode/
+.pytest_cache/
+*.log

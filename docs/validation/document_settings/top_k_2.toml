@@ -1,0 +1,9 @@
+# 공식 문서 수집·색인·검색 설정. 길이 단위는 문자 수입니다.
+[documents]
+chunk_size = 1000
+chunk_overlap = 200
+top_k = 2
+max_products = 3
+request_timeout = 15
+max_download_bytes = 10000000
+request_interval_seconds = 0.5

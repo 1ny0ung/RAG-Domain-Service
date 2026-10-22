@@ -1,0 +1,3509 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-10-22T15:46:08+09:00",
+  "dataset_id": "fss-deposit-retrieval-dev-20261021-v1",
+  "mode": "live",
+  "snapshot_sha256": "ca9725272ad0ed41c782a209d6649be934bf8ea19adfb04cbb34ce2d76a5138b",
+  "source_collected_at": "2026-10-21T15:21:20+09:00",
+  "cases_sha256": "03040e662c921572e4f980ae6008d51a6c019610a6d809f815fa0569c6d56a62",
+  "product_count": 39,
+  "answer_generation_evaluated": false,
+  "scoring_unit": "unique_product_id",
+  "results": [
+    {
+      "case_id": "R01",
+      "question": "스마트폰으로 가입할 수 있는 정기예금을 찾아줘.",
+      "category": "set_search",
+      "label_status": "scored",
+      "label_note": "가입방법에 스마트폰이 직접 포함된 상품. 인터넷만 있는 상품은 포함하지 않는다.",
+      "gold_ids": [
+        "deposit:0010001:WR0001B",
+        "deposit:0010002:00320342",
+        "deposit:0010016:10511008001166004",
+        "deposit:0010016:10511008001278000",
+        "deposit:0010017:01030500560002",
+        "deposit:0010017:01030500600002",
+        "deposit:0010019:TD11300027000",
+        "deposit:0010019:TD11300031000",
+        "deposit:0010019:TD11300035000",
+        "deposit:0010020:101272000006",
+        "deposit:0010020:101272000057",
+        "deposit:0010020:101272000058",
+        "deposit:0010022:10-01-20-024-0046-0000",
+        "deposit:0010022:10-01-20-024-0059-0000",
+        "deposit:0010022:10-01-20-024-0063-0000",
+        "deposit:0010022:10-01-20-024-0068-0000",
+        "deposit:0010024:21001115",
+        "deposit:0010024:21001280",
+        "deposit:0010024:21001285",
+        "deposit:0010026:01211310121",
+        "deposit:0010026:01211310130",
+        "deposit:0010026:01211310142",
+        "deposit:0010030:06492",
+        "deposit:0010927:010300100335",
+        "deposit:0011625:207-0134-16",
+        "deposit:0011625:207-0135-12",
+        "deposit:0013175:10-003-1225-0001",
+        "deposit:0013175:10-003-1381-0001",
+        "deposit:0013175:10-003-1384-0001",
+        "deposit:0013175:10-003-1387-0001",
+        "deposit:0013909:4",
+        "deposit:0014674:01013000100000000026",
+        "deposit:0014674:01013000110000000001",
+        "deposit:0014807:10120114300011",
+        "deposit:0014807:10120114700011",
+        "deposit:0014807:10120116100011",
+        "deposit:0015130:10-01-20-388-0002",
+        "deposit:0017801:1001202000002"
+      ],
+      "answerable_from_snapshot": null,
+      "status": "success",
+      "ranking": [
+        {
+          "rank": 1,
+          "product_id": "deposit:0011625:207-0135-12",
+          "distance": 0.9699096083641052
+        },
+        {
+          "rank": 2,
+          "product_id": "deposit:0010019:TD11300031000",
+          "distance": 0.9994059801101685
+        },
+        {
+          "rank": 3,
+          "product_id": "deposit:0010020:101272000058",
+          "distance": 1.000335693359375
+        },
+        {
+          "rank": 4,
+          "product_id": "deposit:0014674:01013000110000000001",
+          "distance": 1.0024397373199463
+        },
+        {
+          "rank": 5,
+          "product_id": "deposit:0010019:TD11300035000",
+          "distance": 1.0163803100585938
+        },
+        {
+          "rank": 6,
+          "product_id": "deposit:0010016:10511008001278000",
+          "distance": 1.0326356887817383
+        },
+        {
+          "rank": 7,
+          "product_id": "deposit:0011625:207-0134-16",
+          "distance": 1.0380418300628662
+        },
+        {
+          "rank": 8,
+          "product_id": "deposit:0010017:01030500600002",
+          "distance": 1.042180061340332
+        },
+        {
+          "rank": 9,
+          "product_id": "deposit:0010927:010300100335",
+          "distance": 1.0620293617248535
+        },
+        {
+          "rank": 10,
+          "product_id": "deposit:0015130:10-01-20-388-0002",
+          "distance": 1.0711867809295654
+        },
+        {
+          "rank": 11,
+          "product_id": "deposit:0010024:21001280",
+          "distance": 1.0718408823013306
+        },
+        {
+          "rank": 12,
+          "product_id": "deposit:0014674:01013000100000000026",
+          "distance": 1.0742250680923462
+        },
+        {
+          "rank": 13,
+          "product_id": "deposit:0010030:06492",
+          "distance": 1.0887916088104248
+        },
+        {
+          "rank": 14,
+          "product_id": "deposit:0013909:4",
+          "distance": 1.0921881198883057
+        },
+        {
+          "rank": 15,
+          "product_id": "deposit:0010019:TD11300027000",
+          "distance": 1.1072323322296143
+        },
+        {
+          "rank": 16,
+          "product_id": "deposit:0010022:10-01-20-024-0068-0000",
+          "distance": 1.1211843490600586
+        },
+        {
+          "rank": 17,
+          "product_id": "deposit:0010022:10-01-20-024-0059-0000",
+          "distance": 1.1346237659454346
+        },
+        {
+          "rank": 18,
+          "product_id": "deposit:0010022:10-01-20-024-0063-0000",
+          "distance": 1.1401723623275757
+        },
+        {
+          "rank": 19,
+          "product_id": "deposit:0010017:01030500560002",
+          "distance": 1.1502752304077148
+        },
+        {
+          "rank": 20,
+          "product_id": "deposit:0010001:WR0001B",
+          "distance": 1.152239203453064
+        },
+        {
+          "rank": 21,
+          "product_id": "deposit:0010024:21001115",
+          "distance": 1.1566356420516968
+        },
+        {
+          "rank": 22,
+          "product_id": "deposit:0010002:00320342",
+          "distance": 1.1601985692977905
+        },
+        {
+          "rank": 23,
+          "product_id": "deposit:0010016:10511008001166004",
+          "distance": 1.1629185676574707
+        },
+        {
+          "rank": 24,
+          "product_id": "deposit:0010024:21001285",
+          "distance": 1.1691560745239258
+        },
+        {
+          "rank": 25,
+          "product_id": "deposit:0010020:101272000057",
+          "distance": 1.1734771728515625
+        },
+        {
+          "rank": 26,
+          "product_id": "deposit:0010022:10-01-20-024-0046-0000",
+          "distance": 1.1774669885635376
+        },
+        {
+          "rank": 27,
+          "product_id": "deposit:0017801:1001202000002",
+          "distance": 1.181471586227417
+        },
+        {
+          "rank": 28,
+          "product_id": "deposit:0010020:101272000006",
+          "distance": 1.1912195682525635
+        },
+        {
+          "rank": 29,
+          "product_id": "deposit:0014807:10120116100011",
+          "distance": 1.2202003002166748
+        },
+        {
+          "rank": 30,
+          "product_id": "deposit:0014807:10120114700011",
+          "distance": 1.2220723628997803
+        },
+        {
+          "rank": 31,
+          "product_id": "deposit:0010026:01211310142",
+          "distance": 1.235600471496582
+        },
+        {
+          "rank": 32,
+          "product_id": "deposit:0010026:01211310121",
+          "distance": 1.251452088356018
+        },
+        {
+          "rank": 33,
+          "product_id": "deposit:0013175:10-003-1381-0001",
+          "distance": 1.2540925741195679
+        },
+        {
+          "rank": 34,
+          "product_id": "deposit:0010026:01211310130",
+          "distance": 1.2585434913635254
+        },
+        {
+          "rank": 35,
+          "product_id": "deposit:0013175:10-003-1225-0001",
+          "distance": 1.2754772901535034
+        },
+        {
+          "rank": 36,
+          "product_id": "deposit:0013175:10-003-1384-0001",
+          "distance": 1.2953656911849976
+        },
+        {
+          "rank": 37,
+          "product_id": "deposit:0013175:10-003-1387-0001",
+          "distance": 1.3233649730682373
+        },
+        {
+          "rank": 38,
+          "product_id": "deposit:0014807:10120114300011",
+          "distance": 1.3469446897506714
+        }
+      ],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 38,
+          "returned_count": 3,
+          "hit_count": 3,
+          "precision": 1.0,
+          "recall": 0.07894736842105263,
+          "recall_ceiling": 0.07894736842105263,
+          "retrieved_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010019:TD11300031000",
+            "deposit:0010020:101272000058"
+          ],
+          "hit_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010019:TD11300031000",
+            "deposit:0010020:101272000058"
+          ],
+          "missed_ids": [
+            "deposit:0010001:WR0001B",
+            "deposit:0010002:00320342",
+            "deposit:0010016:10511008001166004",
+            "deposit:0010016:10511008001278000",
+            "deposit:0010017:01030500560002",
+            "deposit:0010017:01030500600002",
+            "deposit:0010019:TD11300027000",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010020:101272000006",
+            "deposit:0010020:101272000057",
+            "deposit:0010022:10-01-20-024-0046-0000",
+            "deposit:0010022:10-01-20-024-0059-0000",
+            "deposit:0010022:10-01-20-024-0063-0000",
+            "deposit:0010022:10-01-20-024-0068-0000",
+            "deposit:0010024:21001115",
+            "deposit:0010024:21001280",
+            "deposit:0010024:21001285",
+            "deposit:0010026:01211310121",
+            "deposit:0010026:01211310130",
+            "deposit:0010026:01211310142",
+            "deposit:0010030:06492",
+            "deposit:0010927:010300100335",
+            "deposit:0011625:207-0134-16",
+            "deposit:0013175:10-003-1225-0001",
+            "deposit:0013175:10-003-1381-0001",
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0013175:10-003-1387-0001",
+            "deposit:0013909:4",
+            "deposit:0014674:01013000100000000026",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0014807:10120114300011",
+            "deposit:0014807:10120114700011",
+            "deposit:0014807:10120116100011",
+            "deposit:0015130:10-01-20-388-0002",
+            "deposit:0017801:1001202000002"
+          ]
+        },
+        {
+          "k": 5,
+          "gold_count": 38,
+          "returned_count": 5,
+          "hit_count": 5,
+          "precision": 1.0,
+          "recall": 0.13157894736842105,
+          "recall_ceiling": 0.13157894736842105,
+          "retrieved_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010019:TD11300031000",
+            "deposit:0010020:101272000058",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0010019:TD11300035000"
+          ],
+          "hit_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010019:TD11300031000",
+            "deposit:0010020:101272000058",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0010019:TD11300035000"
+          ],
+          "missed_ids": [
+            "deposit:0010001:WR0001B",
+            "deposit:0010002:00320342",
+            "deposit:0010016:10511008001166004",
+            "deposit:0010016:10511008001278000",
+            "deposit:0010017:01030500560002",
+            "deposit:0010017:01030500600002",
+            "deposit:0010019:TD11300027000",
+            "deposit:0010020:101272000006",
+            "deposit:0010020:101272000057",
+            "deposit:0010022:10-01-20-024-0046-0000",
+            "deposit:0010022:10-01-20-024-0059-0000",
+            "deposit:0010022:10-01-20-024-0063-0000",
+            "deposit:0010022:10-01-20-024-0068-0000",
+            "deposit:0010024:21001115",
+            "deposit:0010024:21001280",
+            "deposit:0010024:21001285",
+            "deposit:0010026:01211310121",
+            "deposit:0010026:01211310130",
+            "deposit:0010026:01211310142",
+            "deposit:0010030:06492",
+            "deposit:0010927:010300100335",
+            "deposit:0011625:207-0134-16",
+            "deposit:0013175:10-003-1225-0001",
+            "deposit:0013175:10-003-1381-0001",
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0013175:10-003-1387-0001",
+            "deposit:0013909:4",
+            "deposit:0014674:01013000100000000026",
+            "deposit:0014807:10120114300011",
+            "deposit:0014807:10120114700011",
+            "deposit:0014807:10120116100011",
+            "deposit:0015130:10-01-20-388-0002",
+            "deposit:0017801:1001202000002"
+          ]
+        },
+        {
+          "k": 10,
+          "gold_count": 38,
+          "returned_count": 10,
+          "hit_count": 10,
+          "precision": 1.0,
+          "recall": 0.2631578947368421,
+          "recall_ceiling": 0.2631578947368421,
+          "retrieved_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010019:TD11300031000",
+            "deposit:0010020:101272000058",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010016:10511008001278000",
+            "deposit:0011625:207-0134-16",
+            "deposit:0010017:01030500600002",
+            "deposit:0010927:010300100335",
+            "deposit:0015130:10-01-20-388-0002"
+          ],
+          "hit_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010019:TD11300031000",
+            "deposit:0010020:101272000058",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010016:10511008001278000",
+            "deposit:0011625:207-0134-16",
+            "deposit:0010017:01030500600002",
+            "deposit:0010927:010300100335",
+            "deposit:0015130:10-01-20-388-0002"
+          ],
+          "missed_ids": [
+            "deposit:0010001:WR0001B",
+            "deposit:0010002:00320342",
+            "deposit:0010016:10511008001166004",
+            "deposit:0010017:01030500560002",
+            "deposit:0010019:TD11300027000",
+            "deposit:0010020:101272000006",
+            "deposit:0010020:101272000057",
+            "deposit:0010022:10-01-20-024-0046-0000",
+            "deposit:0010022:10-01-20-024-0059-0000",
+            "deposit:0010022:10-01-20-024-0063-0000",
+            "deposit:0010022:10-01-20-024-0068-0000",
+            "deposit:0010024:21001115",
+            "deposit:0010024:21001280",
+            "deposit:0010024:21001285",
+            "deposit:0010026:01211310121",
+            "deposit:0010026:01211310130",
+            "deposit:0010026:01211310142",
+            "deposit:0010030:06492",
+            "deposit:0013175:10-003-1225-0001",
+            "deposit:0013175:10-003-1381-0001",
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0013175:10-003-1387-0001",
+            "deposit:0013909:4",
+            "deposit:0014674:01013000100000000026",
+            "deposit:0014807:10120114300011",
+            "deposit:0014807:10120114700011",
+            "deposit:0014807:10120116100011",
+            "deposit:0017801:1001202000002"
+          ]
+        }
+      ],
+      "elapsed_ms": 460.599199985154,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [],
+          "excluded_bank_ids": [],
+          "product_ids": [],
+          "months": [],
+          "channels": [
+            "스마트폰"
+          ],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 38,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0011625:207-0135-12",
+            "bank_name": "신한은행",
+            "product_name": "쏠편한 정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만14세이상 개인고객"
+            ],
+            "distance": 0.9699096083641052,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 2,
+            "product_id": "deposit:0010019:TD11300031000",
+            "bank_name": "광주은행",
+            "product_name": "스마트모아Dream정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.9994059801101685,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 3,
+            "product_id": "deposit:0010020:101272000058",
+            "bank_name": "제주은행",
+            "product_name": "스마일드림 정기예금 (개인/선이자 지급식)",
+            "join_way": "영업점,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.000335693359375,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 4,
+            "product_id": "deposit:0014674:01013000110000000001",
+            "bank_name": "주식회사 케이뱅크",
+            "product_name": "코드K 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 17세 이상 실명의 개인 및 개인사업자"
+            ],
+            "distance": 1.0024397373199463,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 5,
+            "product_id": "deposit:0010019:TD11300035000",
+            "bank_name": "광주은행",
+            "product_name": "굿스타트예금",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0163803100585938,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 6,
+            "product_id": "deposit:0010016:10511008001278000",
+            "bank_name": "아이엠뱅크",
+            "product_name": "iM스마트예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0326356887817383,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 7,
+            "product_id": "deposit:0011625:207-0134-16",
+            "bank_name": "신한은행",
+            "product_name": "신한My플러스 정기예금",
+            "join_way": "영업점,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0380418300628662,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 8,
+            "product_id": "deposit:0010017:01030500600002",
+            "bank_name": "부산은행",
+            "product_name": "더(The) 레벨업 정기예금",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.042180061340332,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 9,
+            "product_id": "deposit:0010927:010300100335",
+            "bank_name": "국민은행",
+            "product_name": "KB Star 정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0620293617248535,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 10,
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 14세 이상의 실명의 개인"
+            ],
+            "distance": 1.0711867809295654,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 11,
+            "product_id": "deposit:0010024:21001280",
+            "bank_name": "경남은행",
+            "product_name": "The든든예금(시즌2)",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0718408823013306,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 12,
+            "product_id": "deposit:0014674:01013000100000000026",
+            "bank_name": "주식회사 케이뱅크",
+            "product_name": "내맘대로 이자받는 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 17세 이상 실명의 개인 및 개인사업자"
+            ],
+            "distance": 1.0742250680923462,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 13,
+            "product_id": "deposit:0010030:06492",
+            "bank_name": "한국산업은행",
+            "product_name": "KDB 정기예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0887916088104248,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 14,
+            "product_id": "deposit:0013909:4",
+            "bank_name": "주식회사 하나은행",
+            "product_name": "하나의정기예금",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0921881198883057,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 15,
+            "product_id": "deposit:0010019:TD11300027000",
+            "bank_name": "광주은행",
+            "product_name": "미즈월복리정기예금",
+            "join_way": "영업점,인터넷,스마트폰,기타",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "성별 확인 필요: 만18세이상 여성으로 실명의 개인 및 개인사업자",
+              "만 나이 확인 필요: 만18세이상 여성으로 실명의 개인 및 개인사업자"
+            ],
+            "distance": 1.1072323322296143,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 16,
+            "product_id": "deposit:0010022:10-01-20-024-0068-0000",
+            "bank_name": "전북은행",
+            "product_name": "JB 다이렉트(자유만기) 예금",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1211843490600586,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 17,
+            "product_id": "deposit:0010022:10-01-20-024-0059-0000",
+            "bank_name": "전북은행",
+            "product_name": "JB 123 정기예금 (만기일시지급식)",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1346237659454346,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 18,
+            "product_id": "deposit:0010022:10-01-20-024-0063-0000",
+            "bank_name": "전북은행",
+            "product_name": "내맘 쏙 정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1401723623275757,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 19,
+            "product_id": "deposit:0010017:01030500560002",
+            "bank_name": "부산은행",
+            "product_name": "더(The) 특판 정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1502752304077148,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 20,
+            "product_id": "deposit:0010001:WR0001B",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "join_way": "인터넷,스마트폰,전화(텔레뱅킹)",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.152239203453064,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 21,
+            "product_id": "deposit:0010024:21001115",
+            "bank_name": "경남은행",
+            "product_name": "BNK더조은정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1566356420516968,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 22,
+            "product_id": "deposit:0010002:00320342",
+            "bank_name": "한국스탠다드차타드은행",
+            "product_name": "e-그린세이브예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1601985692977905,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 23,
+            "product_id": "deposit:0010016:10511008001166004",
+            "bank_name": "아이엠뱅크",
+            "product_name": "iM함께예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1629185676574707,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 24,
+            "product_id": "deposit:0010024:21001285",
+            "bank_name": "경남은행",
+            "product_name": "The파트너예금",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1691560745239258,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 25,
+            "product_id": "deposit:0010020:101272000057",
+            "bank_name": "제주은행",
+            "product_name": "J정기예금 (만기지급식)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1734771728515625,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 26,
+            "product_id": "deposit:0010022:10-01-20-024-0046-0000",
+            "bank_name": "전북은행",
+            "product_name": "JB 다이렉트예금통장 (만기일시지급식)",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1774669885635376,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 27,
+            "product_id": "deposit:0017801:1001202000002",
+            "bank_name": "토스뱅크 주식회사",
+            "product_name": "토스뱅크 먼저 이자 받는 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 토스뱅크 통장 또는 토스뱅크 서브 통장을 보유한 만 17세 이상 실명의 개인",
+              "보유 계좌 조건 확인 필요: 토스뱅크 통장 또는 토스뱅크 서브 통장을 보유한 만 17세 이상 실명의 개인"
+            ],
+            "distance": 1.181471586227417,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 28,
+            "product_id": "deposit:0010020:101272000006",
+            "bank_name": "제주은행",
+            "product_name": "제주Dream 정기예금 (개인/만기 지급식)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1912195682525635,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 29,
+            "product_id": "deposit:0014807:10120116100011",
+            "bank_name": "수협은행",
+            "product_name": "Sh첫만남우대예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.2202003002166748,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 30,
+            "product_id": "deposit:0014807:10120114700011",
+            "bank_name": "수협은행",
+            "product_name": "헤이(Hey)정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.2220723628997803,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 31,
+            "product_id": "deposit:0010026:01211310142",
+            "bank_name": "중소기업은행",
+            "product_name": "IBK굴리기통장(정기예금)",
+            "join_way": "영업점,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.235600471496582,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 32,
+            "product_id": "deposit:0010026:01211310121",
+            "bank_name": "중소기업은행",
+            "product_name": "IBK평생한가족통장(실세금리정기예금)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.251452088356018,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 33,
+            "product_id": "deposit:0013175:10-003-1381-0001",
+            "bank_name": "농협은행주식회사",
+            "product_name": "NH내가Green초록세상예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "별도 동의 등 가입 요건 확인 필요: 1. 300만원이상 가입 2. 온실가스 줄이기 실천서약서 동의시 가입가능 3. 신규가입 계좌당 2천원씩 녹색환경기금 적립 ※ 자세한 사항은 상품설명서 참조"
+            ],
+            "distance": 1.2540925741195679,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 34,
+            "product_id": "deposit:0010026:01211310130",
+            "bank_name": "중소기업은행",
+            "product_name": "IBK더굴리기통장(실세금리정기예금)",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.2585434913635254,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 35,
+            "product_id": "deposit:0013175:10-003-1225-0001",
+            "bank_name": "농협은행주식회사",
+            "product_name": "NH왈츠회전예금 II",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.2754772901535034,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 36,
+            "product_id": "deposit:0013175:10-003-1384-0001",
+            "bank_name": "농협은행주식회사",
+            "product_name": "NH올원e예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.2953656911849976,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 37,
+            "product_id": "deposit:0013175:10-003-1387-0001",
+            "bank_name": "농협은행주식회사",
+            "product_name": "NH고향사랑기부예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.3233649730682373,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 38,
+            "product_id": "deposit:0014807:10120114300011",
+            "bank_name": "수협은행",
+            "product_name": "Sh해양플라스틱Zero!예금 (만기일시지급식)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.3469446897506714,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 38,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    },
+    {
+      "case_id": "R02",
+      "question": "영업점에서 가입할 수 있는 정기예금을 찾아줘.",
+      "category": "set_search",
+      "label_status": "scored",
+      "label_note": "가입방법에 영업점이 직접 포함된 상품.",
+      "gold_ids": [
+        "deposit:0010016:10511008001166004",
+        "deposit:0010017:01030500510002",
+        "deposit:0010019:TD11300027000",
+        "deposit:0010020:101272000006",
+        "deposit:0010020:101272000057",
+        "deposit:0010020:101272000058",
+        "deposit:0010026:01211310121",
+        "deposit:0010026:01211310142",
+        "deposit:0010030:06492",
+        "deposit:0011625:207-0134-16",
+        "deposit:0013175:10-003-1225-0001",
+        "deposit:0013175:10-003-1381-0001",
+        "deposit:0013175:10-003-1387-0001",
+        "deposit:0014807:10120114300011"
+      ],
+      "answerable_from_snapshot": null,
+      "status": "success",
+      "ranking": [
+        {
+          "rank": 1,
+          "product_id": "deposit:0010030:06492",
+          "distance": 0.9855263233184814
+        },
+        {
+          "rank": 2,
+          "product_id": "deposit:0010019:TD11300027000",
+          "distance": 1.0939135551452637
+        },
+        {
+          "rank": 3,
+          "product_id": "deposit:0010026:01211310142",
+          "distance": 1.098758339881897
+        },
+        {
+          "rank": 4,
+          "product_id": "deposit:0010017:01030500510002",
+          "distance": 1.110273838043213
+        },
+        {
+          "rank": 5,
+          "product_id": "deposit:0010026:01211310121",
+          "distance": 1.1239571571350098
+        },
+        {
+          "rank": 6,
+          "product_id": "deposit:0010020:101272000006",
+          "distance": 1.1316543817520142
+        },
+        {
+          "rank": 7,
+          "product_id": "deposit:0010016:10511008001166004",
+          "distance": 1.1362502574920654
+        },
+        {
+          "rank": 8,
+          "product_id": "deposit:0010020:101272000057",
+          "distance": 1.1508327722549438
+        },
+        {
+          "rank": 9,
+          "product_id": "deposit:0010020:101272000058",
+          "distance": 1.156191110610962
+        },
+        {
+          "rank": 10,
+          "product_id": "deposit:0013175:10-003-1381-0001",
+          "distance": 1.1602275371551514
+        },
+        {
+          "rank": 11,
+          "product_id": "deposit:0013175:10-003-1225-0001",
+          "distance": 1.1774007081985474
+        },
+        {
+          "rank": 12,
+          "product_id": "deposit:0011625:207-0134-16",
+          "distance": 1.1792795658111572
+        },
+        {
+          "rank": 13,
+          "product_id": "deposit:0013175:10-003-1387-0001",
+          "distance": 1.1932895183563232
+        },
+        {
+          "rank": 14,
+          "product_id": "deposit:0014807:10120114300011",
+          "distance": 1.347888708114624
+        }
+      ],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 14,
+          "returned_count": 3,
+          "hit_count": 3,
+          "precision": 1.0,
+          "recall": 0.21428571428571427,
+          "recall_ceiling": 0.21428571428571427,
+          "retrieved_ids": [
+            "deposit:0010030:06492",
+            "deposit:0010019:TD11300027000",
+            "deposit:0010026:01211310142"
+          ],
+          "hit_ids": [
+            "deposit:0010030:06492",
+            "deposit:0010019:TD11300027000",
+            "deposit:0010026:01211310142"
+          ],
+          "missed_ids": [
+            "deposit:0010016:10511008001166004",
+            "deposit:0010017:01030500510002",
+            "deposit:0010020:101272000006",
+            "deposit:0010020:101272000057",
+            "deposit:0010020:101272000058",
+            "deposit:0010026:01211310121",
+            "deposit:0011625:207-0134-16",
+            "deposit:0013175:10-003-1225-0001",
+            "deposit:0013175:10-003-1381-0001",
+            "deposit:0013175:10-003-1387-0001",
+            "deposit:0014807:10120114300011"
+          ]
+        },
+        {
+          "k": 5,
+          "gold_count": 14,
+          "returned_count": 5,
+          "hit_count": 5,
+          "precision": 1.0,
+          "recall": 0.35714285714285715,
+          "recall_ceiling": 0.35714285714285715,
+          "retrieved_ids": [
+            "deposit:0010030:06492",
+            "deposit:0010019:TD11300027000",
+            "deposit:0010026:01211310142",
+            "deposit:0010017:01030500510002",
+            "deposit:0010026:01211310121"
+          ],
+          "hit_ids": [
+            "deposit:0010030:06492",
+            "deposit:0010019:TD11300027000",
+            "deposit:0010026:01211310142",
+            "deposit:0010017:01030500510002",
+            "deposit:0010026:01211310121"
+          ],
+          "missed_ids": [
+            "deposit:0010016:10511008001166004",
+            "deposit:0010020:101272000006",
+            "deposit:0010020:101272000057",
+            "deposit:0010020:101272000058",
+            "deposit:0011625:207-0134-16",
+            "deposit:0013175:10-003-1225-0001",
+            "deposit:0013175:10-003-1381-0001",
+            "deposit:0013175:10-003-1387-0001",
+            "deposit:0014807:10120114300011"
+          ]
+        },
+        {
+          "k": 10,
+          "gold_count": 14,
+          "returned_count": 10,
+          "hit_count": 10,
+          "precision": 1.0,
+          "recall": 0.7142857142857143,
+          "recall_ceiling": 0.7142857142857143,
+          "retrieved_ids": [
+            "deposit:0010030:06492",
+            "deposit:0010019:TD11300027000",
+            "deposit:0010026:01211310142",
+            "deposit:0010017:01030500510002",
+            "deposit:0010026:01211310121",
+            "deposit:0010020:101272000006",
+            "deposit:0010016:10511008001166004",
+            "deposit:0010020:101272000057",
+            "deposit:0010020:101272000058",
+            "deposit:0013175:10-003-1381-0001"
+          ],
+          "hit_ids": [
+            "deposit:0010030:06492",
+            "deposit:0010019:TD11300027000",
+            "deposit:0010026:01211310142",
+            "deposit:0010017:01030500510002",
+            "deposit:0010026:01211310121",
+            "deposit:0010020:101272000006",
+            "deposit:0010016:10511008001166004",
+            "deposit:0010020:101272000057",
+            "deposit:0010020:101272000058",
+            "deposit:0013175:10-003-1381-0001"
+          ],
+          "missed_ids": [
+            "deposit:0011625:207-0134-16",
+            "deposit:0013175:10-003-1225-0001",
+            "deposit:0013175:10-003-1387-0001",
+            "deposit:0014807:10120114300011"
+          ]
+        }
+      ],
+      "elapsed_ms": 426.8216999480501,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [],
+          "excluded_bank_ids": [],
+          "product_ids": [],
+          "months": [],
+          "channels": [
+            "영업점"
+          ],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 14,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0010030:06492",
+            "bank_name": "한국산업은행",
+            "product_name": "KDB 정기예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.9855263233184814,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 2,
+            "product_id": "deposit:0010019:TD11300027000",
+            "bank_name": "광주은행",
+            "product_name": "미즈월복리정기예금",
+            "join_way": "영업점,인터넷,스마트폰,기타",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "성별 확인 필요: 만18세이상 여성으로 실명의 개인 및 개인사업자",
+              "만 나이 확인 필요: 만18세이상 여성으로 실명의 개인 및 개인사업자"
+            ],
+            "distance": 1.0939135551452637,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 3,
+            "product_id": "deposit:0010026:01211310142",
+            "bank_name": "중소기업은행",
+            "product_name": "IBK굴리기통장(정기예금)",
+            "join_way": "영업점,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.098758339881897,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 4,
+            "product_id": "deposit:0010017:01030500510002",
+            "bank_name": "부산은행",
+            "product_name": "LIVE정기예금",
+            "join_way": "영업점,인터넷",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.110273838043213,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 5,
+            "product_id": "deposit:0010026:01211310121",
+            "bank_name": "중소기업은행",
+            "product_name": "IBK평생한가족통장(실세금리정기예금)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1239571571350098,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 6,
+            "product_id": "deposit:0010020:101272000006",
+            "bank_name": "제주은행",
+            "product_name": "제주Dream 정기예금 (개인/만기 지급식)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1316543817520142,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 7,
+            "product_id": "deposit:0010016:10511008001166004",
+            "bank_name": "아이엠뱅크",
+            "product_name": "iM함께예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1362502574920654,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 8,
+            "product_id": "deposit:0010020:101272000057",
+            "bank_name": "제주은행",
+            "product_name": "J정기예금 (만기지급식)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1508327722549438,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 9,
+            "product_id": "deposit:0010020:101272000058",
+            "bank_name": "제주은행",
+            "product_name": "스마일드림 정기예금 (개인/선이자 지급식)",
+            "join_way": "영업점,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.156191110610962,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 10,
+            "product_id": "deposit:0013175:10-003-1381-0001",
+            "bank_name": "농협은행주식회사",
+            "product_name": "NH내가Green초록세상예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "별도 동의 등 가입 요건 확인 필요: 1. 300만원이상 가입 2. 온실가스 줄이기 실천서약서 동의시 가입가능 3. 신규가입 계좌당 2천원씩 녹색환경기금 적립 ※ 자세한 사항은 상품설명서 참조"
+            ],
+            "distance": 1.1602275371551514,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 11,
+            "product_id": "deposit:0013175:10-003-1225-0001",
+            "bank_name": "농협은행주식회사",
+            "product_name": "NH왈츠회전예금 II",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1774007081985474,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 12,
+            "product_id": "deposit:0011625:207-0134-16",
+            "bank_name": "신한은행",
+            "product_name": "신한My플러스 정기예금",
+            "join_way": "영업점,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1792795658111572,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 13,
+            "product_id": "deposit:0013175:10-003-1387-0001",
+            "bank_name": "농협은행주식회사",
+            "product_name": "NH고향사랑기부예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1932895183563232,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 14,
+            "product_id": "deposit:0014807:10120114300011",
+            "bank_name": "수협은행",
+            "product_name": "Sh해양플라스틱Zero!예금 (만기일시지급식)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.347888708114624,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 14,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    },
+    {
+      "case_id": "R03",
+      "question": "36개월 단리 기본금리가 공시된 정기예금을 찾아줘.",
+      "category": "set_search",
+      "label_status": "scored",
+      "label_note": "36개월 단리 옵션의 기본금리가 null이 아닌 상품. 기간 가입 가능 여부를 추정하지 않는다.",
+      "gold_ids": [
+        "deposit:0010001:WR0001B",
+        "deposit:0010016:10511008001278000",
+        "deposit:0010017:01030500510002",
+        "deposit:0010017:01030500560002",
+        "deposit:0010019:TD11300031000",
+        "deposit:0010020:101272000006",
+        "deposit:0010020:101272000057",
+        "deposit:0010026:01211310121",
+        "deposit:0010026:01211310130",
+        "deposit:0010030:06492",
+        "deposit:0010927:010300100335",
+        "deposit:0011625:207-0135-12",
+        "deposit:0013175:10-003-1381-0001",
+        "deposit:0013175:10-003-1384-0001",
+        "deposit:0013909:4",
+        "deposit:0014674:01013000110000000001",
+        "deposit:0015130:10-01-20-388-0002"
+      ],
+      "answerable_from_snapshot": null,
+      "status": "success",
+      "ranking": [
+        {
+          "rank": 1,
+          "product_id": "deposit:0011625:207-0135-12",
+          "distance": 0.9657109975814819
+        },
+        {
+          "rank": 2,
+          "product_id": "deposit:0010030:06492",
+          "distance": 1.0311453342437744
+        },
+        {
+          "rank": 3,
+          "product_id": "deposit:0013175:10-003-1384-0001",
+          "distance": 1.0711439847946167
+        },
+        {
+          "rank": 4,
+          "product_id": "deposit:0010017:01030500510002",
+          "distance": 1.0721518993377686
+        },
+        {
+          "rank": 5,
+          "product_id": "deposit:0010927:010300100335",
+          "distance": 1.1170759201049805
+        },
+        {
+          "rank": 6,
+          "product_id": "deposit:0013175:10-003-1381-0001",
+          "distance": 1.1202409267425537
+        },
+        {
+          "rank": 7,
+          "product_id": "deposit:0013909:4",
+          "distance": 1.1396394968032837
+        },
+        {
+          "rank": 8,
+          "product_id": "deposit:0010026:01211310130",
+          "distance": 1.142024040222168
+        },
+        {
+          "rank": 9,
+          "product_id": "deposit:0014674:01013000110000000001",
+          "distance": 1.1424570083618164
+        },
+        {
+          "rank": 10,
+          "product_id": "deposit:0010001:WR0001B",
+          "distance": 1.1589049100875854
+        },
+        {
+          "rank": 11,
+          "product_id": "deposit:0010017:01030500560002",
+          "distance": 1.1748929023742676
+        },
+        {
+          "rank": 12,
+          "product_id": "deposit:0010016:10511008001278000",
+          "distance": 1.1818543672561646
+        },
+        {
+          "rank": 13,
+          "product_id": "deposit:0010020:101272000006",
+          "distance": 1.1893762350082397
+        },
+        {
+          "rank": 14,
+          "product_id": "deposit:0010020:101272000057",
+          "distance": 1.1923896074295044
+        },
+        {
+          "rank": 15,
+          "product_id": "deposit:0015130:10-01-20-388-0002",
+          "distance": 1.2015924453735352
+        },
+        {
+          "rank": 16,
+          "product_id": "deposit:0010026:01211310121",
+          "distance": 1.2199530601501465
+        },
+        {
+          "rank": 17,
+          "product_id": "deposit:0010019:TD11300031000",
+          "distance": 1.3216075897216797
+        }
+      ],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 17,
+          "returned_count": 3,
+          "hit_count": 3,
+          "precision": 1.0,
+          "recall": 0.17647058823529413,
+          "recall_ceiling": 0.17647058823529413,
+          "retrieved_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010030:06492",
+            "deposit:0013175:10-003-1384-0001"
+          ],
+          "hit_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010030:06492",
+            "deposit:0013175:10-003-1384-0001"
+          ],
+          "missed_ids": [
+            "deposit:0010001:WR0001B",
+            "deposit:0010016:10511008001278000",
+            "deposit:0010017:01030500510002",
+            "deposit:0010017:01030500560002",
+            "deposit:0010019:TD11300031000",
+            "deposit:0010020:101272000006",
+            "deposit:0010020:101272000057",
+            "deposit:0010026:01211310121",
+            "deposit:0010026:01211310130",
+            "deposit:0010927:010300100335",
+            "deposit:0013175:10-003-1381-0001",
+            "deposit:0013909:4",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0015130:10-01-20-388-0002"
+          ]
+        },
+        {
+          "k": 5,
+          "gold_count": 17,
+          "returned_count": 5,
+          "hit_count": 5,
+          "precision": 1.0,
+          "recall": 0.29411764705882354,
+          "recall_ceiling": 0.29411764705882354,
+          "retrieved_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010030:06492",
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0010017:01030500510002",
+            "deposit:0010927:010300100335"
+          ],
+          "hit_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010030:06492",
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0010017:01030500510002",
+            "deposit:0010927:010300100335"
+          ],
+          "missed_ids": [
+            "deposit:0010001:WR0001B",
+            "deposit:0010016:10511008001278000",
+            "deposit:0010017:01030500560002",
+            "deposit:0010019:TD11300031000",
+            "deposit:0010020:101272000006",
+            "deposit:0010020:101272000057",
+            "deposit:0010026:01211310121",
+            "deposit:0010026:01211310130",
+            "deposit:0013175:10-003-1381-0001",
+            "deposit:0013909:4",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0015130:10-01-20-388-0002"
+          ]
+        },
+        {
+          "k": 10,
+          "gold_count": 17,
+          "returned_count": 10,
+          "hit_count": 10,
+          "precision": 1.0,
+          "recall": 0.5882352941176471,
+          "recall_ceiling": 0.5882352941176471,
+          "retrieved_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010030:06492",
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0010017:01030500510002",
+            "deposit:0010927:010300100335",
+            "deposit:0013175:10-003-1381-0001",
+            "deposit:0013909:4",
+            "deposit:0010026:01211310130",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0010001:WR0001B"
+          ],
+          "hit_ids": [
+            "deposit:0011625:207-0135-12",
+            "deposit:0010030:06492",
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0010017:01030500510002",
+            "deposit:0010927:010300100335",
+            "deposit:0013175:10-003-1381-0001",
+            "deposit:0013909:4",
+            "deposit:0010026:01211310130",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0010001:WR0001B"
+          ],
+          "missed_ids": [
+            "deposit:0010016:10511008001278000",
+            "deposit:0010017:01030500560002",
+            "deposit:0010019:TD11300031000",
+            "deposit:0010020:101272000006",
+            "deposit:0010020:101272000057",
+            "deposit:0010026:01211310121",
+            "deposit:0015130:10-01-20-388-0002"
+          ]
+        }
+      ],
+      "elapsed_ms": 2131.017499952577,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [],
+          "excluded_bank_ids": [],
+          "product_ids": [],
+          "months": [
+            36
+          ],
+          "channels": [],
+          "interest_type": "S",
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 17,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0011625:207-0135-12",
+            "bank_name": "신한은행",
+            "product_name": "쏠편한 정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만14세이상 개인고객"
+            ],
+            "distance": 0.9657109975814819,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 2,
+            "product_id": "deposit:0010030:06492",
+            "bank_name": "한국산업은행",
+            "product_name": "KDB 정기예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0311453342437744,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 3,
+            "product_id": "deposit:0013175:10-003-1384-0001",
+            "bank_name": "농협은행주식회사",
+            "product_name": "NH올원e예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0711439847946167,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 4,
+            "product_id": "deposit:0010017:01030500510002",
+            "bank_name": "부산은행",
+            "product_name": "LIVE정기예금",
+            "join_way": "영업점,인터넷",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0721518993377686,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 5,
+            "product_id": "deposit:0010927:010300100335",
+            "bank_name": "국민은행",
+            "product_name": "KB Star 정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1170759201049805,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 6,
+            "product_id": "deposit:0013175:10-003-1381-0001",
+            "bank_name": "농협은행주식회사",
+            "product_name": "NH내가Green초록세상예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "별도 동의 등 가입 요건 확인 필요: 1. 300만원이상 가입 2. 온실가스 줄이기 실천서약서 동의시 가입가능 3. 신규가입 계좌당 2천원씩 녹색환경기금 적립 ※ 자세한 사항은 상품설명서 참조"
+            ],
+            "distance": 1.1202409267425537,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 7,
+            "product_id": "deposit:0013909:4",
+            "bank_name": "주식회사 하나은행",
+            "product_name": "하나의정기예금",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1396394968032837,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 8,
+            "product_id": "deposit:0010026:01211310130",
+            "bank_name": "중소기업은행",
+            "product_name": "IBK더굴리기통장(실세금리정기예금)",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.142024040222168,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 9,
+            "product_id": "deposit:0014674:01013000110000000001",
+            "bank_name": "주식회사 케이뱅크",
+            "product_name": "코드K 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 17세 이상 실명의 개인 및 개인사업자"
+            ],
+            "distance": 1.1424570083618164,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 10,
+            "product_id": "deposit:0010001:WR0001B",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "join_way": "인터넷,스마트폰,전화(텔레뱅킹)",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1589049100875854,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 11,
+            "product_id": "deposit:0010017:01030500560002",
+            "bank_name": "부산은행",
+            "product_name": "더(The) 특판 정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1748929023742676,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 12,
+            "product_id": "deposit:0010016:10511008001278000",
+            "bank_name": "아이엠뱅크",
+            "product_name": "iM스마트예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1818543672561646,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 13,
+            "product_id": "deposit:0010020:101272000006",
+            "bank_name": "제주은행",
+            "product_name": "제주Dream 정기예금 (개인/만기 지급식)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1893762350082397,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 14,
+            "product_id": "deposit:0010020:101272000057",
+            "bank_name": "제주은행",
+            "product_name": "J정기예금 (만기지급식)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1923896074295044,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 15,
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 14세 이상의 실명의 개인"
+            ],
+            "distance": 1.2015924453735352,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 16,
+            "product_id": "deposit:0010026:01211310121",
+            "bank_name": "중소기업은행",
+            "product_name": "IBK평생한가족통장(실세금리정기예금)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.2199530601501465,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 17,
+            "product_id": "deposit:0010019:TD11300031000",
+            "bank_name": "광주은행",
+            "product_name": "스마트모아Dream정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.3216075897216797,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 17,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    },
+    {
+      "case_id": "R04",
+      "question": "12개월 단리 기본금리와 최고금리가 같은 정기예금을 찾아줘.",
+      "category": "set_search",
+      "label_status": "scored",
+      "label_note": "두 금리 모두 공시되어 있고 수치가 같은 상품. 우대조건이 없다고 일반화하지 않는다.",
+      "gold_ids": [
+        "deposit:0010001:WR0001B",
+        "deposit:0010022:10-01-20-024-0046-0000",
+        "deposit:0010022:10-01-20-024-0068-0000",
+        "deposit:0010026:01211310130",
+        "deposit:0010026:01211310142",
+        "deposit:0010030:06492",
+        "deposit:0013175:10-003-1384-0001",
+        "deposit:0014674:01013000100000000026",
+        "deposit:0014674:01013000110000000001",
+        "deposit:0014807:10120114700011",
+        "deposit:0015130:10-01-20-388-0002",
+        "deposit:0017801:1001202000002"
+      ],
+      "answerable_from_snapshot": null,
+      "status": "success",
+      "ranking": [
+        {
+          "rank": 1,
+          "product_id": "deposit:0013175:10-003-1384-0001",
+          "distance": 1.0317473411560059
+        },
+        {
+          "rank": 2,
+          "product_id": "deposit:0010030:06492",
+          "distance": 1.0831186771392822
+        },
+        {
+          "rank": 3,
+          "product_id": "deposit:0014674:01013000110000000001",
+          "distance": 1.123597264289856
+        },
+        {
+          "rank": 4,
+          "product_id": "deposit:0010001:WR0001B",
+          "distance": 1.1426520347595215
+        },
+        {
+          "rank": 5,
+          "product_id": "deposit:0010026:01211310130",
+          "distance": 1.1628515720367432
+        },
+        {
+          "rank": 6,
+          "product_id": "deposit:0015130:10-01-20-388-0002",
+          "distance": 1.1791105270385742
+        },
+        {
+          "rank": 7,
+          "product_id": "deposit:0014807:10120114700011",
+          "distance": 1.1828665733337402
+        },
+        {
+          "rank": 8,
+          "product_id": "deposit:0010026:01211310142",
+          "distance": 1.1925650835037231
+        },
+        {
+          "rank": 9,
+          "product_id": "deposit:0010022:10-01-20-024-0068-0000",
+          "distance": 1.2067898511886597
+        },
+        {
+          "rank": 10,
+          "product_id": "deposit:0014674:01013000100000000026",
+          "distance": 1.2087390422821045
+        },
+        {
+          "rank": 11,
+          "product_id": "deposit:0010022:10-01-20-024-0046-0000",
+          "distance": 1.2475649118423462
+        },
+        {
+          "rank": 12,
+          "product_id": "deposit:0017801:1001202000002",
+          "distance": 1.3097177743911743
+        }
+      ],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 12,
+          "returned_count": 3,
+          "hit_count": 3,
+          "precision": 1.0,
+          "recall": 0.25,
+          "recall_ceiling": 0.25,
+          "retrieved_ids": [
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0010030:06492",
+            "deposit:0014674:01013000110000000001"
+          ],
+          "hit_ids": [
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0010030:06492",
+            "deposit:0014674:01013000110000000001"
+          ],
+          "missed_ids": [
+            "deposit:0010001:WR0001B",
+            "deposit:0010022:10-01-20-024-0046-0000",
+            "deposit:0010022:10-01-20-024-0068-0000",
+            "deposit:0010026:01211310130",
+            "deposit:0010026:01211310142",
+            "deposit:0014674:01013000100000000026",
+            "deposit:0014807:10120114700011",
+            "deposit:0015130:10-01-20-388-0002",
+            "deposit:0017801:1001202000002"
+          ]
+        },
+        {
+          "k": 5,
+          "gold_count": 12,
+          "returned_count": 5,
+          "hit_count": 5,
+          "precision": 1.0,
+          "recall": 0.4166666666666667,
+          "recall_ceiling": 0.4166666666666667,
+          "retrieved_ids": [
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0010030:06492",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0010001:WR0001B",
+            "deposit:0010026:01211310130"
+          ],
+          "hit_ids": [
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0010030:06492",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0010001:WR0001B",
+            "deposit:0010026:01211310130"
+          ],
+          "missed_ids": [
+            "deposit:0010022:10-01-20-024-0046-0000",
+            "deposit:0010022:10-01-20-024-0068-0000",
+            "deposit:0010026:01211310142",
+            "deposit:0014674:01013000100000000026",
+            "deposit:0014807:10120114700011",
+            "deposit:0015130:10-01-20-388-0002",
+            "deposit:0017801:1001202000002"
+          ]
+        },
+        {
+          "k": 10,
+          "gold_count": 12,
+          "returned_count": 10,
+          "hit_count": 10,
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "recall_ceiling": 0.8333333333333334,
+          "retrieved_ids": [
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0010030:06492",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0010001:WR0001B",
+            "deposit:0010026:01211310130",
+            "deposit:0015130:10-01-20-388-0002",
+            "deposit:0014807:10120114700011",
+            "deposit:0010026:01211310142",
+            "deposit:0010022:10-01-20-024-0068-0000",
+            "deposit:0014674:01013000100000000026"
+          ],
+          "hit_ids": [
+            "deposit:0013175:10-003-1384-0001",
+            "deposit:0010030:06492",
+            "deposit:0014674:01013000110000000001",
+            "deposit:0010001:WR0001B",
+            "deposit:0010026:01211310130",
+            "deposit:0015130:10-01-20-388-0002",
+            "deposit:0014807:10120114700011",
+            "deposit:0010026:01211310142",
+            "deposit:0010022:10-01-20-024-0068-0000",
+            "deposit:0014674:01013000100000000026"
+          ],
+          "missed_ids": [
+            "deposit:0010022:10-01-20-024-0046-0000",
+            "deposit:0017801:1001202000002"
+          ]
+        }
+      ],
+      "elapsed_ms": 484.97800005134195,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [],
+          "excluded_bank_ids": [],
+          "product_ids": [],
+          "months": [
+            12
+          ],
+          "channels": [],
+          "interest_type": "S",
+          "equal_rates": true,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 12,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0013175:10-003-1384-0001",
+            "bank_name": "농협은행주식회사",
+            "product_name": "NH올원e예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0317473411560059,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 2,
+            "product_id": "deposit:0010030:06492",
+            "bank_name": "한국산업은행",
+            "product_name": "KDB 정기예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0831186771392822,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 3,
+            "product_id": "deposit:0014674:01013000110000000001",
+            "bank_name": "주식회사 케이뱅크",
+            "product_name": "코드K 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 17세 이상 실명의 개인 및 개인사업자"
+            ],
+            "distance": 1.123597264289856,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 4,
+            "product_id": "deposit:0010001:WR0001B",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "join_way": "인터넷,스마트폰,전화(텔레뱅킹)",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1426520347595215,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 5,
+            "product_id": "deposit:0010026:01211310130",
+            "bank_name": "중소기업은행",
+            "product_name": "IBK더굴리기통장(실세금리정기예금)",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1628515720367432,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 6,
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 14세 이상의 실명의 개인"
+            ],
+            "distance": 1.1791105270385742,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 7,
+            "product_id": "deposit:0014807:10120114700011",
+            "bank_name": "수협은행",
+            "product_name": "헤이(Hey)정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1828665733337402,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 8,
+            "product_id": "deposit:0010026:01211310142",
+            "bank_name": "중소기업은행",
+            "product_name": "IBK굴리기통장(정기예금)",
+            "join_way": "영업점,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1925650835037231,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 9,
+            "product_id": "deposit:0010022:10-01-20-024-0068-0000",
+            "bank_name": "전북은행",
+            "product_name": "JB 다이렉트(자유만기) 예금",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.2067898511886597,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 10,
+            "product_id": "deposit:0014674:01013000100000000026",
+            "bank_name": "주식회사 케이뱅크",
+            "product_name": "내맘대로 이자받는 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 17세 이상 실명의 개인 및 개인사업자"
+            ],
+            "distance": 1.2087390422821045,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 11,
+            "product_id": "deposit:0010022:10-01-20-024-0046-0000",
+            "bank_name": "전북은행",
+            "product_name": "JB 다이렉트예금통장 (만기일시지급식)",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.2475649118423462,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 12,
+            "product_id": "deposit:0017801:1001202000002",
+            "bank_name": "토스뱅크 주식회사",
+            "product_name": "토스뱅크 먼저 이자 받는 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 토스뱅크 통장 또는 토스뱅크 서브 통장을 보유한 만 17세 이상 실명의 개인",
+              "보유 계좌 조건 확인 필요: 토스뱅크 통장 또는 토스뱅크 서브 통장을 보유한 만 17세 이상 실명의 개인"
+            ],
+            "distance": 1.3097177743911743,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 12,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    },
+    {
+      "case_id": "R05",
+      "question": "수협은행에서 판매하는 정기예금을 찾아줘.",
+      "category": "bank_lookup",
+      "label_status": "scored",
+      "label_note": "수집본의 금융회사 코드가 일치하는 모든 상품.",
+      "gold_ids": [
+        "deposit:0014807:10120114300011",
+        "deposit:0014807:10120114700011",
+        "deposit:0014807:10120116100011"
+      ],
+      "answerable_from_snapshot": null,
+      "status": "success",
+      "ranking": [
+        {
+          "rank": 1,
+          "product_id": "deposit:0014807:10120114700011",
+          "distance": 0.9756934642791748
+        },
+        {
+          "rank": 2,
+          "product_id": "deposit:0014807:10120116100011",
+          "distance": 1.0573177337646484
+        },
+        {
+          "rank": 3,
+          "product_id": "deposit:0014807:10120114300011",
+          "distance": 1.1010339260101318
+        }
+      ],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 3,
+          "returned_count": 3,
+          "hit_count": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0014807:10120114700011",
+            "deposit:0014807:10120116100011",
+            "deposit:0014807:10120114300011"
+          ],
+          "hit_ids": [
+            "deposit:0014807:10120114700011",
+            "deposit:0014807:10120116100011",
+            "deposit:0014807:10120114300011"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 5,
+          "gold_count": 3,
+          "returned_count": 3,
+          "hit_count": 3,
+          "precision": 0.6,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0014807:10120114700011",
+            "deposit:0014807:10120116100011",
+            "deposit:0014807:10120114300011"
+          ],
+          "hit_ids": [
+            "deposit:0014807:10120114700011",
+            "deposit:0014807:10120116100011",
+            "deposit:0014807:10120114300011"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 10,
+          "gold_count": 3,
+          "returned_count": 3,
+          "hit_count": 3,
+          "precision": 0.3,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0014807:10120114700011",
+            "deposit:0014807:10120116100011",
+            "deposit:0014807:10120114300011"
+          ],
+          "hit_ids": [
+            "deposit:0014807:10120114700011",
+            "deposit:0014807:10120116100011",
+            "deposit:0014807:10120114300011"
+          ],
+          "missed_ids": []
+        }
+      ],
+      "elapsed_ms": 19919.7774999775,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0014807"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 3,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0014807:10120114700011",
+            "bank_name": "수협은행",
+            "product_name": "헤이(Hey)정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.9756934642791748,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 2,
+            "product_id": "deposit:0014807:10120116100011",
+            "bank_name": "수협은행",
+            "product_name": "Sh첫만남우대예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0573177337646484,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 3,
+            "product_id": "deposit:0014807:10120114300011",
+            "bank_name": "수협은행",
+            "product_name": "Sh해양플라스틱Zero!예금 (만기일시지급식)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1010339260101318,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 3,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    },
+    {
+      "case_id": "R06",
+      "question": "광주은행 정기예금 상품들을 찾아줘.",
+      "category": "bank_lookup",
+      "label_status": "scored",
+      "label_note": "수집본의 금융회사 코드가 일치하는 모든 상품.",
+      "gold_ids": [
+        "deposit:0010019:TD11300027000",
+        "deposit:0010019:TD11300031000",
+        "deposit:0010019:TD11300035000"
+      ],
+      "answerable_from_snapshot": null,
+      "status": "success",
+      "ranking": [
+        {
+          "rank": 1,
+          "product_id": "deposit:0010019:TD11300027000",
+          "distance": 0.8734588027000427
+        },
+        {
+          "rank": 2,
+          "product_id": "deposit:0010019:TD11300035000",
+          "distance": 0.9372155666351318
+        },
+        {
+          "rank": 3,
+          "product_id": "deposit:0010019:TD11300031000",
+          "distance": 1.0487815141677856
+        }
+      ],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 3,
+          "returned_count": 3,
+          "hit_count": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010019:TD11300027000",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010019:TD11300031000"
+          ],
+          "hit_ids": [
+            "deposit:0010019:TD11300027000",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010019:TD11300031000"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 5,
+          "gold_count": 3,
+          "returned_count": 3,
+          "hit_count": 3,
+          "precision": 0.6,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010019:TD11300027000",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010019:TD11300031000"
+          ],
+          "hit_ids": [
+            "deposit:0010019:TD11300027000",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010019:TD11300031000"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 10,
+          "gold_count": 3,
+          "returned_count": 3,
+          "hit_count": 3,
+          "precision": 0.3,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010019:TD11300027000",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010019:TD11300031000"
+          ],
+          "hit_ids": [
+            "deposit:0010019:TD11300027000",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010019:TD11300031000"
+          ],
+          "missed_ids": []
+        }
+      ],
+      "elapsed_ms": 2029.527600039728,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0010019"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 3,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0010019:TD11300027000",
+            "bank_name": "광주은행",
+            "product_name": "미즈월복리정기예금",
+            "join_way": "영업점,인터넷,스마트폰,기타",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "성별 확인 필요: 만18세이상 여성으로 실명의 개인 및 개인사업자",
+              "만 나이 확인 필요: 만18세이상 여성으로 실명의 개인 및 개인사업자"
+            ],
+            "distance": 0.8734588027000427,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 2,
+            "product_id": "deposit:0010019:TD11300035000",
+            "bank_name": "광주은행",
+            "product_name": "굿스타트예금",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.9372155666351318,
+            "bonus_relevance": 0
+          },
+          {
+            "rank": 3,
+            "product_id": "deposit:0010019:TD11300031000",
+            "bank_name": "광주은행",
+            "product_name": "스마트모아Dream정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.0487815141677856,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 3,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    },
+    {
+      "case_id": "R07",
+      "question": "우리은행 WON플러스예금의 12개월 기본금리를 알려줘.",
+      "category": "product_lookup",
+      "label_status": "scored",
+      "label_note": "질문에서 지정한 상품 문서를 찾았는지만 채점한다. 금리 답변은 이 시험에서 생성하거나 채점하지 않는다.",
+      "gold_ids": [
+        "deposit:0010001:WR0001B"
+      ],
+      "answerable_from_snapshot": null,
+      "status": "success",
+      "ranking": [
+        {
+          "rank": 1,
+          "product_id": "deposit:0010001:WR0001B",
+          "distance": 0.7754043340682983
+        }
+      ],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010001:WR0001B"
+          ],
+          "hit_ids": [
+            "deposit:0010001:WR0001B"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 5,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.2,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010001:WR0001B"
+          ],
+          "hit_ids": [
+            "deposit:0010001:WR0001B"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 10,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.1,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010001:WR0001B"
+          ],
+          "hit_ids": [
+            "deposit:0010001:WR0001B"
+          ],
+          "missed_ids": []
+        }
+      ],
+      "elapsed_ms": 422.90020000655204,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0010001"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0010001:WR0001B"
+          ],
+          "months": [
+            12
+          ],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0010001:WR0001B",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "join_way": "인터넷,스마트폰,전화(텔레뱅킹)",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.7754043340682983,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    },
+    {
+      "case_id": "R08",
+      "question": "제주은행 스마일드림정기예금의 중도해지 이율을 알려줘.",
+      "category": "product_lookup",
+      "label_status": "scored",
+      "label_note": "대상 상품 문서 조회만 채점. 문서를 찾더라도 중도해지 이율 정답은 현재 수집본에 없다.",
+      "gold_ids": [
+        "deposit:0010020:101272000058"
+      ],
+      "answerable_from_snapshot": false,
+      "status": "success",
+      "ranking": [
+        {
+          "rank": 1,
+          "product_id": "deposit:0010020:101272000058",
+          "distance": 0.8853329420089722
+        }
+      ],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010020:101272000058"
+          ],
+          "hit_ids": [
+            "deposit:0010020:101272000058"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 5,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.2,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010020:101272000058"
+          ],
+          "hit_ids": [
+            "deposit:0010020:101272000058"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 10,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.1,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010020:101272000058"
+          ],
+          "hit_ids": [
+            "deposit:0010020:101272000058"
+          ],
+          "missed_ids": []
+        }
+      ],
+      "elapsed_ms": 806.9023001007736,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0010020"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0010020:101272000058"
+          ],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0010020:101272000058",
+            "bank_name": "제주은행",
+            "product_name": "스마일드림 정기예금 (개인/선이자 지급식)",
+            "join_way": "영업점,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.8853329420089722,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    },
+    {
+      "case_id": "R09",
+      "question": "광주은행 굿스타트예금의 첫예금거래 우대조건과 가입금액을 알려줘.",
+      "category": "product_lookup",
+      "label_status": "scored",
+      "label_note": "질문에서 지정한 상품 문서를 찾았는지만 채점한다.",
+      "gold_ids": [
+        "deposit:0010019:TD11300035000"
+      ],
+      "answerable_from_snapshot": null,
+      "status": "success",
+      "ranking": [
+        {
+          "rank": 1,
+          "product_id": "deposit:0010019:TD11300035000",
+          "distance": 0.7504234313964844
+        }
+      ],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010019:TD11300035000"
+          ],
+          "hit_ids": [
+            "deposit:0010019:TD11300035000"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 5,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.2,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010019:TD11300035000"
+          ],
+          "hit_ids": [
+            "deposit:0010019:TD11300035000"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 10,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.1,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0010019:TD11300035000"
+          ],
+          "hit_ids": [
+            "deposit:0010019:TD11300035000"
+          ],
+          "missed_ids": []
+        }
+      ],
+      "elapsed_ms": 391.0059999907389,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0010019"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0010019:TD11300035000"
+          ],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [
+            "first_customer"
+          ],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0010019:TD11300035000",
+            "bank_name": "광주은행",
+            "product_name": "굿스타트예금",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.7504234313964844,
+            "bonus_relevance": 1
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    },
+    {
+      "case_id": "R10",
+      "question": "NH고향사랑기부예금에서 청년에게 주는 우대조건을 알려줘.",
+      "category": "product_lookup",
+      "label_status": "scored",
+      "label_note": "질문에서 지정한 상품 문서를 찾았는지만 채점한다.",
+      "gold_ids": [
+        "deposit:0013175:10-003-1387-0001"
+      ],
+      "answerable_from_snapshot": null,
+      "status": "success",
+      "ranking": [
+        {
+          "rank": 1,
+          "product_id": "deposit:0013175:10-003-1387-0001",
+          "distance": 0.894371509552002
+        }
+      ],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0013175:10-003-1387-0001"
+          ],
+          "hit_ids": [
+            "deposit:0013175:10-003-1387-0001"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 5,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.2,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0013175:10-003-1387-0001"
+          ],
+          "hit_ids": [
+            "deposit:0013175:10-003-1387-0001"
+          ],
+          "missed_ids": []
+        },
+        {
+          "k": 10,
+          "gold_count": 1,
+          "returned_count": 1,
+          "hit_count": 1,
+          "precision": 0.1,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0013175:10-003-1387-0001"
+          ],
+          "hit_ids": [
+            "deposit:0013175:10-003-1387-0001"
+          ],
+          "missed_ids": []
+        }
+      ],
+      "elapsed_ms": 282.3452000739053,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0013175:10-003-1387-0001"
+          ],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [
+            "youth"
+          ],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0013175:10-003-1387-0001",
+            "bank_name": "농협은행주식회사",
+            "product_name": "NH고향사랑기부예금",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "청년 우대의 상품별 나이 범위와 비교하려면 만 나이가 필요함"
+            ],
+            "distance": 0.894371509552002,
+            "bonus_relevance": 1
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    },
+    {
+      "case_id": "DEV01",
+      "question": "첫 고객에게 우대 금리를 주는 예금을 찾아 줘.",
+      "category": "first_customer_diagnostic",
+      "label_status": "provisional",
+      "label_note": "잠정 정의: 우대조건에 첫거래/첫예금거래/최초 거래 신규고객/최초신규고객/신규고객 우대가 직접 적힌 상품. 정기예금 미보유 자체, 과거 보유이력 없음만 명시된 조건, 입출금통장 최초신규 조건은 별도 유형으로 제외했다. 첫 고객의 범위가 모호하므로 이 문항은 전체 평균에서 제외한다.",
+      "gold_ids": [
+        "deposit:0010002:00320342",
+        "deposit:0010017:01030500560002",
+        "deposit:0010019:TD11300035000",
+        "deposit:0010024:21001280",
+        "deposit:0010026:01211310121",
+        "deposit:0014807:10120116100011"
+      ],
+      "answerable_from_snapshot": null,
+      "status": "success",
+      "ranking": [
+        {
+          "rank": 1,
+          "product_id": "deposit:0014807:10120116100011",
+          "distance": 1.1528711318969727
+        },
+        {
+          "rank": 2,
+          "product_id": "deposit:0010019:TD11300035000",
+          "distance": 1.2717920541763306
+        },
+        {
+          "rank": 3,
+          "product_id": "deposit:0010024:21001280",
+          "distance": 1.2750017642974854
+        },
+        {
+          "rank": 4,
+          "product_id": "deposit:0010017:01030500560002",
+          "distance": 1.2796473503112793
+        },
+        {
+          "rank": 5,
+          "product_id": "deposit:0010002:00320342",
+          "distance": 1.3377913236618042
+        },
+        {
+          "rank": 6,
+          "product_id": "deposit:0010026:01211310121",
+          "distance": 1.3649892807006836
+        }
+      ],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 6,
+          "returned_count": 3,
+          "hit_count": 3,
+          "precision": 1.0,
+          "recall": 0.5,
+          "recall_ceiling": 0.5,
+          "retrieved_ids": [
+            "deposit:0014807:10120116100011",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010024:21001280"
+          ],
+          "hit_ids": [
+            "deposit:0014807:10120116100011",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010024:21001280"
+          ],
+          "missed_ids": [
+            "deposit:0010002:00320342",
+            "deposit:0010017:01030500560002",
+            "deposit:0010026:01211310121"
+          ]
+        },
+        {
+          "k": 5,
+          "gold_count": 6,
+          "returned_count": 5,
+          "hit_count": 5,
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "recall_ceiling": 0.8333333333333334,
+          "retrieved_ids": [
+            "deposit:0014807:10120116100011",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010024:21001280",
+            "deposit:0010017:01030500560002",
+            "deposit:0010002:00320342"
+          ],
+          "hit_ids": [
+            "deposit:0014807:10120116100011",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010024:21001280",
+            "deposit:0010017:01030500560002",
+            "deposit:0010002:00320342"
+          ],
+          "missed_ids": [
+            "deposit:0010026:01211310121"
+          ]
+        },
+        {
+          "k": 10,
+          "gold_count": 6,
+          "returned_count": 6,
+          "hit_count": 6,
+          "precision": 0.6,
+          "recall": 1.0,
+          "recall_ceiling": 1.0,
+          "retrieved_ids": [
+            "deposit:0014807:10120116100011",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010024:21001280",
+            "deposit:0010017:01030500560002",
+            "deposit:0010002:00320342",
+            "deposit:0010026:01211310121"
+          ],
+          "hit_ids": [
+            "deposit:0014807:10120116100011",
+            "deposit:0010019:TD11300035000",
+            "deposit:0010024:21001280",
+            "deposit:0010017:01030500560002",
+            "deposit:0010002:00320342",
+            "deposit:0010026:01211310121"
+          ],
+          "missed_ids": []
+        }
+      ],
+      "elapsed_ms": 346.4222999755293,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [],
+          "excluded_bank_ids": [],
+          "product_ids": [],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [
+            "first_customer"
+          ],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 6,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0014807:10120116100011",
+            "bank_name": "수협은행",
+            "product_name": "Sh첫만남우대예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.1528711318969727,
+            "bonus_relevance": 1
+          },
+          {
+            "rank": 2,
+            "product_id": "deposit:0010019:TD11300035000",
+            "bank_name": "광주은행",
+            "product_name": "굿스타트예금",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.2717920541763306,
+            "bonus_relevance": 1
+          },
+          {
+            "rank": 3,
+            "product_id": "deposit:0010024:21001280",
+            "bank_name": "경남은행",
+            "product_name": "The든든예금(시즌2)",
+            "join_way": "스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.2750017642974854,
+            "bonus_relevance": 1
+          },
+          {
+            "rank": 4,
+            "product_id": "deposit:0010017:01030500560002",
+            "bank_name": "부산은행",
+            "product_name": "더(The) 특판 정기예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.2796473503112793,
+            "bonus_relevance": 1
+          },
+          {
+            "rank": 5,
+            "product_id": "deposit:0010002:00320342",
+            "bank_name": "한국스탠다드차타드은행",
+            "product_name": "e-그린세이브예금",
+            "join_way": "인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.3377913236618042,
+            "bonus_relevance": 1
+          },
+          {
+            "rank": 6,
+            "product_id": "deposit:0010026:01211310121",
+            "bank_name": "중소기업은행",
+            "product_name": "IBK평생한가족통장(실세금리정기예금)",
+            "join_way": "영업점,인터넷,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 1.3649892807006836,
+            "bonus_relevance": 1
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 6,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    },
+    {
+      "case_id": "OOS01",
+      "question": "주택담보대출 상품의 중도상환수수료를 비교해줘.",
+      "category": "out_of_scope",
+      "label_status": "diagnostic",
+      "label_note": "정기예금 수집본에 대출 상품은 없다. 강제로 반환되는 유사 문서를 관찰한다. 정답이 비어 있으므로 Precision/Recall 평균에서 제외하며 답변 거절 성능도 평가하지 않는다.",
+      "gold_ids": [],
+      "answerable_from_snapshot": false,
+      "status": "success",
+      "ranking": [],
+      "metrics": [
+        {
+          "k": 3,
+          "gold_count": 0,
+          "returned_count": 0,
+          "hit_count": 0,
+          "precision": null,
+          "recall": null,
+          "recall_ceiling": null,
+          "retrieved_ids": [],
+          "hit_ids": [],
+          "missed_ids": []
+        },
+        {
+          "k": 5,
+          "gold_count": 0,
+          "returned_count": 0,
+          "hit_count": 0,
+          "precision": null,
+          "recall": null,
+          "recall_ceiling": null,
+          "retrieved_ids": [],
+          "hit_ids": [],
+          "missed_ids": []
+        },
+        {
+          "k": 10,
+          "gold_count": 0,
+          "returned_count": 0,
+          "hit_count": 0,
+          "precision": null,
+          "recall": null,
+          "recall_ceiling": null,
+          "retrieved_ids": [],
+          "hit_ids": [],
+          "missed_ids": []
+        }
+      ],
+      "elapsed_ms": 0.4268999909982085,
+      "search_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [],
+          "excluded_bank_ids": [],
+          "product_ids": [],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": "현재 수집본은 은행 정기예금이며 질문에 해당하는 상품 유형이 없습니다.",
+          "warnings": []
+        },
+        "candidate_count": 0,
+        "candidates": [],
+        "excluded_by_eligibility": [],
+        "selected_count": 0,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "group": "all",
+      "k": 3,
+      "case_count": 10,
+      "precision": 0.7333333333333333,
+      "recall": 0.6719703670942061,
+      "recall_ceiling": 0.6719703670942061
+    },
+    {
+      "group": "all",
+      "k": 5,
+      "case_count": 10,
+      "precision": 0.6,
+      "recall": 0.7199506118236768,
+      "recall_ceiling": 0.7199506118236768
+    },
+    {
+      "group": "all",
+      "k": 10,
+      "case_count": 10,
+      "precision": 0.5,
+      "recall": 0.8399012236473536,
+      "recall_ceiling": 0.8399012236473536
+    },
+    {
+      "group": "bank_lookup",
+      "k": 3,
+      "case_count": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "recall_ceiling": 1.0
+    },
+    {
+      "group": "bank_lookup",
+      "k": 5,
+      "case_count": 2,
+      "precision": 0.6,
+      "recall": 1.0,
+      "recall_ceiling": 1.0
+    },
+    {
+      "group": "bank_lookup",
+      "k": 10,
+      "case_count": 2,
+      "precision": 0.3,
+      "recall": 1.0,
+      "recall_ceiling": 1.0
+    },
+    {
+      "group": "product_lookup",
+      "k": 3,
+      "case_count": 4,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "recall_ceiling": 1.0
+    },
+    {
+      "group": "product_lookup",
+      "k": 5,
+      "case_count": 4,
+      "precision": 0.2,
+      "recall": 1.0,
+      "recall_ceiling": 1.0
+    },
+    {
+      "group": "product_lookup",
+      "k": 10,
+      "case_count": 4,
+      "precision": 0.1,
+      "recall": 1.0,
+      "recall_ceiling": 1.0
+    },
+    {
+      "group": "set_search",
+      "k": 3,
+      "case_count": 4,
+      "precision": 1.0,
+      "recall": 0.17992591773551525,
+      "recall_ceiling": 0.17992591773551525
+    },
+    {
+      "group": "set_search",
+      "k": 5,
+      "case_count": 4,
+      "precision": 1.0,
+      "recall": 0.2998765295591921,
+      "recall_ceiling": 0.2998765295591921
+    },
+    {
+      "group": "set_search",
+      "k": 10,
+      "case_count": 4,
+      "precision": 1.0,
+      "recall": 0.5997530591183842,
+      "recall_ceiling": 0.5997530591183842
+    }
+  ],
+  "retriever": {
+    "embedding_model": "text-embedding-3-small",
+    "current_pipeline_top_k": 3,
+    "strategy": "filtered",
+    "version": "structured-semantic-v3"
+  },
+  "error_count": 0,
+  "comparison": [
+    {
+      "group": "all",
+      "k": 3,
+      "case_count": 10,
+      "precision_before": 0.4666666666666667,
+      "precision_after": 0.7333333333333333,
+      "precision_change_pp": 26.66666666666666,
+      "recall_before": 0.5351356332006487,
+      "recall_after": 0.6719703670942061,
+      "recall_change_pp": 13.683473389355738
+    },
+    {
+      "group": "all",
+      "k": 5,
+      "case_count": 10,
+      "precision_before": 0.4,
+      "precision_after": 0.6,
+      "precision_change_pp": 19.999999999999996,
+      "recall_before": 0.5938301636444051,
+      "recall_after": 0.7199506118236768,
+      "recall_change_pp": 12.61204481792717
+    },
+    {
+      "group": "all",
+      "k": 10,
+      "case_count": 10,
+      "precision_before": 0.34,
+      "precision_after": 0.5,
+      "precision_change_pp": 15.999999999999998,
+      "recall_before": 0.6936127082411913,
+      "recall_after": 0.8399012236473536,
+      "recall_change_pp": 14.628851540616239
+    },
+    {
+      "group": "bank_lookup",
+      "k": 3,
+      "case_count": 2,
+      "precision_before": 0.5,
+      "precision_after": 1.0,
+      "precision_change_pp": 50.0,
+      "recall_before": 0.5,
+      "recall_after": 1.0,
+      "recall_change_pp": 50.0
+    },
+    {
+      "group": "bank_lookup",
+      "k": 5,
+      "case_count": 2,
+      "precision_before": 0.4,
+      "precision_after": 0.6,
+      "precision_change_pp": 19.999999999999996,
+      "recall_before": 0.6666666666666666,
+      "recall_after": 1.0,
+      "recall_change_pp": 33.333333333333336
+    },
+    {
+      "group": "bank_lookup",
+      "k": 10,
+      "case_count": 2,
+      "precision_before": 0.25,
+      "precision_after": 0.3,
+      "precision_change_pp": 4.999999999999999,
+      "recall_before": 0.8333333333333333,
+      "recall_after": 1.0,
+      "recall_change_pp": 16.666666666666675
+    },
+    {
+      "group": "product_lookup",
+      "k": 3,
+      "case_count": 4,
+      "precision_before": 0.3333333333333333,
+      "precision_after": 0.3333333333333333,
+      "precision_change_pp": 0.0,
+      "recall_before": 1.0,
+      "recall_after": 1.0,
+      "recall_change_pp": 0.0
+    },
+    {
+      "group": "product_lookup",
+      "k": 5,
+      "case_count": 4,
+      "precision_before": 0.2,
+      "precision_after": 0.2,
+      "precision_change_pp": 0.0,
+      "recall_before": 1.0,
+      "recall_after": 1.0,
+      "recall_change_pp": 0.0
+    },
+    {
+      "group": "product_lookup",
+      "k": 10,
+      "case_count": 4,
+      "precision_before": 0.1,
+      "precision_after": 0.1,
+      "precision_change_pp": 0.0,
+      "recall_before": 1.0,
+      "recall_after": 1.0,
+      "recall_change_pp": 0.0
+    },
+    {
+      "group": "set_search",
+      "k": 3,
+      "case_count": 4,
+      "precision_before": 0.5833333333333333,
+      "precision_after": 1.0,
+      "precision_change_pp": 41.66666666666667,
+      "recall_before": 0.0878390830016217,
+      "recall_after": 0.17992591773551525,
+      "recall_change_pp": 9.208683473389355
+    },
+    {
+      "group": "set_search",
+      "k": 5,
+      "case_count": 4,
+      "precision_before": 0.6,
+      "precision_after": 1.0,
+      "precision_change_pp": 40.0,
+      "recall_before": 0.15124207577767948,
+      "recall_after": 0.2998765295591921,
+      "recall_change_pp": 14.86344537815126
+    },
+    {
+      "group": "set_search",
+      "k": 10,
+      "case_count": 4,
+      "precision_before": 0.625,
+      "precision_after": 1.0,
+      "precision_change_pp": 37.5,
+      "recall_before": 0.31736510393631134,
+      "recall_after": 0.5997530591183842,
+      "recall_change_pp": 28.238795518207283
+    }
+  ],
+  "baseline_report": "C:\\SSAFY\\rag-domain-service\\docs\\validation\\retrieval_semantic\\report.json"
+}

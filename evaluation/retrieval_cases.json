@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "dataset_id": "fss-deposit-retrieval-dev-20261021-v1",
+  "snapshot_sha256": "ca9725272ad0ed41c782a209d6649be934bf8ea19adfb04cbb34ce2d76a5138b",
+  "purpose": "현재 수집본에서 검색 실패를 진단하기 위한 공개 개발 문제. 최종 성능 검증용 비공개 평가셋이 아니다.",
+  "cases": [
+    {
+      "id": "R01", "category": "set_search", "status": "scored",
+      "question": "스마트폰으로 가입할 수 있는 정기예금을 찾아줘.",
+      "gold_rule": {"op": "join_way_contains", "value": "스마트폰"},
+      "label_note": "가입방법에 스마트폰이 직접 포함된 상품. 인터넷만 있는 상품은 포함하지 않는다."
+    },
+    {
+      "id": "R02", "category": "set_search", "status": "scored",
+      "question": "영업점에서 가입할 수 있는 정기예금을 찾아줘.",
+      "gold_rule": {"op": "join_way_contains", "value": "영업점"},
+      "label_note": "가입방법에 영업점이 직접 포함된 상품."
+    },
+    {
+      "id": "R03", "category": "set_search", "status": "scored",
+      "question": "36개월 단리 기본금리가 공시된 정기예금을 찾아줘.",
+      "gold_rule": {"op": "rate_option", "months": "36", "rate_type": "S"},
+      "label_note": "36개월 단리 옵션의 기본금리가 null이 아닌 상품. 기간 가입 가능 여부를 추정하지 않는다."
+    },
+    {
+      "id": "R04", "category": "set_search", "status": "scored",
+      "question": "12개월 단리 기본금리와 최고금리가 같은 정기예금을 찾아줘.",
+      "gold_rule": {"op": "equal_rates", "months": "12", "rate_type": "S"},
+      "label_note": "두 금리 모두 공시되어 있고 수치가 같은 상품. 우대조건이 없다고 일반화하지 않는다."
+    },
+    {
+      "id": "R05", "category": "bank_lookup", "status": "scored",
+      "question": "수협은행에서 판매하는 정기예금을 찾아줘.",
+      "gold_rule": {"op": "bank_id", "value": "0014807"},
+      "label_note": "수집본의 금융회사 코드가 일치하는 모든 상품."
+    },
+    {
+      "id": "R06", "category": "bank_lookup", "status": "scored",
+      "question": "광주은행 정기예금 상품들을 찾아줘.",
+      "gold_rule": {"op": "bank_id", "value": "0010019"},
+      "label_note": "수집본의 금융회사 코드가 일치하는 모든 상품."
+    },
+    {
+      "id": "R07", "category": "product_lookup", "status": "scored",
+      "question": "우리은행 WON플러스예금의 12개월 기본금리를 알려줘.",
+      "gold_rule": {"op": "product_ids", "ids": ["deposit:0010001:WR0001B"]},
+      "label_note": "질문에서 지정한 상품 문서를 찾았는지만 채점한다. 금리 답변은 이 시험에서 생성하거나 채점하지 않는다."
+    },
+    {
+      "id": "R08", "category": "product_lookup", "status": "scored",
+      "question": "제주은행 스마일드림정기예금의 중도해지 이율을 알려줘.",
+      "gold_rule": {"op": "product_ids", "ids": ["deposit:0010020:101272000058"]},
+      "answerable_from_snapshot": false,
+      "label_note": "대상 상품 문서 조회만 채점. 문서를 찾더라도 중도해지 이율 정답은 현재 수집본에 없다."
+    },
+    {
+      "id": "R09", "category": "product_lookup", "status": "scored",
+      "question": "광주은행 굿스타트예금의 첫예금거래 우대조건과 가입금액을 알려줘.",
+      "gold_rule": {"op": "product_ids", "ids": ["deposit:0010019:TD11300035000"]},
+      "label_note": "질문에서 지정한 상품 문서를 찾았는지만 채점한다."
+    },
+    {
+      "id": "R10", "category": "product_lookup", "status": "scored",
+      "question": "NH고향사랑기부예금에서 청년에게 주는 우대조건을 알려줘.",
+      "gold_rule": {"op": "product_ids", "ids": ["deposit:0013175:10-003-1387-0001"]},
+      "label_note": "질문에서 지정한 상품 문서를 찾았는지만 채점한다."
+    },
+    {
+      "id": "DEV01", "category": "first_customer_diagnostic", "status": "provisional",
+      "question": "첫 고객에게 우대 금리를 주는 예금을 찾아 줘.",
+      "aliases": ["첫 거래 고객에게 우대금리를 주는 예금을 찾아줘"],
+      "gold_rule": {
+        "op": "product_ids",
+        "ids": [
+          "deposit:0010002:00320342",
+          "deposit:0010017:01030500560002",
+          "deposit:0010019:TD11300035000",
+          "deposit:0010024:21001280",
+          "deposit:0010026:01211310121",
+          "deposit:0014807:10120116100011"
+        ]
+      },
+      "evidence_quotes": {
+        "deposit:0010002:00320342": "최초 거래 신규고객",
+        "deposit:0010017:01030500560002": "신규고객 또는 정기예금 중도해지고객",
+        "deposit:0010019:TD11300035000": "첫예금거래",
+        "deposit:0010024:21001280": "신규고객 우대",
+        "deposit:0010026:01211310121": "최초신규고객",
+        "deposit:0014807:10120116100011": "첫거래우대"
+      },
+      "label_note": "잠정 정의: 우대조건에 첫거래/첫예금거래/최초 거래 신규고객/최초신규고객/신규고객 우대가 직접 적힌 상품. 정기예금 미보유 자체, 과거 보유이력 없음만 명시된 조건, 입출금통장 최초신규 조건은 별도 유형으로 제외했다. 첫 고객의 범위가 모호하므로 이 문항은 전체 평균에서 제외한다."
+    },
+    {
+      "id": "OOS01", "category": "out_of_scope", "status": "diagnostic",
+      "question": "주택담보대출 상품의 중도상환수수료를 비교해줘.",
+      "gold_rule": {"op": "product_ids", "ids": []},
+      "answerable_from_snapshot": false,
+      "label_note": "정기예금 수집본에 대출 상품은 없다. 강제로 반환되는 유사 문서를 관찰한다. 정답이 비어 있으므로 Precision/Recall 평균에서 제외하며 답변 거절 성능도 평가하지 않는다."
+    }
+  ]
+}

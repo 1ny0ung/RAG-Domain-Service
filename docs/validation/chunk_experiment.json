@@ -1,0 +1,29 @@
+{
+  "note": "동일 본문을 분할한 저장량 실험. 새 임베딩·답변 평가를 하지 않음.",
+  "results": [
+    {
+      "chunk_size": 600,
+      "chunk_overlap": 100,
+      "chunk_count": 17,
+      "total_chunk_characters": 8911,
+      "max_actual_chunk_length": 600,
+      "document_count": 2
+    },
+    {
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "chunk_count": 12,
+      "total_chunk_characters": 8910,
+      "max_actual_chunk_length": 1000,
+      "document_count": 2
+    },
+    {
+      "chunk_size": 1600,
+      "chunk_overlap": 200,
+      "chunk_count": 8,
+      "total_chunk_characters": 8111,
+      "max_actual_chunk_length": 1599,
+      "document_count": 2
+    }
+  ]
+}

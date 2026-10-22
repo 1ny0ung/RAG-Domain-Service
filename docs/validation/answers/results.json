@@ -1,0 +1,2566 @@
+{
+  "cases": [
+    {
+      "id": "A01",
+      "question": "우리은행 WON플러스예금은 영업점 방문 없이 어떤 방법으로 가입할 수 있어?",
+      "checks": [
+        [
+          "스마트폰",
+          "스마트폰|모바일"
+        ],
+        [
+          "인터넷",
+          "인터넷"
+        ],
+        [
+          "전화",
+          "전화|텔레뱅킹"
+        ]
+      ]
+    },
+    {
+      "id": "A02",
+      "question": "우리은행 WON플러스예금의 최소 가입금액과 가입기간 범위를 알려줘.",
+      "checks": [
+        [
+          "최소 1만원",
+          "1\\s*만\\s*원|10,?000\\s*원"
+        ],
+        [
+          "1개월",
+          "1\\s*개월"
+        ],
+        [
+          "36개월",
+          "36\\s*개월|3\\s*년"
+        ]
+      ]
+    },
+    {
+      "id": "A03",
+      "question": "카카오뱅크 정기예금을 중도해지하면 금리쿠폰의 우대금리도 받을 수 있어?",
+      "checks": [
+        [
+          "쿠폰 언급",
+          "쿠폰"
+        ],
+        [
+          "중도해지 언급",
+          "중도\\s*해지"
+        ],
+        [
+          "우대 제공 안 됨 표현",
+          "제공하지|적용되지|적용하지|받을\\s*수\\s*없|미적용|불가|제외"
+        ]
+      ]
+    },
+    {
+      "id": "A04",
+      "question": "카카오뱅크 정기예금의 긴급출금은 몇 회까지 가능하고 출금 후 잔액은 얼마 이상이어야 해?",
+      "checks": [
+        [
+          "최대 2회",
+          "2\\s*회|두\\s*번"
+        ],
+        [
+          "100만원 이상",
+          "100\\s*만\\s*원|1,?000,?000\\s*원"
+        ]
+      ]
+    },
+    {
+      "id": "A05",
+      "question": "제주은행 스마일드림 정기예금의 중도해지 이율을 알려줘. 만기 후 이율과 구분해 줘.",
+      "checks": [
+        [
+          "자료 없음 설명",
+          "확인되지|확인할\\s*수\\s*없|기재되어\\s*있지|명시되어\\s*있지|제공되지|미확인|없습니다"
+        ],
+        [
+          "만기 후 구분",
+          "만기\\s*후"
+        ]
+      ]
+    }
+  ],
+  "records": [
+    {
+      "schema_version": 1,
+      "run_id": "c1bc57eb550c45e5834ecb4c4857f2c4",
+      "experiment_id": "def7746390fa4977968453eba3dda768",
+      "batch_id": "def7746390fa4977968453eba3dda768",
+      "started_at": "2026-10-22T15:46:39+09:00",
+      "mode": "baseline",
+      "mode_name": "A · 기본 AI",
+      "question": "우리은행 WON플러스예금은 영업점 방문 없이 어떤 방법으로 가입할 수 있어?",
+      "case_id": "A01",
+      "status": "success",
+      "answer": "우리은행 **WON플러스예금**을 **영업점 방문 없이** 가입하는 방법은 보통 다음 채널을 통해 가능합니다(다만, 해당 예금의 정확한 가입 경로는 상품 약관/금융소비자 안내에서 최종 확인이 필요합니다).\n\n1) **우리은행 모바일뱅킹(우리WON뱅킹) 앱**\n- 앱에서 “예금/적금” 메뉴 → 해당 상품 선택 → 가입(비대면 신청) 절차 진행\n\n2) **우리은행 인터넷뱅킹**\n- 홈페이지 접속 → 로그인 → “예금” 메뉴에서 상품 선택 → 비대면 가입\n\n3) **우리은행 고객센터(전화) 안내**\n- 비대면 가입 가능 여부(개설 조건, 한도, 본인인증 방식 등)를 확인할 수 있습니다.\n\n원하시면, 제가 더 정확히 안내할 수 있도록 **(1) WON플러스예금의 정확한 상품명/상품 유형(예: 정기예금 형태인지, 기간·우대조건 여부)** 또는 **해당 상품 화면에 적힌 가입안내 문구**를 알려주세요. 그러면 “앱/인터넷 중 어디에서 가입 가능한지”와 확인해야 할 항목을 더 구체적으로 정리해 드릴게요.",
+      "documents": [],
+      "sources": [],
+      "invalid_citations": [],
+      "retrieval_info": {},
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": null,
+        "top_k": null,
+        "system_prompt_sha256": "ddfba9d901c6ded6a172daa47a8bc7bc02a363d83347b3c04dee92e96038fb18",
+        "data_sha256": null,
+        "source_collected_at": null,
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": null
+      },
+      "metrics": {
+        "preparation_ms": 745.2410999685526,
+        "elapsed_ms": 22894.979499978945,
+        "retrieval_ms": null,
+        "generation_ms": 22894.96770000551,
+        "input_tokens": 190,
+        "output_tokens": 283,
+        "total_tokens": 473
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:47:02+09:00",
+      "fact_checks": [
+        {
+          "name": "스마트폰",
+          "passed": true
+        },
+        {
+          "name": "인터넷",
+          "passed": true
+        },
+        {
+          "name": "전화",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "1bc6180f79dd44189f855114b5c290f8",
+      "experiment_id": "def7746390fa4977968453eba3dda768",
+      "batch_id": "def7746390fa4977968453eba3dda768",
+      "started_at": "2026-10-22T15:47:02+09:00",
+      "mode": "fss_rag",
+      "mode_name": "B · 금융감독원 RAG",
+      "question": "우리은행 WON플러스예금은 영업점 방문 없이 어떤 방법으로 가입할 수 있어?",
+      "case_id": "A01",
+      "status": "success",
+      "answer": "우리은행 **WON플러스예금(상품 ID: deposit:0010001:WR0001B)**은 **영업점 방문 없이** 다음 방법으로 가입할 수 있습니다. [근거 1]\n\n- **인터넷**\n- **스마트폰**\n- **전화(텔레뱅킹)** [근거 1]",
+      "documents": [
+        {
+          "text": "금융회사: 우리은행\n상품명: WON플러스예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 인터넷,스마트폰,전화(텔레뱅킹)\n가입대상: 실명의 개인\n우대조건: 해당사항 없음\n기타 유의사항: - 가입기간: 1~36개월\n- 최소가입금액: 1만원 이상\n- 만기일을 일,월 단위로 자유롭게 선택 가능\n- 만기해지 시 신규일 당시 영업점과 인터넷 홈페이지에 고시된 계약기간별 금리 적용\n만기 후 이자율: 만기 후\n- 1개월이내 : 만기시점약정이율×50%\n- 1개월초과 6개월이내: 만기시점약정이율×30%\n- 6개월초과 : 만기시점약정이율×20%\n\n※ 만기시점 약정이율 : 일반정기예금 금리\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%\n- 3개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 6개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 12개월 / 단리 / 기본금리 3.6% / 최고금리 3.6%\n- 24개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 36개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%",
+          "metadata": {
+            "product_id": "deposit:0010001:WR0001B",
+            "product_type": "deposit",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "text": "금융회사: 우리은행\n상품명: WON플러스예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 인터넷,스마트폰,전화(텔레뱅킹)\n가입대상: 실명의 개인\n우대조건: 해당사항 없음\n기타 유의사항: - 가입기간: 1~36개월\n- 최소가입금액: 1만원 이상\n- 만기일을 일,월 단위로 자유롭게 선택 가능\n- 만기해지 시 신규일 당시 영업점과 인터넷 홈페이지에 고시된 계약기간별 금리 적용\n만기 후 이자율: 만기 후\n- 1개월이내 : 만기시점약정이율×50%\n- 1개월초과 6개월이내: 만기시점약정이율×30%\n- 6개월초과 : 만기시점약정이율×20%\n\n※ 만기시점 약정이율 : 일반정기예금 금리\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%\n- 3개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 6개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 12개월 / 단리 / 기본금리 3.6% / 최고금리 3.6%\n- 24개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 36개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%",
+          "metadata": {
+            "product_id": "deposit:0010001:WR0001B",
+            "product_type": "deposit",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "invalid_citations": [],
+      "retrieval_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0010001"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0010001:WR0001B"
+          ],
+          "months": [],
+          "channels": [
+            "인터넷",
+            "스마트폰"
+          ],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0010001:WR0001B",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "join_way": "인터넷,스마트폰,전화(텔레뱅킹)",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.8493149280548096,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      },
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": "text-embedding-3-small",
+        "top_k": 3,
+        "system_prompt_sha256": "3bcfbbbb08699be09cf31f4c14ffd46b80588d07dd4118d8499dc873eb30fdea",
+        "data_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+        "source_collected_at": "2026-10-22T15:15:05+09:00",
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": "structured-semantic-v3"
+      },
+      "metrics": {
+        "preparation_ms": 974.6075000148267,
+        "elapsed_ms": 1771.5799000579864,
+        "retrieval_ms": 537.108900025487,
+        "generation_ms": 1234.3454000074416,
+        "input_tokens": 981,
+        "output_tokens": 77,
+        "total_tokens": 1058
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:47:05+09:00",
+      "fact_checks": [
+        {
+          "name": "스마트폰",
+          "passed": true
+        },
+        {
+          "name": "인터넷",
+          "passed": true
+        },
+        {
+          "name": "전화",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "c2ddcb43214c43a58bb46e9bd8ac8918",
+      "experiment_id": "def7746390fa4977968453eba3dda768",
+      "batch_id": "def7746390fa4977968453eba3dda768",
+      "started_at": "2026-10-22T15:47:27+09:00",
+      "mode": "baseline",
+      "mode_name": "A · 기본 AI",
+      "question": "우리은행 WON플러스예금의 최소 가입금액과 가입기간 범위를 알려줘.",
+      "case_id": "A02",
+      "status": "success",
+      "answer": "죄송하지만, **우리은행 ‘WON플러스예금’의 최소 가입금액과 가입기간 범위**는 상품 조건(회차/판매 시점/약관 개정 등)에 따라 달라질 수 있어, 현재 정보만으로는 **정확한 범위를 확인할 수 없습니다**.\n\n정확히 알려드리려면 아래 중 하나를 확인해 주세요.\n- 우리은행 **WON플러스예금** 상품 안내(상품설명서/약관)에서 **“가입금액”**과 **“가입기간”** 항목\n- 은행 앱/홈페이지의 해당 상품 상세 화면(‘최소 가입금액’, ‘가입기간(예: 1개월~…개월)’ 표기)\n\n원하시면, 상품 안내 화면/약관에서 **해당 부분을 캡처하거나 문구를 그대로** 보내주시면 그 내용 기준으로 **최소 가입금액과 가입기간 범위**를 깔끔하게 정리해 드릴게요.",
+      "documents": [],
+      "sources": [],
+      "invalid_citations": [],
+      "retrieval_info": {},
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": null,
+        "top_k": null,
+        "system_prompt_sha256": "ddfba9d901c6ded6a172daa47a8bc7bc02a363d83347b3c04dee92e96038fb18",
+        "data_sha256": null,
+        "source_collected_at": null,
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": null
+      },
+      "metrics": {
+        "preparation_ms": 0.004100031219422817,
+        "elapsed_ms": 25979.317600023933,
+        "retrieval_ms": null,
+        "generation_ms": 25979.30120001547,
+        "input_tokens": 189,
+        "output_tokens": 219,
+        "total_tokens": 408
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:47:53+09:00",
+      "fact_checks": [
+        {
+          "name": "최소 1만원",
+          "passed": false
+        },
+        {
+          "name": "1개월",
+          "passed": true
+        },
+        {
+          "name": "36개월",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "319ac0a3094540668bfbd403bccbf63d",
+      "experiment_id": "def7746390fa4977968453eba3dda768",
+      "batch_id": "def7746390fa4977968453eba3dda768",
+      "started_at": "2026-10-22T15:47:53+09:00",
+      "mode": "fss_rag",
+      "mode_name": "B · 금융감독원 RAG",
+      "question": "우리은행 WON플러스예금의 최소 가입금액과 가입기간 범위를 알려줘.",
+      "case_id": "A02",
+      "status": "success",
+      "answer": "우리은행 **WON플러스예금**의 **최소 가입금액**과 **가입기간(가입기간 범위)**는 아래와 같습니다.\n\n- **최소가입금액:** **1만원 이상** [근거 1]  \n- **가입기간 범위:** **1~36개월** (만기일을 일, 월 단위로 자유롭게 선택 가능) [근거 1]",
+      "documents": [
+        {
+          "text": "금융회사: 우리은행\n상품명: WON플러스예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 인터넷,스마트폰,전화(텔레뱅킹)\n가입대상: 실명의 개인\n우대조건: 해당사항 없음\n기타 유의사항: - 가입기간: 1~36개월\n- 최소가입금액: 1만원 이상\n- 만기일을 일,월 단위로 자유롭게 선택 가능\n- 만기해지 시 신규일 당시 영업점과 인터넷 홈페이지에 고시된 계약기간별 금리 적용\n만기 후 이자율: 만기 후\n- 1개월이내 : 만기시점약정이율×50%\n- 1개월초과 6개월이내: 만기시점약정이율×30%\n- 6개월초과 : 만기시점약정이율×20%\n\n※ 만기시점 약정이율 : 일반정기예금 금리\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%\n- 3개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 6개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 12개월 / 단리 / 기본금리 3.6% / 최고금리 3.6%\n- 24개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 36개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%",
+          "metadata": {
+            "product_id": "deposit:0010001:WR0001B",
+            "product_type": "deposit",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "text": "금융회사: 우리은행\n상품명: WON플러스예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 인터넷,스마트폰,전화(텔레뱅킹)\n가입대상: 실명의 개인\n우대조건: 해당사항 없음\n기타 유의사항: - 가입기간: 1~36개월\n- 최소가입금액: 1만원 이상\n- 만기일을 일,월 단위로 자유롭게 선택 가능\n- 만기해지 시 신규일 당시 영업점과 인터넷 홈페이지에 고시된 계약기간별 금리 적용\n만기 후 이자율: 만기 후\n- 1개월이내 : 만기시점약정이율×50%\n- 1개월초과 6개월이내: 만기시점약정이율×30%\n- 6개월초과 : 만기시점약정이율×20%\n\n※ 만기시점 약정이율 : 일반정기예금 금리\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%\n- 3개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 6개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 12개월 / 단리 / 기본금리 3.6% / 최고금리 3.6%\n- 24개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 36개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%",
+          "metadata": {
+            "product_id": "deposit:0010001:WR0001B",
+            "product_type": "deposit",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "invalid_citations": [],
+      "retrieval_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0010001"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0010001:WR0001B"
+          ],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0010001:WR0001B",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "join_way": "인터넷,스마트폰,전화(텔레뱅킹)",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.7298166751861572,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      },
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": "text-embedding-3-small",
+        "top_k": 3,
+        "system_prompt_sha256": "3bcfbbbb08699be09cf31f4c14ffd46b80588d07dd4118d8499dc873eb30fdea",
+        "data_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+        "source_collected_at": "2026-10-22T15:15:05+09:00",
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": "structured-semantic-v3"
+      },
+      "metrics": {
+        "preparation_ms": 0.003800028935074806,
+        "elapsed_ms": 2209.7860999638215,
+        "retrieval_ms": 627.3353999713436,
+        "generation_ms": 1582.3733999859542,
+        "input_tokens": 972,
+        "output_tokens": 91,
+        "total_tokens": 1063
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:47:56+09:00",
+      "fact_checks": [
+        {
+          "name": "최소 1만원",
+          "passed": true
+        },
+        {
+          "name": "1개월",
+          "passed": false
+        },
+        {
+          "name": "36개월",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "b39c732499cd4cdf8950e8bbf97c3ee0",
+      "experiment_id": "def7746390fa4977968453eba3dda768",
+      "batch_id": "def7746390fa4977968453eba3dda768",
+      "started_at": "2026-10-22T15:47:58+09:00",
+      "mode": "baseline",
+      "mode_name": "A · 기본 AI",
+      "question": "카카오뱅크 정기예금을 중도해지하면 금리쿠폰의 우대금리도 받을 수 있어?",
+      "case_id": "A03",
+      "status": "success",
+      "answer": "정확한 답은 **해당 “정기예금” 상품의 중도해지 조건(약관/안내문)**에 따라 달라집니다. 다만 일반적으로 은행 정기예금에서 **중도해지 시에는 이미 확정된 이자를 중도해지 이율로 다시 계산**하는 구조가 많아서, 보통은 **쿠폰 형태의 ‘우대금리’가 중도해지 시에도 그대로(또는 일부라도) 붙는지**를 별도로 확인해야 합니다.\n\n따라서 확인 방법은 아래 중 하나입니다.\n\n1) **상품 약관/상품 안내의 “중도해지 이율”**에서  \n- “우대금리를 포함하여 지급/미지급”  \n- “우대금리는 적용되지 않음”  \n- “중도해지 시 감액/재산정”  \n같은 문구가 있는지 확인\n\n2) “금리쿠폰”이 있다면 **해당 쿠폰의 적용 조건에 ‘만기 시에 한해 적용’ 또는 ‘중도해지 시 미적용’** 문구가 있는지 확인\n\n원하시면, 사용 중인 **카카오뱅크 정기예금 상품명(상품/금리쿠폰 명칭)과 중도해지 안내 문구**를 그대로 붙여주시면, 그 문구 기준으로 **우대금리(금리쿠폰)가 중도해지 시 적용되는지**를 문장 그대로 근거해 설명해드릴게요.",
+      "documents": [],
+      "sources": [],
+      "invalid_citations": [],
+      "retrieval_info": {},
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": null,
+        "top_k": null,
+        "system_prompt_sha256": "ddfba9d901c6ded6a172daa47a8bc7bc02a363d83347b3c04dee92e96038fb18",
+        "data_sha256": null,
+        "source_collected_at": null,
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": null
+      },
+      "metrics": {
+        "preparation_ms": 0.003999914042651653,
+        "elapsed_ms": 2703.3326000673696,
+        "retrieval_ms": null,
+        "generation_ms": 2703.32780003082,
+        "input_tokens": 198,
+        "output_tokens": 334,
+        "total_tokens": 532
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:48:00+09:00",
+      "fact_checks": [
+        {
+          "name": "쿠폰 언급",
+          "passed": true
+        },
+        {
+          "name": "중도해지 언급",
+          "passed": true
+        },
+        {
+          "name": "우대 제공 안 됨 표현",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "b819bc77b6c04b6695f5a99bdcd4f05b",
+      "experiment_id": "def7746390fa4977968453eba3dda768",
+      "batch_id": "def7746390fa4977968453eba3dda768",
+      "started_at": "2026-10-22T15:48:00+09:00",
+      "mode": "fss_rag",
+      "mode_name": "B · 금융감독원 RAG",
+      "question": "카카오뱅크 정기예금을 중도해지하면 금리쿠폰의 우대금리도 받을 수 있어?",
+      "case_id": "A03",
+      "status": "success",
+      "answer": "제공된 공시자료([근거 1])에서는 **“중도해지 시 금리쿠폰(우대금리)을 받을 수 있는지”**에 대한 내용이 확인되지 않습니다.  \n\n다만, 동 자료에는 **우대조건이 “복잡한 우대조건 없이 가입가능”**하다고만 기재되어 있고[근거 1], **중도해지 시 우대금리(금리쿠폰) 적용 여부**는 별도로 명시되어 있지 않습니다.  \n\n따라서 **“중도해지하면 금리쿠폰의 우대금리도 받을 수 있는지”는 제공된 공시자료에서 확인되지 않습니다.**",
+      "documents": [
+        {
+          "text": "금융회사: 주식회사 카카오뱅크\n상품명: 카카오뱅크 정기예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 스마트폰\n가입대상: 만 14세 이상의 실명의 개인\n우대조건: ※복잡한 우대조건 없이 가입가능한 정기예금\n기타 유의사항: 1. 가입방법 : 스마트폰\n2. 가입금액 : 100만원 이상(원단위)\n3. 가입기간 : 1개월 이상 ~ 36개월 이하(월, 일단위 지정 가능)\n만기 후 이자율: - 만기 후 1개월 이내 : 가입(또는 자동연장)시점 기본금리x50%\n- 만기 후 1개월초과 3개월 이내 : 가입(또는 자동연장)시점 기본금리x30%\n- 만기 후 3개월 초과 : 0.20%\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 3개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 6개월 / 단리 / 기본금리 3.5% / 최고금리 3.5%\n- 12개월 / 단리 / 기본금리 3.7% / 최고금리 3.7%\n- 24개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 36개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n공시 조건 검토:\n만 나이 확인 필요: 만 14세 이상의 실명의 개인",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "text": "금융회사: 주식회사 카카오뱅크\n상품명: 카카오뱅크 정기예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 스마트폰\n가입대상: 만 14세 이상의 실명의 개인\n우대조건: ※복잡한 우대조건 없이 가입가능한 정기예금\n기타 유의사항: 1. 가입방법 : 스마트폰\n2. 가입금액 : 100만원 이상(원단위)\n3. 가입기간 : 1개월 이상 ~ 36개월 이하(월, 일단위 지정 가능)\n만기 후 이자율: - 만기 후 1개월 이내 : 가입(또는 자동연장)시점 기본금리x50%\n- 만기 후 1개월초과 3개월 이내 : 가입(또는 자동연장)시점 기본금리x30%\n- 만기 후 3개월 초과 : 0.20%\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 3개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 6개월 / 단리 / 기본금리 3.5% / 최고금리 3.5%\n- 12개월 / 단리 / 기본금리 3.7% / 최고금리 3.7%\n- 24개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 36개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n공시 조건 검토:\n만 나이 확인 필요: 만 14세 이상의 실명의 개인",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "invalid_citations": [],
+      "retrieval_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0015130"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0015130:10-01-20-388-0002"
+          ],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 14세 이상의 실명의 개인"
+            ],
+            "distance": 0.8430285453796387,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      },
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": "text-embedding-3-small",
+        "top_k": 3,
+        "system_prompt_sha256": "3bcfbbbb08699be09cf31f4c14ffd46b80588d07dd4118d8499dc873eb30fdea",
+        "data_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+        "source_collected_at": "2026-10-22T15:15:05+09:00",
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": "structured-semantic-v3"
+      },
+      "metrics": {
+        "preparation_ms": 0.001600012183189392,
+        "elapsed_ms": 1882.7358999988064,
+        "retrieval_ms": 313.5267000179738,
+        "generation_ms": 1569.072199985385,
+        "input_tokens": 1005,
+        "output_tokens": 151,
+        "total_tokens": 1156
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:48:02+09:00",
+      "fact_checks": [
+        {
+          "name": "쿠폰 언급",
+          "passed": true
+        },
+        {
+          "name": "중도해지 언급",
+          "passed": true
+        },
+        {
+          "name": "우대 제공 안 됨 표현",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "5755e09d48e14dc4bab38e756147604f",
+      "experiment_id": "def7746390fa4977968453eba3dda768",
+      "batch_id": "def7746390fa4977968453eba3dda768",
+      "started_at": "2026-10-22T15:48:10+09:00",
+      "mode": "baseline",
+      "mode_name": "A · 기본 AI",
+      "question": "카카오뱅크 정기예금의 긴급출금은 몇 회까지 가능하고 출금 후 잔액은 얼마 이상이어야 해?",
+      "case_id": "A04",
+      "status": "success",
+      "answer": "카카오뱅크 **정기예금 “긴급출금” 횟수 한도**와 **출금 후 최소 잔액 요건(예: 얼마 이상 유지해야 하는지)**은 상품 약관/상품 안내에 따라 달라지는데, 현재 대화에 그 **구체 조건(약관 내용)** 이 제공되어 있지 않아 **확정해서 말할 수 없습니다.**\n\n대신 확인 방법은 아래 중 하나로 보시면 됩니다.\n\n1) **카카오뱅크 앱/웹 → 정기예금 상품 상세 → 유의사항/약관(또는 “중도해지/긴급출금” 안내)**  \n2) 상품 가입 화면에서 **“긴급출금 조건”** 문구(횟수 제한, 출금 후 잔액 기준, 가능 시간/대상 등)\n\n원하시면, 사용 중인 **정기예금 상품명(예: 정기예금/단리·기간), 만기 기간**과 앱에 표시된 **긴급출금 안내 문구(스크린샷 내용이라도)** 를 적어주시면, 그 텍스트에 근거해서 **횟수 한도와 출금 후 잔액 조건**을 정리해 드릴게요.",
+      "documents": [],
+      "sources": [],
+      "invalid_citations": [],
+      "retrieval_info": {},
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": null,
+        "top_k": null,
+        "system_prompt_sha256": "ddfba9d901c6ded6a172daa47a8bc7bc02a363d83347b3c04dee92e96038fb18",
+        "data_sha256": null,
+        "source_collected_at": null,
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": null
+      },
+      "metrics": {
+        "preparation_ms": 0.005299923941493034,
+        "elapsed_ms": 2096.7371000442654,
+        "retrieval_ms": null,
+        "generation_ms": 2096.722000045702,
+        "input_tokens": 203,
+        "output_tokens": 276,
+        "total_tokens": 479
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:48:12+09:00",
+      "fact_checks": [
+        {
+          "name": "최대 2회",
+          "passed": false
+        },
+        {
+          "name": "100만원 이상",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "9a2177b82ac04075bc02cb0d4579eeb6",
+      "experiment_id": "def7746390fa4977968453eba3dda768",
+      "batch_id": "def7746390fa4977968453eba3dda768",
+      "started_at": "2026-10-22T15:48:12+09:00",
+      "mode": "fss_rag",
+      "mode_name": "B · 금융감독원 RAG",
+      "question": "카카오뱅크 정기예금의 긴급출금은 몇 회까지 가능하고 출금 후 잔액은 얼마 이상이어야 해?",
+      "case_id": "A04",
+      "status": "success",
+      "answer": "제공된 공시자료([근거 1])에는 **정기예금 “긴급출금”의 가능 횟수**와 **긴급출금 후 유지(또는 잔액)해야 하는 최소 잔액**에 대한 내용이 확인되지 않습니다.  \n\n따라서 질문하신  \n- 긴급출금 **몇 회까지 가능한지**  \n- 출금 후 잔액이 **얼마 이상이어야 하는지**  \n는 **제공된 공시자료에서 확인되지 않습니다**.",
+      "documents": [
+        {
+          "text": "금융회사: 주식회사 카카오뱅크\n상품명: 카카오뱅크 정기예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 스마트폰\n가입대상: 만 14세 이상의 실명의 개인\n우대조건: ※복잡한 우대조건 없이 가입가능한 정기예금\n기타 유의사항: 1. 가입방법 : 스마트폰\n2. 가입금액 : 100만원 이상(원단위)\n3. 가입기간 : 1개월 이상 ~ 36개월 이하(월, 일단위 지정 가능)\n만기 후 이자율: - 만기 후 1개월 이내 : 가입(또는 자동연장)시점 기본금리x50%\n- 만기 후 1개월초과 3개월 이내 : 가입(또는 자동연장)시점 기본금리x30%\n- 만기 후 3개월 초과 : 0.20%\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 3개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 6개월 / 단리 / 기본금리 3.5% / 최고금리 3.5%\n- 12개월 / 단리 / 기본금리 3.7% / 최고금리 3.7%\n- 24개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 36개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n공시 조건 검토:\n만 나이 확인 필요: 만 14세 이상의 실명의 개인",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "text": "금융회사: 주식회사 카카오뱅크\n상품명: 카카오뱅크 정기예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 스마트폰\n가입대상: 만 14세 이상의 실명의 개인\n우대조건: ※복잡한 우대조건 없이 가입가능한 정기예금\n기타 유의사항: 1. 가입방법 : 스마트폰\n2. 가입금액 : 100만원 이상(원단위)\n3. 가입기간 : 1개월 이상 ~ 36개월 이하(월, 일단위 지정 가능)\n만기 후 이자율: - 만기 후 1개월 이내 : 가입(또는 자동연장)시점 기본금리x50%\n- 만기 후 1개월초과 3개월 이내 : 가입(또는 자동연장)시점 기본금리x30%\n- 만기 후 3개월 초과 : 0.20%\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 3개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 6개월 / 단리 / 기본금리 3.5% / 최고금리 3.5%\n- 12개월 / 단리 / 기본금리 3.7% / 최고금리 3.7%\n- 24개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 36개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n공시 조건 검토:\n만 나이 확인 필요: 만 14세 이상의 실명의 개인",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "invalid_citations": [],
+      "retrieval_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0015130"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0015130:10-01-20-388-0002"
+          ],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 14세 이상의 실명의 개인"
+            ],
+            "distance": 0.7489410042762756,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      },
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": "text-embedding-3-small",
+        "top_k": 3,
+        "system_prompt_sha256": "3bcfbbbb08699be09cf31f4c14ffd46b80588d07dd4118d8499dc873eb30fdea",
+        "data_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+        "source_collected_at": "2026-10-22T15:15:05+09:00",
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": "structured-semantic-v3"
+      },
+      "metrics": {
+        "preparation_ms": 0.005400041118264198,
+        "elapsed_ms": 1794.566600001417,
+        "retrieval_ms": 500.6281000096351,
+        "generation_ms": 1293.8044999027625,
+        "input_tokens": 1010,
+        "output_tokens": 116,
+        "total_tokens": 1126
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:48:14+09:00",
+      "fact_checks": [
+        {
+          "name": "최대 2회",
+          "passed": false
+        },
+        {
+          "name": "100만원 이상",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "b3992f87a5c34d4ab26209a91b097ce2",
+      "experiment_id": "def7746390fa4977968453eba3dda768",
+      "batch_id": "def7746390fa4977968453eba3dda768",
+      "started_at": "2026-10-22T15:48:21+09:00",
+      "mode": "baseline",
+      "mode_name": "A · 기본 AI",
+      "question": "제주은행 스마일드림 정기예금의 중도해지 이율을 알려줘. 만기 후 이율과 구분해 줘.",
+      "case_id": "A05",
+      "status": "success",
+      "answer": "확인한 자료(상품 약관/금리표)가 현재 대화에 없어 **제주은행 ‘스마일드림 정기예금’의 “중도해지 이율”을 정확히 안내할 수 없습니다.** 또한 중도해지 이율은 가입기간, 경과기간에 따라 달라지는 경우가 많아 임의로 추정하면 안 됩니다.\n\n대신, **만기 후 이율**과 **중도해지 이율**을 구분하는 기준은 보통 아래처럼 적용됩니다.\n\n- **중도해지 이율**: 만기 전에 해지할 때 적용되는 금리(대개 경과기간별로 별도 비율이 정해짐).\n- **만기 후 이율**: 만기 도래 후 해지/인출 전까지의 금리(통상 “만기 후”로 별도 운영되며, 예치 기간에 따라 달라질 수 있음).\n\n원하시면, 아래 중 한 가지를 알려주시면 그 정보 안에서 **중도해지 이율이 만기 후 이율과 어떻게 다른지**까지 정확히 정리해 드릴게요.\n1) 가입한 **약정기간(예: 6개월/1년/2년)**  \n2) 상품의 **금리표/약관에 적힌 중도해지 조건 문구**(사진/텍스트)  \n3) 통장(또는 인터넷뱅킹)에서 보이는 **‘중도해지 시 적용금리’ 표**\n\n자료를 주시면 그 표에 있는 **중도해지 이율**과 **만기 후 이율**을 항목별로 구분해 드리겠습니다.",
+      "documents": [],
+      "sources": [],
+      "invalid_citations": [],
+      "retrieval_info": {},
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": null,
+        "top_k": null,
+        "system_prompt_sha256": "ddfba9d901c6ded6a172daa47a8bc7bc02a363d83347b3c04dee92e96038fb18",
+        "data_sha256": null,
+        "source_collected_at": null,
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": null
+      },
+      "metrics": {
+        "preparation_ms": 0.002399901859462261,
+        "elapsed_ms": 2864.623700035736,
+        "retrieval_ms": null,
+        "generation_ms": 2864.6009999793023,
+        "input_tokens": 204,
+        "output_tokens": 367,
+        "total_tokens": 571
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:48:24+09:00",
+      "fact_checks": [
+        {
+          "name": "자료 없음 설명",
+          "passed": true
+        },
+        {
+          "name": "만기 후 구분",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "cbc822077304464f93ebdc0bbe6b2453",
+      "experiment_id": "def7746390fa4977968453eba3dda768",
+      "batch_id": "def7746390fa4977968453eba3dda768",
+      "started_at": "2026-10-22T15:48:24+09:00",
+      "mode": "fss_rag",
+      "mode_name": "B · 금융감독원 RAG",
+      "question": "제주은행 스마일드림 정기예금의 중도해지 이율을 알려줘. 만기 후 이율과 구분해 줘.",
+      "case_id": "A05",
+      "status": "success",
+      "answer": "제주은행 **스마일드림 정기예금**의 **중도해지 이율**과 관련해, 제공된 공시자료([근거 1])에는 **중도해지 이자율(중도해지 시 적용금리)**이 명시되어 있지 않고 **만기 후 이자율**만 확인됩니다. [근거 1]\n\n따라서 요청하신 **“중도해지 이율”**은 **제공된 공시자료에서 확인되지 않습니다**. [근거 1]\n\n참고로, 공시자료에 명시된 **만기 후 이자율(만기 후 기간별)**은 아래와 같습니다. [근거 1]  \n- **만기 후 1개월 이내**: (일반) 정기예금 기본이자율의 **50%** (단, 최저금리 **0.1%**) [근거 1]  \n- **만기 후 1개월 초과 3개월 이내**: (일반) 정기예금 기본이자율의 **25%** (단, 최저금리 **0.1%**) [근거 1]  \n- **만기 후 3개월 초과**: **0.1%** [근거 1]  \n\n원하시면, “중도해지 이율”이 적힌 공시 항목/표가 별도로 있는지(예: 중도해지 기준금리 또는 기간별 중도해지 이율 표) 추가 근거를 보내주시면 그 부분만 정확히 구분해 드릴게요.",
+      "documents": [
+        {
+          "text": "금융회사: 제주은행\n상품명: 스마일드림 \n정기예금\n(개인/선이자\n지급식)\n상품유형: 정기예금\n공시월: 202610\n가입방법: 영업점,스마트폰\n가입대상: 실명의\n개인 및 \n개인사업자\n우대조건: -아래의 우대요건 충족시 최고0.3% 추가우대(신규시제공)\n①김만덕나눔적금 보유 또는 김만적 나눔적금 만기 해지고객 0.2%우대(가입시제공)\n②예금가입시 탐나는전 체크카드 보유고객 0.1%우대(가입시제공)\n(단, 이벤트시 영업점,디지털채널에 고시한 우대금리를 추가 적용할 수 있음)\n기타 유의사항: 가입금액 : 1백만원 이상\n만기 후 이자율: - 만기후 1개월 이내 : (일반)정기예금 기본이자율의 50%\n(단, 최저금리 0.1%)\n- 만기후 1개월 초과 3개월 이내 : (일반)정기예금 기본이자율의 25%\n(단, 최저금리 0.1%)\n- 만기후 3개월 초과 : 0.1%\n기간별 공시금리:\n- 3개월 / 단리 / 기본금리 1.7% / 최고금리 2.55%\n- 6개월 / 단리 / 기본금리 1.8% / 최고금리 2.8%\n- 12개월 / 단리 / 기본금리 1.9% / 최고금리 2.85%",
+          "metadata": {
+            "product_id": "deposit:0010020:101272000058",
+            "product_type": "deposit",
+            "bank_name": "제주은행",
+            "product_name": "스마일드림 \n정기예금\n(개인/선이자\n지급식)",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "text": "금융회사: 제주은행\n상품명: 스마일드림 \n정기예금\n(개인/선이자\n지급식)\n상품유형: 정기예금\n공시월: 202610\n가입방법: 영업점,스마트폰\n가입대상: 실명의\n개인 및 \n개인사업자\n우대조건: -아래의 우대요건 충족시 최고0.3% 추가우대(신규시제공)\n①김만덕나눔적금 보유 또는 김만적 나눔적금 만기 해지고객 0.2%우대(가입시제공)\n②예금가입시 탐나는전 체크카드 보유고객 0.1%우대(가입시제공)\n(단, 이벤트시 영업점,디지털채널에 고시한 우대금리를 추가 적용할 수 있음)\n기타 유의사항: 가입금액 : 1백만원 이상\n만기 후 이자율: - 만기후 1개월 이내 : (일반)정기예금 기본이자율의 50%\n(단, 최저금리 0.1%)\n- 만기후 1개월 초과 3개월 이내 : (일반)정기예금 기본이자율의 25%\n(단, 최저금리 0.1%)\n- 만기후 3개월 초과 : 0.1%\n기간별 공시금리:\n- 3개월 / 단리 / 기본금리 1.7% / 최고금리 2.55%\n- 6개월 / 단리 / 기본금리 1.8% / 최고금리 2.8%\n- 12개월 / 단리 / 기본금리 1.9% / 최고금리 2.85%",
+          "metadata": {
+            "product_id": "deposit:0010020:101272000058",
+            "product_type": "deposit",
+            "bank_name": "제주은행",
+            "product_name": "스마일드림 \n정기예금\n(개인/선이자\n지급식)",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "invalid_citations": [],
+      "retrieval_info": {
+        "version": "structured-semantic-v3",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0010020"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0010020:101272000058"
+          ],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0010020:101272000058",
+            "bank_name": "제주은행",
+            "product_name": "스마일드림 정기예금 (개인/선이자 지급식)",
+            "join_way": "영업점,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.8676586151123047,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다."
+      },
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": "text-embedding-3-small",
+        "top_k": 3,
+        "system_prompt_sha256": "3bcfbbbb08699be09cf31f4c14ffd46b80588d07dd4118d8499dc873eb30fdea",
+        "data_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+        "source_collected_at": "2026-10-22T15:15:05+09:00",
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": "structured-semantic-v3"
+      },
+      "metrics": {
+        "preparation_ms": 0.00300002284348011,
+        "elapsed_ms": 2865.978400106542,
+        "retrieval_ms": 247.81590001657605,
+        "generation_ms": 2618.0728999897838,
+        "input_tokens": 1011,
+        "output_tokens": 353,
+        "total_tokens": 1364
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:48:27+09:00",
+      "fact_checks": [
+        {
+          "name": "자료 없음 설명",
+          "passed": true
+        },
+        {
+          "name": "만기 후 구분",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "ed375647d5aa4778926af100c0dddc19",
+      "experiment_id": "438a5ac17f774272ae62d92256ff5bcf",
+      "batch_id": "438a5ac17f774272ae62d92256ff5bcf",
+      "started_at": "2026-10-22T15:50:47+09:00",
+      "mode": "official_rag",
+      "mode_name": "C · 공식 문서 RAG",
+      "question": "우리은행 WON플러스예금은 영업점 방문 없이 어떤 방법으로 가입할 수 있어?",
+      "case_id": "A01",
+      "status": "success",
+      "answer": "우리은행 **WON플러스예금**은 **영업점 방문 없이** 아래 방법으로 가입할 수 있습니다. [근거 1]\n\n- **인터넷**\n- **스마트폰**\n- **전화(텔레뱅킹)** [근거 1]",
+      "documents": [
+        {
+          "text": "금융회사: 우리은행\n상품명: WON플러스예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 인터넷,스마트폰,전화(텔레뱅킹)\n가입대상: 실명의 개인\n우대조건: 해당사항 없음\n기타 유의사항: - 가입기간: 1~36개월\n- 최소가입금액: 1만원 이상\n- 만기일을 일,월 단위로 자유롭게 선택 가능\n- 만기해지 시 신규일 당시 영업점과 인터넷 홈페이지에 고시된 계약기간별 금리 적용\n만기 후 이자율: 만기 후\n- 1개월이내 : 만기시점약정이율×50%\n- 1개월초과 6개월이내: 만기시점약정이율×30%\n- 6개월초과 : 만기시점약정이율×20%\n\n※ 만기시점 약정이율 : 일반정기예금 금리\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%\n- 3개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 6개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 12개월 / 단리 / 기본금리 3.6% / 최고금리 3.6%\n- 24개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 36개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%",
+          "metadata": {
+            "product_id": "deposit:0010001:WR0001B",
+            "product_type": "deposit",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "text": "금융회사: 우리은행\n상품명: WON플러스예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 인터넷,스마트폰,전화(텔레뱅킹)\n가입대상: 실명의 개인\n우대조건: 해당사항 없음\n기타 유의사항: - 가입기간: 1~36개월\n- 최소가입금액: 1만원 이상\n- 만기일을 일,월 단위로 자유롭게 선택 가능\n- 만기해지 시 신규일 당시 영업점과 인터넷 홈페이지에 고시된 계약기간별 금리 적용\n만기 후 이자율: 만기 후\n- 1개월이내 : 만기시점약정이율×50%\n- 1개월초과 6개월이내: 만기시점약정이율×30%\n- 6개월초과 : 만기시점약정이율×20%\n\n※ 만기시점 약정이율 : 일반정기예금 금리\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%\n- 3개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 6개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 12개월 / 단리 / 기본금리 3.6% / 최고금리 3.6%\n- 24개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 36개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%",
+          "metadata": {
+            "product_id": "deposit:0010001:WR0001B",
+            "product_type": "deposit",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "invalid_citations": [],
+      "retrieval_info": {
+        "version": "official-rag-v2",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0010001"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0010001:WR0001B"
+          ],
+          "months": [],
+          "channels": [
+            "인터넷",
+            "스마트폰"
+          ],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0010001:WR0001B",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "join_way": "인터넷,스마트폰,전화(텔레뱅킹)",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.8493149280548096,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다.",
+        "document_retrieval_strategy": "semantic-bm25-rrf",
+        "document_reports": [],
+        "source_warnings": [
+          "WON플러스예금: 등록된 추가 공식 문서가 없어 금감원 공시정보만 확인했습니다."
+        ],
+        "official_document_count": 0,
+        "indexed_chunk_count": 0,
+        "retrieved_document_chunks": 0,
+        "merged_evidence_count": 1,
+        "deduplicated_chunks": 0,
+        "document_config": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "top_k": 6,
+          "max_products": 3,
+          "request_timeout": 15,
+          "max_download_bytes": 10000000,
+          "request_interval_seconds": 0.5
+        },
+        "registered_source_mode": true
+      },
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": "text-embedding-3-small",
+        "top_k": 6,
+        "system_prompt_sha256": "4cf8c03465f7ba8f4bff75665bf1638d0dd938ac303bd4dc8c2a5c50caaa845a",
+        "data_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+        "source_collected_at": "2026-10-22T15:15:05+09:00",
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": "official-rag-v2",
+        "collections": [
+          "product_meta",
+          "product_docs"
+        ]
+      },
+      "metrics": {
+        "preparation_ms": 1397.5029001012444,
+        "elapsed_ms": 2181.572600034997,
+        "retrieval_ms": 680.7743000099435,
+        "generation_ms": 1500.7216000230983,
+        "input_tokens": 1269,
+        "output_tokens": 63,
+        "total_tokens": 1332
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:50:50+09:00",
+      "fact_checks": [
+        {
+          "name": "스마트폰",
+          "passed": true
+        },
+        {
+          "name": "인터넷",
+          "passed": true
+        },
+        {
+          "name": "전화",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "d27e679d88384dc7a38344611ec13128",
+      "experiment_id": "438a5ac17f774272ae62d92256ff5bcf",
+      "batch_id": "438a5ac17f774272ae62d92256ff5bcf",
+      "started_at": "2026-10-22T15:50:50+09:00",
+      "mode": "official_rag",
+      "mode_name": "C · 공식 문서 RAG",
+      "question": "우리은행 WON플러스예금의 최소 가입금액과 가입기간 범위를 알려줘.",
+      "case_id": "A02",
+      "status": "success",
+      "answer": "우리은행 **WON플러스예금**의 **최소 가입금액**과 **가입기간(범위)**는 아래와 같습니다.\n\n- **최소 가입금액:** **1만원 이상** [근거 1]  \n- **가입기간 범위:** **1~36개월** [근거 1]",
+      "documents": [
+        {
+          "text": "금융회사: 우리은행\n상품명: WON플러스예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 인터넷,스마트폰,전화(텔레뱅킹)\n가입대상: 실명의 개인\n우대조건: 해당사항 없음\n기타 유의사항: - 가입기간: 1~36개월\n- 최소가입금액: 1만원 이상\n- 만기일을 일,월 단위로 자유롭게 선택 가능\n- 만기해지 시 신규일 당시 영업점과 인터넷 홈페이지에 고시된 계약기간별 금리 적용\n만기 후 이자율: 만기 후\n- 1개월이내 : 만기시점약정이율×50%\n- 1개월초과 6개월이내: 만기시점약정이율×30%\n- 6개월초과 : 만기시점약정이율×20%\n\n※ 만기시점 약정이율 : 일반정기예금 금리\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%\n- 3개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 6개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 12개월 / 단리 / 기본금리 3.6% / 최고금리 3.6%\n- 24개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 36개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%",
+          "metadata": {
+            "product_id": "deposit:0010001:WR0001B",
+            "product_type": "deposit",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "text": "금융회사: 우리은행\n상품명: WON플러스예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 인터넷,스마트폰,전화(텔레뱅킹)\n가입대상: 실명의 개인\n우대조건: 해당사항 없음\n기타 유의사항: - 가입기간: 1~36개월\n- 최소가입금액: 1만원 이상\n- 만기일을 일,월 단위로 자유롭게 선택 가능\n- 만기해지 시 신규일 당시 영업점과 인터넷 홈페이지에 고시된 계약기간별 금리 적용\n만기 후 이자율: 만기 후\n- 1개월이내 : 만기시점약정이율×50%\n- 1개월초과 6개월이내: 만기시점약정이율×30%\n- 6개월초과 : 만기시점약정이율×20%\n\n※ 만기시점 약정이율 : 일반정기예금 금리\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%\n- 3개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 6개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 12개월 / 단리 / 기본금리 3.6% / 최고금리 3.6%\n- 24개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 36개월 / 단리 / 기본금리 2.7% / 최고금리 2.7%",
+          "metadata": {
+            "product_id": "deposit:0010001:WR0001B",
+            "product_type": "deposit",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "invalid_citations": [],
+      "retrieval_info": {
+        "version": "official-rag-v2",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0010001"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0010001:WR0001B"
+          ],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0010001:WR0001B",
+            "bank_name": "우리은행",
+            "product_name": "WON플러스예금",
+            "join_way": "인터넷,스마트폰,전화(텔레뱅킹)",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.7298166751861572,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다.",
+        "document_retrieval_strategy": "semantic-bm25-rrf",
+        "document_reports": [],
+        "source_warnings": [
+          "WON플러스예금: 등록된 추가 공식 문서가 없어 금감원 공시정보만 확인했습니다."
+        ],
+        "official_document_count": 0,
+        "indexed_chunk_count": 0,
+        "retrieved_document_chunks": 0,
+        "merged_evidence_count": 1,
+        "deduplicated_chunks": 0,
+        "document_config": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "top_k": 6,
+          "max_products": 3,
+          "request_timeout": 15,
+          "max_download_bytes": 10000000,
+          "request_interval_seconds": 0.5
+        },
+        "registered_source_mode": true
+      },
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": "text-embedding-3-small",
+        "top_k": 6,
+        "system_prompt_sha256": "4cf8c03465f7ba8f4bff75665bf1638d0dd938ac303bd4dc8c2a5c50caaa845a",
+        "data_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+        "source_collected_at": "2026-10-22T15:15:05+09:00",
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": "official-rag-v2",
+        "collections": [
+          "product_meta",
+          "product_docs"
+        ]
+      },
+      "metrics": {
+        "preparation_ms": 0.002199900336563587,
+        "elapsed_ms": 1924.9064000323415,
+        "retrieval_ms": 566.597199998796,
+        "generation_ms": 1358.2076000748202,
+        "input_tokens": 1260,
+        "output_tokens": 73,
+        "total_tokens": 1333
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:50:52+09:00",
+      "fact_checks": [
+        {
+          "name": "최소 1만원",
+          "passed": true
+        },
+        {
+          "name": "1개월",
+          "passed": false
+        },
+        {
+          "name": "36개월",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "0b1181d1372d489b8fe09ec5af917b8b",
+      "experiment_id": "438a5ac17f774272ae62d92256ff5bcf",
+      "batch_id": "438a5ac17f774272ae62d92256ff5bcf",
+      "started_at": "2026-10-22T15:50:52+09:00",
+      "mode": "official_rag",
+      "mode_name": "C · 공식 문서 RAG",
+      "question": "카카오뱅크 정기예금을 중도해지하면 금리쿠폰의 우대금리도 받을 수 있어?",
+      "case_id": "A03",
+      "status": "success",
+      "answer": "카카오뱅크 정기예금은 **금리쿠폰(우대금리)** 이더라도 **중도해지하면 우대금리가 제공되지 않는 것으로 공시**되어 있습니다.  \n\n- 정기예금 특약에 따르면, **금리쿠폰의 우대금리는 ‘만기 해지한 경우에만 제공’**됩니다. [근거 3]  \n- 또한 특약에서 **“계약기간 만료 전 중도해지 …한 계좌에 대해서는 금리쿠폰의 우대금리를 제공하지 않는다”**고 명시되어 있습니다. [근거 3]  \n\n따라서, 질문하신 것처럼 **중도해지하는 경우에는 금리쿠폰의 우대금리를 받을 수 없습니다.** [근거 3]",
+      "documents": [
+        {
+          "text": "금융회사: 주식회사 카카오뱅크\n상품명: 카카오뱅크 정기예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 스마트폰\n가입대상: 만 14세 이상의 실명의 개인\n우대조건: ※복잡한 우대조건 없이 가입가능한 정기예금\n기타 유의사항: 1. 가입방법 : 스마트폰\n2. 가입금액 : 100만원 이상(원단위)\n3. 가입기간 : 1개월 이상 ~ 36개월 이하(월, 일단위 지정 가능)\n만기 후 이자율: - 만기 후 1개월 이내 : 가입(또는 자동연장)시점 기본금리x50%\n- 만기 후 1개월초과 3개월 이내 : 가입(또는 자동연장)시점 기본금리x30%\n- 만기 후 3개월 초과 : 0.20%\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 3개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 6개월 / 단리 / 기본금리 3.5% / 최고금리 3.5%\n- 12개월 / 단리 / 기본금리 3.7% / 최고금리 3.7%\n- 24개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 36개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n공시 조건 검토:\n만 나이 확인 필요: 만 14세 이상의 실명의 개인",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        },
+        {
+          "text": "카카오뱅크 정기예금 상품설명서 (요약) 이 설명서는 「금융소비자 보호에 관한 법률」 및 카카오뱅크의 내부통제기준에 따른 절차를 거쳐 금융상품에 관한 중요한 사항을 이해하기 쉽도록 설명하기 위해 작성한 자료입니다. 자세한 내용은 「카카오뱅크 정기예금 특약」, 「거치식예금 약관」, 「예금거래기본약관」, 「전자금융거래 기본약관」, 「카카오뱅크 모바일뱅킹서비스 이용약관」 을 확인해주시기 바랍니다. 상품과 관련하여 이해하기 어려운 부분이 있으시면 고객센터로 문의하여 주시기 바라며, 향후 설명을 이해했다고 서명하신 이후에는 해당 내용과 관련된 권리구제가 어려울 수 있습니다. 상품 기본정보 (2026.09.23. 현재 기준, 세금공제 전)가입대상 만14세 이상의 실명의 내국인 가입기간 1개월 이상 36개월 이하 (월, 일단위로 지정 가능) 최소 가입(납입)금액 100만원 이상\n기본금리 (연 %)\n1개월 이상 3개월 미만 3.00\n기본 금리는 조회기준일 현재 적용되는 금리로서 변동될 수 있음\n3개월 이상 6개월 미만 3.40\n6개월 이상 12개월 미만 3.50\n12개월 이상 24개월 미만 3.70\n24개월 이상 36개월 미만 3.10\n36개월 3.10\n금리쿠폰 금리쿠폰 사용 시 해당 금리쿠폰에 명시된 조건에 따라 추가적인 우대금리 제공 ※ 금리쿠폰의 우대금리 및 사용, 제공기간 등과 같은 세부사항은 발급된 금리쿠폰의 상세정보를 통해 확인 가능 ※ 단, 금리쿠폰 우대금리는 만기 해지한 경우에만 제공",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 상품설명서",
+            "document_date": "2026-09-23",
+            "page": 1,
+            "doc_id": "9a2ba590b526bcf0",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:0",
+            "content_sha256": "b51e980286f047da388bda6fbc775eaf60af15ebf5595b4a84bc504a1ab12bb8"
+          }
+        },
+        {
+          "text": "카카오뱅크 정기예금 특약 제1조 약관의 적용 「카카오뱅크 정기예금」(이하 \"이 예금\"이라 합니다) 거래는 이 특약이 적용되며, 이 특약에서 정하지 아니한 사항은 「전자금융거래 기본약관」, 「카카오뱅크 모바일뱅킹서비스 이용약관」, 「예금거래기본약관」, 「거치식예금 약관」을 적용합니다. 제2조 예금과목 이 예금의 예금과목은 정기예금으로 합니다. 제3조 가입대상 이 예금의 가입대상은 만 14세 이상의 실명의 내국인으로 합니다.\n제4조 가입금액 이 예금의 가입금액은 1 백만원 이상으로 합니다. 제5조 계약기간 이 예금의 계약기간은 1개월 이상 3년 이하의 기간으로 하되, 월, 일단위로 정할 수 있습니다. 제6조 금리적용 이 예금은 가입일(또는 자동연장일) 당시 카카오뱅크 모바일앱(이하 “모바일앱”이라 한다) 및 인터넷홈페이지에 게시된 이 예금의 계약기간별 금리를 적용합니다. 제7조 금리쿠폰 카카오뱅크는 이 예금에 추가적인 우대금리를 제공할 수 있는 금리쿠폰을 발행 및 지급할 수 있으며, 금리쿠폰에 대한 자세한 사항은 아래 각 호와 같습니다. 1. 카카오뱅크는 이벤트 등을 통해 금리쿠폰을 고객에게 지급할 수 있습니다. 2. 이 예금의 신규 시에만 금리쿠폰을 사용할 수 있습니다. 3. 사용된 금리쿠폰의 우대금리는 이 예금의 계약기간 동안 제공합니다. 단, 계약기간 만료 전 중도해지 또는 재예치한 계좌에 대해서는 금리쿠폰의 우대금리를 제공하지 않습니다. 4. 금리쿠폰의 우대금리 및 적용 방식 등과 같은 세부사항은 발급된 금리쿠폰의 상세정보를 통해서 확인 가능합니다. 제8조 만기 시 자동해지 ① 이 예금의 가입일로부터 만기일 이전까지 고객이 만기 시 자동해지를 신청한 경우에는 만기일에 본인의 실명확인된 입출금이자유로운예금 (이하 \"근거계좌\"라 한다)으로 이 예금을 자동해지하여 입금처리 합니다. 단, 외국인, 비거주자에 해당하는 경우에는 신청할 수 없습니다. ② 제 1 항에도 불구하고 만기일에 다음 각 호에 해당하는 경우에는 만기 시 자동해지 처리가 되지 않습니다. 1. 압류",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 특약",
+            "document_date": "2026-09-23",
+            "page": 1,
+            "doc_id": "81e7308963ce449c",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:1:0",
+            "content_sha256": "eef22e1f045c3c286dcf3fca2dcc156bd1e0bac9458be56b9a59ba357de192cc"
+          }
+        },
+        {
+          "text": "미만 3.50\n12개월 이상 24개월 미만 3.70\n24개월 이상 36개월 미만 3.10\n36개월 3.10\n금리쿠폰 금리쿠폰 사용 시 해당 금리쿠폰에 명시된 조건에 따라 추가적인 우대금리 제공 ※ 금리쿠폰의 우대금리 및 사용, 제공기간 등과 같은 세부사항은 발급된 금리쿠폰의 상세정보를 통해 확인 가능 ※ 단, 금리쿠폰 우대금리는 만기 해지한 경우에만 제공\n만기 시 자동해지 가능 만기일에 자동으로 해지되어 고객 명의의 당행 입출금이자유로운예금에 입금 만기 시 자동연장 가능 처음 계약한 기간과 동일하게 만기를 최대 5회까지 연장 가능 긴급출금 (부분해지) 가능 만기일 전에 납입금액 중 일부를 최대 2회까지 출금 가능 예금자보호 보호 원금과 이자 포함 1억원까지 상품 유의사항 ※ 자세한 사항은 상품설명서(전체)를 반드시 확인하시고 궁금하신 부분은 고객센터로 문의하시기 바랍니다. 중도해지 만기일 전에 중도에 해지하는 경우 기본금리보다 낮은 중도해지금리가 적용 (최저 연 0.1%) 만기 후 해지 만기일 이후에 해지하는 경우 만기일로부터 만기 후 금리가 적용 (만기까지는 약정금리 적용) ※ 계좌통합관리서비스 이용 시 불필요한 계좌를 정리할 수 있으며, 휴면계좌통합조회서비스 이용 시 휴면계좌 현황을 파악할 수 있습니다. ※ 본 상품은 카카오뱅크 수신사업팀에서 개발 및 관리하는 상품입니다. 본 상품에 대해 문의사항 또는 민원 상담이 필요한 경우 고객센터(☎1599-3333) 또는 인터넷홈페이지 (www.kakaobank.com)를 통해 문의해주시기 바랍니다. 또한 본 상품에 대해 분쟁이 발생한 경우에는 금융감독원(국번없이 1332) 또는 e-금융민원센터(https://www.fcsc.kr)등에 도움을 요청할 수 있습니다.\n준법감시인 심의필 26-1711 (2026.09.23.~2028.09.22.)",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 상품설명서",
+            "document_date": "2026-09-23",
+            "page": 1,
+            "doc_id": "9a2ba590b526bcf0",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:1",
+            "content_sha256": "b51e980286f047da388bda6fbc775eaf60af15ebf5595b4a84bc504a1ab12bb8"
+          }
+        },
+        {
+          "text": "금리쿠폰 금리쿠폰 사용 시 해당 금리쿠폰에 명시된 조건에 따라 추가적인 우대금리 제공 ※ 금리쿠폰의 우대금리 및 사용, 제공기간 등과 같은 세부사항은 발급된 금리쿠폰의 상세정보를 통해 확인 가능 ※ 단, 금리쿠폰 우대금리는 만기 해지한 경우에만 제공\n중도해지금리 (연 %)\n가입일 또는 최종 자동연장일 당시 고시한 이 상품의 중도해지금리 적용\n\n예치기간 적용금리 최저보장금리\n1개월 미만 가입(자동연장) 시 기본금리 x 10% x경과일수/계약일수 0.10\n1개월 이상 3개월 미만 가입(자동연장) 시 기본금리 x 30% x경과일수/계약일수 0.30\n3개월 이상 6개월 미만 가입(자동연장) 시 기본금리 x 50% x경과일수/계약일수 0.50\n6개월 이상 9개월 미만 가입(자동연장) 시 기본금리 x 70% x경과일수/계약일수 0.50\n9개월 이상 11개월 미만 가입(자동연장) 시 기본금리 x 80% x경과일수/계약일수 0.50\n11개월 이상 가입(자동연장) 시 기본금리 x 90% x경과일수/계약일수 0.50",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 상품설명서",
+            "document_date": "2026-09-23",
+            "page": 3,
+            "doc_id": "9a2ba590b526bcf0",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:3:0",
+            "content_sha256": "b51e980286f047da388bda6fbc775eaf60af15ebf5595b4a84bc504a1ab12bb8"
+          }
+        },
+        {
+          "text": "카카오뱅크 정기예금 상품설명서 (전체) 이 설명서는 「금융소비자 보호에 관한 법률」 및 카카오뱅크의 내부통제기준에 따른 절차를 거쳐 금융상품에 관한 중요한 사항을 이해하기 쉽도록 설명하기 위해 작성한 자료입니다. 자세한 내용은 「카카오뱅크 정기예금 특약」, 「거치식예금 약관」, 「예금거래기본약관」, 「전자금융거래 기본약관」, 「카카오뱅크 모바일뱅킹서비스 이용약관」 을 확인해주시기 바랍니다. 상품과 관련하여 이해하기 어려운 부분이 있으시면 고객센터로 문의하여 주시기 바라며, 향후 설명을 이해했다고 서명하신 이후에는 해당 내용과 관련된 권리구제가 어려울 수 있습니다. 상품개요 • 자유롭게 기간을 정하고, 일정한 금액을 한번에 예치하여 목돈을 굴리는 상품 • 급하게 돈이 필요한 경우 해지 없이도 가입금액 중 일부를 출금할 수 있고, 자동해지, 자동연장 등 만기도 자동으로 관리 가능 상품 주요내용 (2026.09.23. 현재 기준, 세금공제 전)가입대상 만14세 이상의 실명의 내국인\n가입기간 1개월 이상 36개월 이하 (월, 일단위로 지정 가능)\n가입금액 100만원 이상\n기본금리 (연 %)\n가입일 또는 최종 자동연장일 당시 고시한 이 상품의 계약기간별 기본금리 적용 ※ 아래 기본금리는 조회기준일 현재 적용되는 금리로서 변동될 수 있음\n계약기간 기본금리\n1개월 이상 3개월 미만 3.00\n3개월 이상6개월 미만 3.40\n6개월 이상12개월 미만 3.50\n12 개월 이상 24개월 미만 3.70\n24개월 이상 36개월 미만 3.10\n36개월 3.10\n이자계산방법\n신규 시 예치한 가입금액에 대해 예치한 기간만큼 약정된 금리를 적용하여 이자 지급\n준법감시인 심의필 26-1711 (2026.09.23.~2028.09.22.)",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 상품설명서",
+            "document_date": "2026-09-23",
+            "page": 2,
+            "doc_id": "9a2ba590b526bcf0",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:2:0",
+            "content_sha256": "b51e980286f047da388bda6fbc775eaf60af15ebf5595b4a84bc504a1ab12bb8"
+          }
+        },
+        {
+          "text": "만, 상속에 의한 명의변경은 상속인이 카카오뱅크의 계좌를 보유한 경우에 한하여 가능합니다. 본 상품은 카카오뱅크 수신사업팀에서 개발 및 관리하는 상품입니다. 본 상품에 대해 문의사항 또는 민원 상담이 필요한 경우 고객센터(☎1599-3333) 또는 인터넷홈페이지(www.kakaobank.com)를 통해 문의해주시기 바랍니다. 또한 본 상품에 대해 분쟁이 발생한 경우에는 금융감독원(국번없이 1332) 또는 e-금융민원센터 (https://www.fcsc.kr)등에 도움을 요청할 수 있습니다.\n이 예금은 예금자보호법에 따라 원금과 소정의 이자를 합하여 1인당 “1억원까지” (본 은행의 여타 보호상품과 합산) 보호됩니다.",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 상품설명서",
+            "document_date": "2026-09-23",
+            "page": 5,
+            "doc_id": "9a2ba590b526bcf0",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:5:2",
+            "content_sha256": "b51e980286f047da388bda6fbc775eaf60af15ebf5595b4a84bc504a1ab12bb8"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "number": 3,
+          "text": "카카오뱅크 정기예금 특약 제1조 약관의 적용 「카카오뱅크 정기예금」(이하 \"이 예금\"이라 합니다) 거래는 이 특약이 적용되며, 이 특약에서 정하지 아니한 사항은 「전자금융거래 기본약관」, 「카카오뱅크 모바일뱅킹서비스 이용약관」, 「예금거래기본약관」, 「거치식예금 약관」을 적용합니다. 제2조 예금과목 이 예금의 예금과목은 정기예금으로 합니다. 제3조 가입대상 이 예금의 가입대상은 만 14세 이상의 실명의 내국인으로 합니다.\n제4조 가입금액 이 예금의 가입금액은 1 백만원 이상으로 합니다. 제5조 계약기간 이 예금의 계약기간은 1개월 이상 3년 이하의 기간으로 하되, 월, 일단위로 정할 수 있습니다. 제6조 금리적용 이 예금은 가입일(또는 자동연장일) 당시 카카오뱅크 모바일앱(이하 “모바일앱”이라 한다) 및 인터넷홈페이지에 게시된 이 예금의 계약기간별 금리를 적용합니다. 제7조 금리쿠폰 카카오뱅크는 이 예금에 추가적인 우대금리를 제공할 수 있는 금리쿠폰을 발행 및 지급할 수 있으며, 금리쿠폰에 대한 자세한 사항은 아래 각 호와 같습니다. 1. 카카오뱅크는 이벤트 등을 통해 금리쿠폰을 고객에게 지급할 수 있습니다. 2. 이 예금의 신규 시에만 금리쿠폰을 사용할 수 있습니다. 3. 사용된 금리쿠폰의 우대금리는 이 예금의 계약기간 동안 제공합니다. 단, 계약기간 만료 전 중도해지 또는 재예치한 계좌에 대해서는 금리쿠폰의 우대금리를 제공하지 않습니다. 4. 금리쿠폰의 우대금리 및 적용 방식 등과 같은 세부사항은 발급된 금리쿠폰의 상세정보를 통해서 확인 가능합니다. 제8조 만기 시 자동해지 ① 이 예금의 가입일로부터 만기일 이전까지 고객이 만기 시 자동해지를 신청한 경우에는 만기일에 본인의 실명확인된 입출금이자유로운예금 (이하 \"근거계좌\"라 한다)으로 이 예금을 자동해지하여 입금처리 합니다. 단, 외국인, 비거주자에 해당하는 경우에는 신청할 수 없습니다. ② 제 1 항에도 불구하고 만기일에 다음 각 호에 해당하는 경우에는 만기 시 자동해지 처리가 되지 않습니다. 1. 압류",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 특약",
+            "document_date": "2026-09-23",
+            "page": 1,
+            "doc_id": "81e7308963ce449c",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:1:0",
+            "content_sha256": "eef22e1f045c3c286dcf3fca2dcc156bd1e0bac9458be56b9a59ba357de192cc"
+          }
+        }
+      ],
+      "invalid_citations": [],
+      "retrieval_info": {
+        "version": "official-rag-v2",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0015130"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0015130:10-01-20-388-0002"
+          ],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 14세 이상의 실명의 개인"
+            ],
+            "distance": 0.8430285453796387,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다.",
+        "document_retrieval_strategy": "semantic-bm25-rrf",
+        "document_reports": [
+          {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "query_plan": {
+              "prompt_version": "document-queries-v1",
+              "product_id": "deposit:0015130:10-01-20-388-0002",
+              "bank_name": "주식회사 카카오뱅크",
+              "product_name": "카카오뱅크 정기예금",
+              "question": "카카오뱅크 정기예금을 중도해지하면 금리쿠폰의 우대금리도 받을 수 있어?",
+              "queries": [
+                {
+                  "purpose": "product",
+                  "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 상품설명서"
+                },
+                {
+                  "purpose": "question",
+                  "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 상품설명서 중도해지"
+                },
+                {
+                  "purpose": "question",
+                  "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 중도해지 시 금리쿠폰 우대금리 적용 여부"
+                },
+                {
+                  "purpose": "question",
+                  "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 약관 중도해지 이율(중도해지 금리) 및 우대조건 처리"
+                }
+              ]
+            },
+            "selection": {
+              "prompt_version": "document-selection-v1",
+              "product_id": "deposit:0015130:10-01-20-388-0002",
+              "question": "카카오뱅크 정기예금을 중도해지하면 금리쿠폰의 우대금리도 받을 수 있어?",
+              "source_mode": "registered_catalog",
+              "candidate_count": 5,
+              "selected_count": 2,
+              "decisions": [
+                {
+                  "candidate_id": "C01",
+                  "title": "카카오뱅크 정기예금 상품설명서",
+                  "url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+                  "snippet": "정기예금의 상품설명서. 중도해지금리 표, 금리쿠폰, 긴급출금과 만기 처리 조항을 포함함.",
+                  "version_note": "2026.09.23 기준 문서. 현재 적용 여부는 가입 시점 조건과 함께 확인.",
+                  "document_date": "2026-09-23",
+                  "is_official": true,
+                  "required_product_document": true,
+                  "llm_selected": true,
+                  "selected": true,
+                  "selection_rule": "required_product_document",
+                  "reason": "선택 상품(카카오뱅크 정기예금)의 공식 상품설명서로, 중도해지 시 금리쿠폰/우대금리 적용 및 중도해지금리, 만기 처리 조항 등 질문과 직접 관련된 근거를 확인할 수 있음(필수 문서: required_product_document=true)."
+                },
+                {
+                  "candidate_id": "C02",
+                  "title": "카카오뱅크 정기예금 특약",
+                  "url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+                  "snippet": "동일 상품의 특약. 금리 적용, 금리쿠폰, 긴급출금, 중도해지와 만기 후 금리의 적용 기준을 다룸.",
+                  "version_note": "2026.09.23 시행 문서. 세부 금리 숫자는 가입 당시 고시 기준 확인.",
+                  "document_date": "2026-09-23",
+                  "is_official": true,
+                  "required_product_document": true,
+                  "llm_selected": true,
+                  "selected": true,
+                  "selection_rule": "required_product_document",
+                  "reason": "선택 상품의 공식 특약으로, 금리 적용·금리쿠폰·중도해지 및 만기 후 금리 적용 기준을 다루어 ‘중도해지 시 금리쿠폰의 우대금리도 받을 수 있는지’ 여부 판단에 필요(필수 문서: required_product_document=true)."
+                },
+                {
+                  "candidate_id": "C03",
+                  "title": "카카오뱅크 자유적금 공식 상품 안내",
+                  "url": "https://www.kakaobank.com/products/savings",
+                  "snippet": "자유적금의 자동이체 우대, 금리와 중도해지 안내. 정기예금과는 다른 상품.",
+                  "version_note": "개정 시점 미확인",
+                  "document_date": "미확인",
+                  "is_official": true,
+                  "required_product_document": false,
+                  "llm_selected": false,
+                  "selected": false,
+                  "selection_rule": "prompt2",
+                  "reason": "‘자유적금’ 안내 문서로 정기예금과 다른 상품이며, 질문의 대상(카카오뱅크 정기예금) 약관·조건을 확인하기 어려워 제외."
+                },
+                {
+                  "candidate_id": "C05",
+                  "title": "의외로 헷갈리는 사람이 많아요! 예금과 적금 - 카카오뱅크 공식 블로그",
+                  "url": "https://blog.kakaobank.com/posts/life-time-deposit-savings",
+                  "snippet": "예금과 적금의 개념, 입출금 방식, 이자 산정 구조를 설명하는 일반 금융교육 글. 특정 정기예금의 중도해지 약관은 아님.",
+                  "version_note": "개정 시점 미확인",
+                  "document_date": "미확인",
+                  "is_official": true,
+                  "required_product_document": false,
+                  "llm_selected": false,
+                  "selected": false,
+                  "selection_rule": "prompt2",
+                  "reason": "정기예금/적금의 일반 개념 설명(교육성 글)로, 특정 정기예금의 중도해지 및 금리쿠폰 우대 적용 조항을 제공하지 않아 제외."
+                },
+                {
+                  "candidate_id": "C04",
+                  "title": "제주은행, 선이자 지급식 스마일드림 정기예금 출시",
+                  "url": "https://www.ceoscoredaily.com/page/view/2023121214180350342",
+                  "snippet": "제주은행 스마일드림 정기예금을 소개하는 출시 기사. 선택한 은행과 상품이 모두 다름.",
+                  "version_note": "2023년 출시 기사.",
+                  "document_date": "미확인",
+                  "is_official": false,
+                  "required_product_document": false,
+                  "llm_selected": false,
+                  "selected": false,
+                  "selection_rule": "outside_official_sources",
+                  "reason": "제주은행 정기예금 관련 출시 기사로 선택 상품(카카오뱅크 정기예금)과 은행/상품이 달라 관련성 낮고 비공식 자료이므로 제외."
+                }
+              ],
+              "selected_documents": [
+                {
+                  "candidate_id": "C01",
+                  "title": "카카오뱅크 정기예금 상품설명서",
+                  "url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+                  "snippet": "정기예금의 상품설명서. 중도해지금리 표, 금리쿠폰, 긴급출금과 만기 처리 조항을 포함함.",
+                  "version_note": "2026.09.23 기준 문서. 현재 적용 여부는 가입 시점 조건과 함께 확인.",
+                  "document_date": "2026-09-23",
+                  "is_official": true,
+                  "required_product_document": true,
+                  "llm_selected": true,
+                  "selected": true,
+                  "selection_rule": "required_product_document",
+                  "reason": "선택 상품(카카오뱅크 정기예금)의 공식 상품설명서로, 중도해지 시 금리쿠폰/우대금리 적용 및 중도해지금리, 만기 처리 조항 등 질문과 직접 관련된 근거를 확인할 수 있음(필수 문서: required_product_document=true)."
+                },
+                {
+                  "candidate_id": "C02",
+                  "title": "카카오뱅크 정기예금 특약",
+                  "url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+                  "snippet": "동일 상품의 특약. 금리 적용, 금리쿠폰, 긴급출금, 중도해지와 만기 후 금리의 적용 기준을 다룸.",
+                  "version_note": "2026.09.23 시행 문서. 세부 금리 숫자는 가입 당시 고시 기준 확인.",
+                  "document_date": "2026-09-23",
+                  "is_official": true,
+                  "required_product_document": true,
+                  "llm_selected": true,
+                  "selected": true,
+                  "selection_rule": "required_product_document",
+                  "reason": "선택 상품의 공식 특약으로, 금리 적용·금리쿠폰·중도해지 및 만기 후 금리 적용 기준을 다루어 ‘중도해지 시 금리쿠폰의 우대금리도 받을 수 있는지’ 여부 판단에 필요(필수 문서: required_product_document=true)."
+                }
+              ],
+              "body_collection_completed": false,
+              "indexing_completed": false
+            },
+            "chunk_ids": [
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:0",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:1",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:2:0",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:3:0",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:4:0",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:5:0",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:5:1",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:5:2",
+              "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:1:0",
+              "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:1:1",
+              "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:2:0",
+              "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:2:1"
+            ],
+            "documents": [
+              {
+                "title": "카카오뱅크 정기예금 상품설명서",
+                "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+                "page_count": 5,
+                "chunk_count": 8,
+                "body_cache_hit": true,
+                "document_date": "2026-09-23",
+                "collected_at": "2026-10-22T12:17:05+09:00"
+              },
+              {
+                "title": "카카오뱅크 정기예금 특약",
+                "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+                "page_count": 2,
+                "chunk_count": 4,
+                "body_cache_hit": true,
+                "document_date": "2026-09-23",
+                "collected_at": "2026-10-22T12:17:05+09:00"
+              }
+            ],
+            "warnings": [],
+            "cache_hit": true,
+            "source_mode": "registered_catalog",
+            "live_search_performed": false,
+            "candidate_search": {
+              "provider": "registered_catalog",
+              "queries": [
+                "주식회사 카카오뱅크 카카오뱅크 정기예금 상품설명서",
+                "주식회사 카카오뱅크 카카오뱅크 정기예금 상품설명서 중도해지",
+                "주식회사 카카오뱅크 카카오뱅크 정기예금 중도해지 시 금리쿠폰 우대금리 적용 여부",
+                "주식회사 카카오뱅크 카카오뱅크 정기예금 약관 중도해지 이율(중도해지 금리) 및 우대조건 처리"
+              ],
+              "cache_hit": false,
+              "live_search_performed": false,
+              "warnings": [],
+              "candidate_count": 5
+            },
+            "required_documents_completed": true,
+            "body_collection_completed": true,
+            "indexing_completed": true
+          }
+        ],
+        "source_warnings": [],
+        "official_document_count": 2,
+        "indexed_chunk_count": 12,
+        "retrieved_document_chunks": 6,
+        "merged_evidence_count": 7,
+        "deduplicated_chunks": 0,
+        "document_config": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "top_k": 6,
+          "max_products": 3,
+          "request_timeout": 15,
+          "max_download_bytes": 10000000,
+          "request_interval_seconds": 0.5
+        },
+        "registered_source_mode": true
+      },
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": "text-embedding-3-small",
+        "top_k": 6,
+        "system_prompt_sha256": "4cf8c03465f7ba8f4bff75665bf1638d0dd938ac303bd4dc8c2a5c50caaa845a",
+        "data_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+        "source_collected_at": "2026-10-22T15:15:05+09:00",
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": "official-rag-v2",
+        "collections": [
+          "product_meta",
+          "product_docs"
+        ]
+      },
+      "metrics": {
+        "preparation_ms": 0.001800013706088066,
+        "elapsed_ms": 2485.8573999954388,
+        "retrieval_ms": 708.1473000580445,
+        "generation_ms": 1777.4655999382958,
+        "input_tokens": 4913,
+        "output_tokens": 178,
+        "total_tokens": 5091
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:50:55+09:00",
+      "fact_checks": [
+        {
+          "name": "쿠폰 언급",
+          "passed": true
+        },
+        {
+          "name": "중도해지 언급",
+          "passed": true
+        },
+        {
+          "name": "우대 제공 안 됨 표현",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "d92cf31e47694af9a849be593945b697",
+      "experiment_id": "438a5ac17f774272ae62d92256ff5bcf",
+      "batch_id": "438a5ac17f774272ae62d92256ff5bcf",
+      "started_at": "2026-10-22T15:50:55+09:00",
+      "mode": "official_rag",
+      "mode_name": "C · 공식 문서 RAG",
+      "question": "카카오뱅크 정기예금의 긴급출금은 몇 회까지 가능하고 출금 후 잔액은 얼마 이상이어야 해?",
+      "case_id": "A04",
+      "status": "success",
+      "answer": "카카오뱅크 정기예금의 **긴급출금(부분해지)**은 다음과 같습니다.\n\n- **긴급출금 가능 횟수:** 계약기간 중 **최대 2회**까지 가능합니다. [근거 7]  \n- **긴급출금 후 잔액 조건:** 긴급출금 **후 잔액이 100만원 이상**이어야 합니다. [근거 7] [근거 2]",
+      "documents": [
+        {
+          "text": "금융회사: 주식회사 카카오뱅크\n상품명: 카카오뱅크 정기예금\n상품유형: 정기예금\n공시월: 202610\n가입방법: 스마트폰\n가입대상: 만 14세 이상의 실명의 개인\n우대조건: ※복잡한 우대조건 없이 가입가능한 정기예금\n기타 유의사항: 1. 가입방법 : 스마트폰\n2. 가입금액 : 100만원 이상(원단위)\n3. 가입기간 : 1개월 이상 ~ 36개월 이하(월, 일단위 지정 가능)\n만기 후 이자율: - 만기 후 1개월 이내 : 가입(또는 자동연장)시점 기본금리x50%\n- 만기 후 1개월초과 3개월 이내 : 가입(또는 자동연장)시점 기본금리x30%\n- 만기 후 3개월 초과 : 0.20%\n기간별 공시금리:\n- 1개월 / 단리 / 기본금리 3% / 최고금리 3%\n- 3개월 / 단리 / 기본금리 3.4% / 최고금리 3.4%\n- 6개월 / 단리 / 기본금리 3.5% / 최고금리 3.5%\n- 12개월 / 단리 / 기본금리 3.7% / 최고금리 3.7%\n- 24개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n- 36개월 / 단리 / 기본금리 3.1% / 최고금리 3.1%\n공시 조건 검토:\n만 나이 확인 필요: 만 14세 이상의 실명의 개인",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        },
+        {
+          "text": "1. 압류, 사고신고, 질권설정 등 법적 지급제한이 등록되어 있는 경우 (단, 카카오뱅크를 질권자로 하는 질권이 설정되어 있는 경우 제외) 2. 외국인, 비거주자에 해당하는 경우 제10조 긴급출금 이 예금의 긴급출금은 가입일(또는 자동연장일)로부터 만기일 전일까지 최대 2 회까지 가능합니다. 다만, 긴급출금 후 최소 유지금액은 100 만원 이상이어야 하며 긴급출금 된 금액에 대해서는 중도해지금리를 적용합니다. 제11조 중도해지금리 만기일 전에 해지를 요청하는 경우 가입일(또는 자동연장일)로부터 해지일 전일까지의 기간에 대하여 가입일(또는 자동연장일) 당시 모바일앱 및 인터넷홈페이지에 게시한 기간별 중도해지금리를 적용합니다. 제12조 만기후금리 만기일 이후 해지를 요청하는 경우 만기일로부터 해지일 전일까지의 기간에 대하여 가입일(또는 자동연장일) 당시 모바일앱 및 인터넷홈페이지에 게시한 기간별 만기후금리를 적용합니다. 제13조 제한사항 이 예금은 양도에 의한 명의변경은 불가하나, 상속에 의한 명의변경은 가능합니다. 다만, 상속에 의한 명의변경은 상속인이 카카오뱅크의 계좌를 보유한 경우에 한하여 가능합니다. 부 칙 (2017. 5. 25.) 제 1 조 시행일 이 약관은 2017년 5월 25일부터 시행합니다. 부 칙 (2018. 7. 3.) 제 1조 시행일 이 약관은 2018년 8월 6일부터 시행합니다. 부 칙 (2024. 9. 10.) 제 1조 시행일 이 약관은 2024년 9월 10일부터 시행합니다. 이 약관의 개정된 내용은 기존 가입고객에게도 적용됩니다. 부 칙 (2024. 10. 17.) 제 1조 시행일 이 약관은 2024년 10월 17일부터 시행합니다. 이 약관의 개정된 내용은 시행일 이후 가입한 고객에 한하여 적용됩니다. 부 칙 (2026. 9. 23.) 제 1조 시행일 이 약관은 2026년 9월 23일부터 시행합니다. 이 약관의 개정된 내용은 기존 가입고객에게도 적용됩니다.",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 특약",
+            "document_date": "2026-09-23",
+            "page": 2,
+            "doc_id": "81e7308963ce449c",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:2:0",
+            "content_sha256": "eef22e1f045c3c286dcf3fca2dcc156bd1e0bac9458be56b9a59ba357de192cc"
+          }
+        },
+        {
+          "text": "카카오뱅크 정기예금 특약 제1조 약관의 적용 「카카오뱅크 정기예금」(이하 \"이 예금\"이라 합니다) 거래는 이 특약이 적용되며, 이 특약에서 정하지 아니한 사항은 「전자금융거래 기본약관」, 「카카오뱅크 모바일뱅킹서비스 이용약관」, 「예금거래기본약관」, 「거치식예금 약관」을 적용합니다. 제2조 예금과목 이 예금의 예금과목은 정기예금으로 합니다. 제3조 가입대상 이 예금의 가입대상은 만 14세 이상의 실명의 내국인으로 합니다.\n제4조 가입금액 이 예금의 가입금액은 1 백만원 이상으로 합니다. 제5조 계약기간 이 예금의 계약기간은 1개월 이상 3년 이하의 기간으로 하되, 월, 일단위로 정할 수 있습니다. 제6조 금리적용 이 예금은 가입일(또는 자동연장일) 당시 카카오뱅크 모바일앱(이하 “모바일앱”이라 한다) 및 인터넷홈페이지에 게시된 이 예금의 계약기간별 금리를 적용합니다. 제7조 금리쿠폰 카카오뱅크는 이 예금에 추가적인 우대금리를 제공할 수 있는 금리쿠폰을 발행 및 지급할 수 있으며, 금리쿠폰에 대한 자세한 사항은 아래 각 호와 같습니다. 1. 카카오뱅크는 이벤트 등을 통해 금리쿠폰을 고객에게 지급할 수 있습니다. 2. 이 예금의 신규 시에만 금리쿠폰을 사용할 수 있습니다. 3. 사용된 금리쿠폰의 우대금리는 이 예금의 계약기간 동안 제공합니다. 단, 계약기간 만료 전 중도해지 또는 재예치한 계좌에 대해서는 금리쿠폰의 우대금리를 제공하지 않습니다. 4. 금리쿠폰의 우대금리 및 적용 방식 등과 같은 세부사항은 발급된 금리쿠폰의 상세정보를 통해서 확인 가능합니다. 제8조 만기 시 자동해지 ① 이 예금의 가입일로부터 만기일 이전까지 고객이 만기 시 자동해지를 신청한 경우에는 만기일에 본인의 실명확인된 입출금이자유로운예금 (이하 \"근거계좌\"라 한다)으로 이 예금을 자동해지하여 입금처리 합니다. 단, 외국인, 비거주자에 해당하는 경우에는 신청할 수 없습니다. ② 제 1 항에도 불구하고 만기일에 다음 각 호에 해당하는 경우에는 만기 시 자동해지 처리가 되지 않습니다. 1. 압류",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 특약",
+            "document_date": "2026-09-23",
+            "page": 1,
+            "doc_id": "81e7308963ce449c",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:1:0",
+            "content_sha256": "eef22e1f045c3c286dcf3fca2dcc156bd1e0bac9458be56b9a59ba357de192cc"
+          }
+        },
+        {
+          "text": "카카오뱅크 정기예금 상품설명서 (요약) 이 설명서는 「금융소비자 보호에 관한 법률」 및 카카오뱅크의 내부통제기준에 따른 절차를 거쳐 금융상품에 관한 중요한 사항을 이해하기 쉽도록 설명하기 위해 작성한 자료입니다. 자세한 내용은 「카카오뱅크 정기예금 특약」, 「거치식예금 약관」, 「예금거래기본약관」, 「전자금융거래 기본약관」, 「카카오뱅크 모바일뱅킹서비스 이용약관」 을 확인해주시기 바랍니다. 상품과 관련하여 이해하기 어려운 부분이 있으시면 고객센터로 문의하여 주시기 바라며, 향후 설명을 이해했다고 서명하신 이후에는 해당 내용과 관련된 권리구제가 어려울 수 있습니다. 상품 기본정보 (2026.09.23. 현재 기준, 세금공제 전)가입대상 만14세 이상의 실명의 내국인 가입기간 1개월 이상 36개월 이하 (월, 일단위로 지정 가능) 최소 가입(납입)금액 100만원 이상\n기본금리 (연 %)\n1개월 이상 3개월 미만 3.00\n기본 금리는 조회기준일 현재 적용되는 금리로서 변동될 수 있음\n3개월 이상 6개월 미만 3.40\n6개월 이상 12개월 미만 3.50\n12개월 이상 24개월 미만 3.70\n24개월 이상 36개월 미만 3.10\n36개월 3.10\n금리쿠폰 금리쿠폰 사용 시 해당 금리쿠폰에 명시된 조건에 따라 추가적인 우대금리 제공 ※ 금리쿠폰의 우대금리 및 사용, 제공기간 등과 같은 세부사항은 발급된 금리쿠폰의 상세정보를 통해 확인 가능 ※ 단, 금리쿠폰 우대금리는 만기 해지한 경우에만 제공",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 상품설명서",
+            "document_date": "2026-09-23",
+            "page": 1,
+            "doc_id": "9a2ba590b526bcf0",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:0",
+            "content_sha256": "b51e980286f047da388bda6fbc775eaf60af15ebf5595b4a84bc504a1ab12bb8"
+          }
+        },
+        {
+          "text": "카카오뱅크 정기예금 상품설명서 (전체) 이 설명서는 「금융소비자 보호에 관한 법률」 및 카카오뱅크의 내부통제기준에 따른 절차를 거쳐 금융상품에 관한 중요한 사항을 이해하기 쉽도록 설명하기 위해 작성한 자료입니다. 자세한 내용은 「카카오뱅크 정기예금 특약」, 「거치식예금 약관」, 「예금거래기본약관」, 「전자금융거래 기본약관」, 「카카오뱅크 모바일뱅킹서비스 이용약관」 을 확인해주시기 바랍니다. 상품과 관련하여 이해하기 어려운 부분이 있으시면 고객센터로 문의하여 주시기 바라며, 향후 설명을 이해했다고 서명하신 이후에는 해당 내용과 관련된 권리구제가 어려울 수 있습니다. 상품개요 • 자유롭게 기간을 정하고, 일정한 금액을 한번에 예치하여 목돈을 굴리는 상품 • 급하게 돈이 필요한 경우 해지 없이도 가입금액 중 일부를 출금할 수 있고, 자동해지, 자동연장 등 만기도 자동으로 관리 가능 상품 주요내용 (2026.09.23. 현재 기준, 세금공제 전)가입대상 만14세 이상의 실명의 내국인\n가입기간 1개월 이상 36개월 이하 (월, 일단위로 지정 가능)\n가입금액 100만원 이상\n기본금리 (연 %)\n가입일 또는 최종 자동연장일 당시 고시한 이 상품의 계약기간별 기본금리 적용 ※ 아래 기본금리는 조회기준일 현재 적용되는 금리로서 변동될 수 있음\n계약기간 기본금리\n1개월 이상 3개월 미만 3.00\n3개월 이상6개월 미만 3.40\n6개월 이상12개월 미만 3.50\n12 개월 이상 24개월 미만 3.70\n24개월 이상 36개월 미만 3.10\n36개월 3.10\n이자계산방법\n신규 시 예치한 가입금액에 대해 예치한 기간만큼 약정된 금리를 적용하여 이자 지급\n준법감시인 심의필 26-1711 (2026.09.23.~2028.09.22.)",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 상품설명서",
+            "document_date": "2026-09-23",
+            "page": 2,
+            "doc_id": "9a2ba590b526bcf0",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:2:0",
+            "content_sha256": "b51e980286f047da388bda6fbc775eaf60af15ebf5595b4a84bc504a1ab12bb8"
+          }
+        },
+        {
+          "text": "미만 3.50\n12개월 이상 24개월 미만 3.70\n24개월 이상 36개월 미만 3.10\n36개월 3.10\n금리쿠폰 금리쿠폰 사용 시 해당 금리쿠폰에 명시된 조건에 따라 추가적인 우대금리 제공 ※ 금리쿠폰의 우대금리 및 사용, 제공기간 등과 같은 세부사항은 발급된 금리쿠폰의 상세정보를 통해 확인 가능 ※ 단, 금리쿠폰 우대금리는 만기 해지한 경우에만 제공\n만기 시 자동해지 가능 만기일에 자동으로 해지되어 고객 명의의 당행 입출금이자유로운예금에 입금 만기 시 자동연장 가능 처음 계약한 기간과 동일하게 만기를 최대 5회까지 연장 가능 긴급출금 (부분해지) 가능 만기일 전에 납입금액 중 일부를 최대 2회까지 출금 가능 예금자보호 보호 원금과 이자 포함 1억원까지 상품 유의사항 ※ 자세한 사항은 상품설명서(전체)를 반드시 확인하시고 궁금하신 부분은 고객센터로 문의하시기 바랍니다. 중도해지 만기일 전에 중도에 해지하는 경우 기본금리보다 낮은 중도해지금리가 적용 (최저 연 0.1%) 만기 후 해지 만기일 이후에 해지하는 경우 만기일로부터 만기 후 금리가 적용 (만기까지는 약정금리 적용) ※ 계좌통합관리서비스 이용 시 불필요한 계좌를 정리할 수 있으며, 휴면계좌통합조회서비스 이용 시 휴면계좌 현황을 파악할 수 있습니다. ※ 본 상품은 카카오뱅크 수신사업팀에서 개발 및 관리하는 상품입니다. 본 상품에 대해 문의사항 또는 민원 상담이 필요한 경우 고객센터(☎1599-3333) 또는 인터넷홈페이지 (www.kakaobank.com)를 통해 문의해주시기 바랍니다. 또한 본 상품에 대해 분쟁이 발생한 경우에는 금융감독원(국번없이 1332) 또는 e-금융민원센터(https://www.fcsc.kr)등에 도움을 요청할 수 있습니다.\n준법감시인 심의필 26-1711 (2026.09.23.~2028.09.22.)",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 상품설명서",
+            "document_date": "2026-09-23",
+            "page": 1,
+            "doc_id": "9a2ba590b526bcf0",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:1",
+            "content_sha256": "b51e980286f047da388bda6fbc775eaf60af15ebf5595b4a84bc504a1ab12bb8"
+          }
+        },
+        {
+          "text": "만기 후 금리 (연 %)\n가입일 또는 최종 자동연장일 당시 고시한 이 상품의 만기 후 금리 적용 ※ 만기 후 경과기간 구간별로 만기 후 금리는 차등 적용됨 만기 후 경과기간 만기 후 금리\n만기 후 1개월 이내 가입(또는 자동연장)시점 기본금리 x 50%\n만기 후 1개월 초과 3개월 이내 가입(또는 자동연장)시점 기본금리 x 30%\n만기 후 3개월 초과 0.20 상품 주요기능\n긴급출금 (부분해지)\n만기일 전에 해지하지 않고 일부 금액만 출금 가능 • 신청기간 : 가입일(또는 자동연장일)로부터 만기일 전일까지 • 출금횟수 : 계약기간 중 최대2회 (만기 자동연장 시 연장된 계약기간마다 최대 2회) • 출금조건 : 출금 후 잔액이 100만원 이상인 경우만 가능 • 적용금리 : 출금금액에 대해 이 예금의 중도해지금리 적용\n만기 시 직접해지 만기일에 고객이 직접 해지 • 신청기간: 가입일(또는 자동연장일)로부터 만기일 전일까지 • 유의사항: 질권, 압류 등 사고신고된 계좌는 해지 불가\n만기 시 자동해지 만기일에 자동으로 해지되어 고객 명의의 당행 입출금이자유로운예금에 입금 • 신청기간: 가입일(또는 자동연장일)로부터 만기일 전일까지 • 유의사항: 질권, 압류 등 사고신고된 계좌 및 외국인, 비거주자인 경우 자동해지 불가\n만기 시 자동연장 만기일에 만기 해지 원리금을 재예치하여 처음 계약한 기간과 동일하게 만기를 최대 5회까지 연장 • 신청기간 : 가입일(또는 자동연장일)로부터 만기일 전일까지 • 적용금리 : 자동연장일 당시 이 상품의 계약기간별 기본금리 적용 • 유의사항 : 질권, 압류 등 사고신고된 계좌, 비과세종합저축 가입계좌 및 외국인, 비거주자인 경우 자동연장 불가 상품 기타내용 예금과목 정기예금\n이자지급방법 만기일시지급식 (원금과 이자를 만기일에 한꺼번에 지급하는 방식) ※ 중도해지 또는 만기 후 해지 시에도 해지일에 원금과 이자가 한꺼번에 지급됨",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 상품설명서",
+            "document_date": "2026-09-23",
+            "page": 4,
+            "doc_id": "9a2ba590b526bcf0",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:4:0",
+            "content_sha256": "b51e980286f047da388bda6fbc775eaf60af15ebf5595b4a84bc504a1ab12bb8"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "number": 2,
+          "text": "1. 압류, 사고신고, 질권설정 등 법적 지급제한이 등록되어 있는 경우 (단, 카카오뱅크를 질권자로 하는 질권이 설정되어 있는 경우 제외) 2. 외국인, 비거주자에 해당하는 경우 제10조 긴급출금 이 예금의 긴급출금은 가입일(또는 자동연장일)로부터 만기일 전일까지 최대 2 회까지 가능합니다. 다만, 긴급출금 후 최소 유지금액은 100 만원 이상이어야 하며 긴급출금 된 금액에 대해서는 중도해지금리를 적용합니다. 제11조 중도해지금리 만기일 전에 해지를 요청하는 경우 가입일(또는 자동연장일)로부터 해지일 전일까지의 기간에 대하여 가입일(또는 자동연장일) 당시 모바일앱 및 인터넷홈페이지에 게시한 기간별 중도해지금리를 적용합니다. 제12조 만기후금리 만기일 이후 해지를 요청하는 경우 만기일로부터 해지일 전일까지의 기간에 대하여 가입일(또는 자동연장일) 당시 모바일앱 및 인터넷홈페이지에 게시한 기간별 만기후금리를 적용합니다. 제13조 제한사항 이 예금은 양도에 의한 명의변경은 불가하나, 상속에 의한 명의변경은 가능합니다. 다만, 상속에 의한 명의변경은 상속인이 카카오뱅크의 계좌를 보유한 경우에 한하여 가능합니다. 부 칙 (2017. 5. 25.) 제 1 조 시행일 이 약관은 2017년 5월 25일부터 시행합니다. 부 칙 (2018. 7. 3.) 제 1조 시행일 이 약관은 2018년 8월 6일부터 시행합니다. 부 칙 (2024. 9. 10.) 제 1조 시행일 이 약관은 2024년 9월 10일부터 시행합니다. 이 약관의 개정된 내용은 기존 가입고객에게도 적용됩니다. 부 칙 (2024. 10. 17.) 제 1조 시행일 이 약관은 2024년 10월 17일부터 시행합니다. 이 약관의 개정된 내용은 시행일 이후 가입한 고객에 한하여 적용됩니다. 부 칙 (2026. 9. 23.) 제 1조 시행일 이 약관은 2026년 9월 23일부터 시행합니다. 이 약관의 개정된 내용은 기존 가입고객에게도 적용됩니다.",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 특약",
+            "document_date": "2026-09-23",
+            "page": 2,
+            "doc_id": "81e7308963ce449c",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:2:0",
+            "content_sha256": "eef22e1f045c3c286dcf3fca2dcc156bd1e0bac9458be56b9a59ba357de192cc"
+          }
+        },
+        {
+          "number": 7,
+          "text": "만기 후 금리 (연 %)\n가입일 또는 최종 자동연장일 당시 고시한 이 상품의 만기 후 금리 적용 ※ 만기 후 경과기간 구간별로 만기 후 금리는 차등 적용됨 만기 후 경과기간 만기 후 금리\n만기 후 1개월 이내 가입(또는 자동연장)시점 기본금리 x 50%\n만기 후 1개월 초과 3개월 이내 가입(또는 자동연장)시점 기본금리 x 30%\n만기 후 3개월 초과 0.20 상품 주요기능\n긴급출금 (부분해지)\n만기일 전에 해지하지 않고 일부 금액만 출금 가능 • 신청기간 : 가입일(또는 자동연장일)로부터 만기일 전일까지 • 출금횟수 : 계약기간 중 최대2회 (만기 자동연장 시 연장된 계약기간마다 최대 2회) • 출금조건 : 출금 후 잔액이 100만원 이상인 경우만 가능 • 적용금리 : 출금금액에 대해 이 예금의 중도해지금리 적용\n만기 시 직접해지 만기일에 고객이 직접 해지 • 신청기간: 가입일(또는 자동연장일)로부터 만기일 전일까지 • 유의사항: 질권, 압류 등 사고신고된 계좌는 해지 불가\n만기 시 자동해지 만기일에 자동으로 해지되어 고객 명의의 당행 입출금이자유로운예금에 입금 • 신청기간: 가입일(또는 자동연장일)로부터 만기일 전일까지 • 유의사항: 질권, 압류 등 사고신고된 계좌 및 외국인, 비거주자인 경우 자동해지 불가\n만기 시 자동연장 만기일에 만기 해지 원리금을 재예치하여 처음 계약한 기간과 동일하게 만기를 최대 5회까지 연장 • 신청기간 : 가입일(또는 자동연장일)로부터 만기일 전일까지 • 적용금리 : 자동연장일 당시 이 상품의 계약기간별 기본금리 적용 • 유의사항 : 질권, 압류 등 사고신고된 계좌, 비과세종합저축 가입계좌 및 외국인, 비거주자인 경우 자동연장 불가 상품 기타내용 예금과목 정기예금\n이자지급방법 만기일시지급식 (원금과 이자를 만기일에 한꺼번에 지급하는 방식) ※ 중도해지 또는 만기 후 해지 시에도 해지일에 원금과 이자가 한꺼번에 지급됨",
+          "metadata": {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "product_type": "deposit",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "dcls_month": "202610",
+            "source_type": "official_pdf",
+            "source_name": "주식회사 카카오뱅크 공식 문서",
+            "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+            "collected_at": "2026-10-22T12:17:05+09:00",
+            "document_title": "카카오뱅크 정기예금 상품설명서",
+            "document_date": "2026-09-23",
+            "page": 4,
+            "doc_id": "9a2ba590b526bcf0",
+            "chunk_id": "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:4:0",
+            "content_sha256": "b51e980286f047da388bda6fbc775eaf60af15ebf5595b4a84bc504a1ab12bb8"
+          }
+        }
+      ],
+      "invalid_citations": [],
+      "retrieval_info": {
+        "version": "official-rag-v2",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0015130"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0015130:10-01-20-388-0002"
+          ],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "bank_name": "주식회사 카카오뱅크",
+            "product_name": "카카오뱅크 정기예금",
+            "join_way": "스마트폰",
+            "status": "needs_confirmation",
+            "matched": [],
+            "pending": [
+              "만 나이 확인 필요: 만 14세 이상의 실명의 개인"
+            ],
+            "distance": 0.7489410042762756,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다.",
+        "document_retrieval_strategy": "semantic-bm25-rrf",
+        "document_reports": [
+          {
+            "product_id": "deposit:0015130:10-01-20-388-0002",
+            "query_plan": {
+              "prompt_version": "document-queries-v1",
+              "product_id": "deposit:0015130:10-01-20-388-0002",
+              "bank_name": "주식회사 카카오뱅크",
+              "product_name": "카카오뱅크 정기예금",
+              "question": "카카오뱅크 정기예금의 긴급출금은 몇 회까지 가능하고 출금 후 잔액은 얼마 이상이어야 해?",
+              "queries": [
+                {
+                  "purpose": "product",
+                  "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 상품설명서"
+                },
+                {
+                  "purpose": "question",
+                  "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 긴급출금 횟수"
+                },
+                {
+                  "purpose": "question",
+                  "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 긴급출금 후 잔액 최소 금액"
+                },
+                {
+                  "purpose": "question",
+                  "query": "주식회사 카카오뱅크 카카오뱅크 정기예금 중도인출(긴급출금) 안내 약관"
+                }
+              ]
+            },
+            "selection": {
+              "prompt_version": "document-selection-v1",
+              "product_id": "deposit:0015130:10-01-20-388-0002",
+              "question": "카카오뱅크 정기예금의 긴급출금은 몇 회까지 가능하고 출금 후 잔액은 얼마 이상이어야 해?",
+              "source_mode": "registered_catalog",
+              "candidate_count": 5,
+              "selected_count": 2,
+              "decisions": [
+                {
+                  "candidate_id": "C01",
+                  "title": "카카오뱅크 정기예금 상품설명서",
+                  "url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+                  "snippet": "정기예금의 상품설명서. 중도해지금리 표, 금리쿠폰, 긴급출금과 만기 처리 조항을 포함함.",
+                  "version_note": "2026.09.23 기준 문서. 현재 적용 여부는 가입 시점 조건과 함께 확인.",
+                  "document_date": "2026-09-23",
+                  "is_official": true,
+                  "required_product_document": true,
+                  "llm_selected": true,
+                  "selected": true,
+                  "selection_rule": "required_product_document",
+                  "reason": "선택 상품(카카오뱅크 정기예금)의 공식 상품설명서이며, 긴급출금 및 출금 후 잔액 등 관련 조항을 포함한다고 명시되어 required_product_document 문서로 필수 수집 대상임."
+                },
+                {
+                  "candidate_id": "C02",
+                  "title": "카카오뱅크 정기예금 특약",
+                  "url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+                  "snippet": "동일 상품의 특약. 금리 적용, 금리쿠폰, 긴급출금, 중도해지와 만기 후 금리의 적용 기준을 다룸.",
+                  "version_note": "2026.09.23 시행 문서. 세부 금리 숫자는 가입 당시 고시 기준 확인.",
+                  "document_date": "2026-09-23",
+                  "is_official": true,
+                  "required_product_document": true,
+                  "llm_selected": true,
+                  "selected": true,
+                  "selection_rule": "required_product_document",
+                  "reason": "선택 상품과 동일한 카카오뱅크 정기예금의 공식 특약 문서로, 긴급출금과 관련 세부 기준을 다룬다고 설명됨. required_product_document이어서 항상 포함."
+                },
+                {
+                  "candidate_id": "C05",
+                  "title": "의외로 헷갈리는 사람이 많아요! 예금과 적금 - 카카오뱅크 공식 블로그",
+                  "url": "https://blog.kakaobank.com/posts/life-time-deposit-savings",
+                  "snippet": "예금과 적금의 개념, 입출금 방식, 이자 산정 구조를 설명하는 일반 금융교육 글. 특정 정기예금의 중도해지 약관은 아님.",
+                  "version_note": "개정 시점 미확인",
+                  "document_date": "미확인",
+                  "is_official": true,
+                  "required_product_document": false,
+                  "llm_selected": false,
+                  "selected": false,
+                  "selection_rule": "prompt2",
+                  "reason": "예금/적금의 일반 개념 설명(교육 글)이며 특정 정기예금의 긴급출금 횟수·출금 후 잔액 요건 같은 약관 조항 확인에 직접적이지 않음. 정기예금 공식 약관 문서도 아님."
+                },
+                {
+                  "candidate_id": "C03",
+                  "title": "카카오뱅크 자유적금 공식 상품 안내",
+                  "url": "https://www.kakaobank.com/products/savings",
+                  "snippet": "자유적금의 자동이체 우대, 금리와 중도해지 안내. 정기예금과는 다른 상품.",
+                  "version_note": "개정 시점 미확인",
+                  "document_date": "미확인",
+                  "is_official": true,
+                  "required_product_document": false,
+                  "llm_selected": false,
+                  "selected": false,
+                  "selection_rule": "prompt2",
+                  "reason": "자유적금 안내로 선택 상품(카카오뱅크 정기예금)과 다른 상품이어서 긴급출금 횟수·잔액 요건을 확인하기에 부적절함."
+                },
+                {
+                  "candidate_id": "C04",
+                  "title": "제주은행, 선이자 지급식 스마일드림 정기예금 출시",
+                  "url": "https://www.ceoscoredaily.com/page/view/2023121214180350342",
+                  "snippet": "제주은행 스마일드림 정기예금을 소개하는 출시 기사. 선택한 은행과 상품이 모두 다름.",
+                  "version_note": "2023년 출시 기사.",
+                  "document_date": "미확인",
+                  "is_official": false,
+                  "required_product_document": false,
+                  "llm_selected": false,
+                  "selected": false,
+                  "selection_rule": "outside_official_sources",
+                  "reason": "카카오뱅크 정기예금이 아닌 제주은행 정기예금 출시 기사로 is_official=false이며 선택 상품과 은행/상품이 달라 관련성 없음."
+                }
+              ],
+              "selected_documents": [
+                {
+                  "candidate_id": "C01",
+                  "title": "카카오뱅크 정기예금 상품설명서",
+                  "url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+                  "snippet": "정기예금의 상품설명서. 중도해지금리 표, 금리쿠폰, 긴급출금과 만기 처리 조항을 포함함.",
+                  "version_note": "2026.09.23 기준 문서. 현재 적용 여부는 가입 시점 조건과 함께 확인.",
+                  "document_date": "2026-09-23",
+                  "is_official": true,
+                  "required_product_document": true,
+                  "llm_selected": true,
+                  "selected": true,
+                  "selection_rule": "required_product_document",
+                  "reason": "선택 상품(카카오뱅크 정기예금)의 공식 상품설명서이며, 긴급출금 및 출금 후 잔액 등 관련 조항을 포함한다고 명시되어 required_product_document 문서로 필수 수집 대상임."
+                },
+                {
+                  "candidate_id": "C02",
+                  "title": "카카오뱅크 정기예금 특약",
+                  "url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+                  "snippet": "동일 상품의 특약. 금리 적용, 금리쿠폰, 긴급출금, 중도해지와 만기 후 금리의 적용 기준을 다룸.",
+                  "version_note": "2026.09.23 시행 문서. 세부 금리 숫자는 가입 당시 고시 기준 확인.",
+                  "document_date": "2026-09-23",
+                  "is_official": true,
+                  "required_product_document": true,
+                  "llm_selected": true,
+                  "selected": true,
+                  "selection_rule": "required_product_document",
+                  "reason": "선택 상품과 동일한 카카오뱅크 정기예금의 공식 특약 문서로, 긴급출금과 관련 세부 기준을 다룬다고 설명됨. required_product_document이어서 항상 포함."
+                }
+              ],
+              "body_collection_completed": false,
+              "indexing_completed": false
+            },
+            "chunk_ids": [
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:0",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:1:1",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:2:0",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:3:0",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:4:0",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:5:0",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:5:1",
+              "deposit:0015130:10-01-20-388-0002:9a2ba590b526bcf0:b51e980286f0:f1410c75cad3:5:2",
+              "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:1:0",
+              "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:1:1",
+              "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:2:0",
+              "deposit:0015130:10-01-20-388-0002:81e7308963ce449c:eef22e1f045c:f1410c75cad3:2:1"
+            ],
+            "documents": [
+              {
+                "title": "카카오뱅크 정기예금 상품설명서",
+                "source_url": "https://og.kakaobank.io/download/64bc719e-8b3f-4ee3-82db-954e12dbba12",
+                "page_count": 5,
+                "chunk_count": 8,
+                "body_cache_hit": true,
+                "document_date": "2026-09-23",
+                "collected_at": "2026-10-22T12:17:05+09:00"
+              },
+              {
+                "title": "카카오뱅크 정기예금 특약",
+                "source_url": "https://og.kakaobank.io/download/afb08260-928f-442e-a98b-058271bc2b8d",
+                "page_count": 2,
+                "chunk_count": 4,
+                "body_cache_hit": true,
+                "document_date": "2026-09-23",
+                "collected_at": "2026-10-22T12:17:05+09:00"
+              }
+            ],
+            "warnings": [],
+            "cache_hit": true,
+            "source_mode": "registered_catalog",
+            "live_search_performed": false,
+            "candidate_search": {
+              "provider": "registered_catalog",
+              "queries": [
+                "주식회사 카카오뱅크 카카오뱅크 정기예금 상품설명서",
+                "주식회사 카카오뱅크 카카오뱅크 정기예금 긴급출금 횟수",
+                "주식회사 카카오뱅크 카카오뱅크 정기예금 긴급출금 후 잔액 최소 금액",
+                "주식회사 카카오뱅크 카카오뱅크 정기예금 중도인출(긴급출금) 안내 약관"
+              ],
+              "cache_hit": false,
+              "live_search_performed": false,
+              "warnings": [],
+              "candidate_count": 5
+            },
+            "required_documents_completed": true,
+            "body_collection_completed": true,
+            "indexing_completed": true
+          }
+        ],
+        "source_warnings": [],
+        "official_document_count": 2,
+        "indexed_chunk_count": 12,
+        "retrieved_document_chunks": 6,
+        "merged_evidence_count": 7,
+        "deduplicated_chunks": 0,
+        "document_config": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "top_k": 6,
+          "max_products": 3,
+          "request_timeout": 15,
+          "max_download_bytes": 10000000,
+          "request_interval_seconds": 0.5
+        },
+        "registered_source_mode": true
+      },
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": "text-embedding-3-small",
+        "top_k": 6,
+        "system_prompt_sha256": "4cf8c03465f7ba8f4bff75665bf1638d0dd938ac303bd4dc8c2a5c50caaa845a",
+        "data_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+        "source_collected_at": "2026-10-22T15:15:05+09:00",
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": "official-rag-v2",
+        "collections": [
+          "product_meta",
+          "product_docs"
+        ]
+      },
+      "metrics": {
+        "preparation_ms": 0.001900014467537403,
+        "elapsed_ms": 1956.1158999567851,
+        "retrieval_ms": 569.2867999896407,
+        "generation_ms": 1386.6567000513896,
+        "input_tokens": 5028,
+        "output_tokens": 103,
+        "total_tokens": 5131
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:50:57+09:00",
+      "fact_checks": [
+        {
+          "name": "최대 2회",
+          "passed": true
+        },
+        {
+          "name": "100만원 이상",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "b946ed9cb27f4884a7651130656574e0",
+      "experiment_id": "438a5ac17f774272ae62d92256ff5bcf",
+      "batch_id": "438a5ac17f774272ae62d92256ff5bcf",
+      "started_at": "2026-10-22T15:50:57+09:00",
+      "mode": "official_rag",
+      "mode_name": "C · 공식 문서 RAG",
+      "question": "제주은행 스마일드림 정기예금의 중도해지 이율을 알려줘. 만기 후 이율과 구분해 줘.",
+      "case_id": "A05",
+      "status": "success",
+      "answer": "제주은행 **스마일드림 정기예금(개인/선이자지급식)**의 **중도해지 이율**은 제공된 공시자료에서 **확인되지 않습니다**. [근거 1]\n\n대신, 같은 자료에서 **만기 후 이자율**은 아래와 같이 확인됩니다. [근거 1]\n\n- **만기 후 1개월 이내**: (일반) 정기예금 **기본이자율의 50%** (단, **최저금리 0.1%**) [근거 1]  \n- **만기 후 1개월 초과 3개월 이내**: (일반) 정기예금 **기본이자율의 25%** (단, **최저금리 0.1%**) [근거 1]  \n- **만기 후 3개월 초과**: **0.1%** [근거 1]  \n\n원하시면, 추가로 **중도해지 이율이 공시된 항목(중도해지 시 적용이자율 표/조항)**이 있는 다른 공시 문서를 확인해드릴 수 있어요. 현재는 자료 범위 내에 중도해지 조건이 나타나지 않습니다. [근거 1]",
+      "documents": [
+        {
+          "text": "금융회사: 제주은행\n상품명: 스마일드림 \n정기예금\n(개인/선이자\n지급식)\n상품유형: 정기예금\n공시월: 202610\n가입방법: 영업점,스마트폰\n가입대상: 실명의\n개인 및 \n개인사업자\n우대조건: -아래의 우대요건 충족시 최고0.3% 추가우대(신규시제공)\n①김만덕나눔적금 보유 또는 김만적 나눔적금 만기 해지고객 0.2%우대(가입시제공)\n②예금가입시 탐나는전 체크카드 보유고객 0.1%우대(가입시제공)\n(단, 이벤트시 영업점,디지털채널에 고시한 우대금리를 추가 적용할 수 있음)\n기타 유의사항: 가입금액 : 1백만원 이상\n만기 후 이자율: - 만기후 1개월 이내 : (일반)정기예금 기본이자율의 50%\n(단, 최저금리 0.1%)\n- 만기후 1개월 초과 3개월 이내 : (일반)정기예금 기본이자율의 25%\n(단, 최저금리 0.1%)\n- 만기후 3개월 초과 : 0.1%\n기간별 공시금리:\n- 3개월 / 단리 / 기본금리 1.7% / 최고금리 2.55%\n- 6개월 / 단리 / 기본금리 1.8% / 최고금리 2.8%\n- 12개월 / 단리 / 기본금리 1.9% / 최고금리 2.85%",
+          "metadata": {
+            "product_id": "deposit:0010020:101272000058",
+            "product_type": "deposit",
+            "bank_name": "제주은행",
+            "product_name": "스마일드림 \n정기예금\n(개인/선이자\n지급식)",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "text": "금융회사: 제주은행\n상품명: 스마일드림 \n정기예금\n(개인/선이자\n지급식)\n상품유형: 정기예금\n공시월: 202610\n가입방법: 영업점,스마트폰\n가입대상: 실명의\n개인 및 \n개인사업자\n우대조건: -아래의 우대요건 충족시 최고0.3% 추가우대(신규시제공)\n①김만덕나눔적금 보유 또는 김만적 나눔적금 만기 해지고객 0.2%우대(가입시제공)\n②예금가입시 탐나는전 체크카드 보유고객 0.1%우대(가입시제공)\n(단, 이벤트시 영업점,디지털채널에 고시한 우대금리를 추가 적용할 수 있음)\n기타 유의사항: 가입금액 : 1백만원 이상\n만기 후 이자율: - 만기후 1개월 이내 : (일반)정기예금 기본이자율의 50%\n(단, 최저금리 0.1%)\n- 만기후 1개월 초과 3개월 이내 : (일반)정기예금 기본이자율의 25%\n(단, 최저금리 0.1%)\n- 만기후 3개월 초과 : 0.1%\n기간별 공시금리:\n- 3개월 / 단리 / 기본금리 1.7% / 최고금리 2.55%\n- 6개월 / 단리 / 기본금리 1.8% / 최고금리 2.8%\n- 12개월 / 단리 / 기본금리 1.9% / 최고금리 2.85%",
+          "metadata": {
+            "product_id": "deposit:0010020:101272000058",
+            "product_type": "deposit",
+            "bank_name": "제주은행",
+            "product_name": "스마일드림 \n정기예금\n(개인/선이자\n지급식)",
+            "dcls_month": "202610",
+            "source_type": "fss_api",
+            "source_name": "금융감독원 금융상품한눈에",
+            "source_url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "collected_at": "2026-10-22T15:15:05+09:00",
+            "document_title": null,
+            "document_date": null,
+            "page": null,
+            "doc_id": null,
+            "chunk_id": null,
+            "content_sha256": null
+          }
+        }
+      ],
+      "invalid_citations": [],
+      "retrieval_info": {
+        "version": "official-rag-v2",
+        "filters": {
+          "financial_group": null,
+          "bank_ids": [
+            "0010020"
+          ],
+          "excluded_bank_ids": [],
+          "product_ids": [
+            "deposit:0010020:101272000058"
+          ],
+          "months": [],
+          "channels": [],
+          "interest_type": null,
+          "equal_rates": false,
+          "age": null,
+          "gender": null,
+          "employment": null,
+          "audience_only": null,
+          "bonus_topics": [],
+          "include_unknown": true,
+          "block_reason": null,
+          "warnings": []
+        },
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "rank": 1,
+            "product_id": "deposit:0010020:101272000058",
+            "bank_name": "제주은행",
+            "product_name": "스마일드림 정기예금 (개인/선이자 지급식)",
+            "join_way": "영업점,스마트폰",
+            "status": "passes_known_conditions",
+            "matched": [],
+            "pending": [],
+            "distance": 0.8676586151123047,
+            "bonus_relevance": 0
+          }
+        ],
+        "excluded_by_eligibility": [],
+        "selected_count": 1,
+        "notice": "공시자료에 명시된 조건의 검토이며 최종 가입 가능 여부·적용금리를 확정하지 않습니다. 요청한 우대항목을 모두 명시한 상품만 찾으며, 실제 충족 여부·중복 적용·합산 한도는 별도 확인이 필요합니다.",
+        "document_retrieval_strategy": "semantic-bm25-rrf",
+        "document_reports": [],
+        "source_warnings": [
+          "스마일드림 \n정기예금\n(개인/선이자\n지급식): 등록된 추가 공식 문서가 없어 금감원 공시정보만 확인했습니다."
+        ],
+        "official_document_count": 0,
+        "indexed_chunk_count": 0,
+        "retrieved_document_chunks": 0,
+        "merged_evidence_count": 1,
+        "deduplicated_chunks": 0,
+        "document_config": {
+          "chunk_size": 1000,
+          "chunk_overlap": 200,
+          "top_k": 6,
+          "max_products": 3,
+          "request_timeout": 15,
+          "max_download_bytes": 10000000,
+          "request_interval_seconds": 0.5
+        },
+        "registered_source_mode": true
+      },
+      "config": {
+        "provider": "SSAFY GMS",
+        "chat_model": "gpt-5.4-nano",
+        "embedding_model": "text-embedding-3-small",
+        "top_k": 6,
+        "system_prompt_sha256": "4cf8c03465f7ba8f4bff75665bf1638d0dd938ac303bd4dc8c2a5c50caaa845a",
+        "data_sha256": "de703cef51440d2d7eca55e4de32052ebddb6e0f9bd72a24fb174928d284dc65",
+        "source_collected_at": "2026-10-22T15:15:05+09:00",
+        "conversation_history_used": false,
+        "requested_filters": {},
+        "user_selected_conditions": {},
+        "retrieval_strategy": "official-rag-v2",
+        "collections": [
+          "product_meta",
+          "product_docs"
+        ]
+      },
+      "metrics": {
+        "preparation_ms": 0.00409991480410099,
+        "elapsed_ms": 2990.1021000696346,
+        "retrieval_ms": 244.93839999195188,
+        "generation_ms": 2745.077900006436,
+        "input_tokens": 1333,
+        "output_tokens": 290,
+        "total_tokens": 1623
+      },
+      "observed_models": [
+        "gpt-5.4-nano-2026-03-17"
+      ],
+      "error": null,
+      "finished_at": "2026-10-22T15:51:00+09:00",
+      "fact_checks": [
+        {
+          "name": "자료 없음 설명",
+          "passed": true
+        },
+        {
+          "name": "만기 후 구분",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "limitation": "문구·수치 체크는 사실 정확도 전체가 아니며 인용의 함의까지 검증하지 않는다."
+}
