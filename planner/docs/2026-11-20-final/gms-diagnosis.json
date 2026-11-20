@@ -1,0 +1,454 @@
+{
+  "data_source": "고정 검증 상품과 실제 GMS 모델",
+  "result": {
+    "run_id": "93e22956383a4904bde5c4358c87de29",
+    "answer": "영업점 → 스마트폰 → 인터넷 조회 · 12개월 · 세전 연 기본금리 기준\n필요 기본금리는 연 9.0% 이상입니다. 개인별 우대금리는 확정할 수 없습니다.\n재계획 상한 2회에 도달했습니다.\n금감원 공시월 202610 · 요청일의 확정 금리를 확인할 수 없어 제공된 최신 공시를 사용했습니다.\n요청한 채널·기간·금액 조건으로 비교할 상품이 없습니다.\n금감원 공시를 비교한 결과입니다. 금융 전문가의 조언을 대신하지 않습니다.",
+    "mode": "GMS",
+    "conditions": {
+      "product_type": "deposit",
+      "channels": [
+        "영업점",
+        "스마트폰",
+        "인터넷"
+      ],
+      "min_rate": 9.0
+    },
+    "accepted": [],
+    "excluded": [
+      {
+        "product": "후보 1개",
+        "reason": "requested_channel_unconfirmed"
+      },
+      {
+        "product": "검증상품 A",
+        "reason": "기본금리 2.0%가 요청 하한 9.0% 미만"
+      },
+      {
+        "product": "검증상품 B",
+        "reason": "기본금리 4.0%가 요청 하한 9.0% 미만"
+      },
+      {
+        "product": "검증상품 A",
+        "reason": "기본금리 2.0%가 요청 하한 9.0% 미만"
+      }
+    ],
+    "errors": [
+      {
+        "tool": "search_products",
+        "code": "NO_DATA",
+        "message": "요청한 채널·기간·금액 조건으로 비교할 상품이 없습니다."
+      }
+    ],
+    "basis": {
+      "source": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+      "requested_on": "2026-11-20",
+      "queried_on": "2026-11-20",
+      "disclosure_months": [
+        "202610"
+      ],
+      "is_estimate": true,
+      "note": "요청일의 확정 금리를 확인할 수 없어 제공된 최신 공시를 사용했습니다."
+    },
+    "companies": [],
+    "events": [
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:32.959+09:00",
+        "stage": "analyze"
+      },
+      {
+        "kind": "decision",
+        "at": "2026-11-20T11:12:34.200+09:00",
+        "intent": "compare",
+        "mode": "GMS",
+        "reason": "금감원 12개월 예금 비교 요청. 기본금리 하한 9% 이상, 가입 경로는 영업점 우선이며 대안으로 스마트폰 또는 인터넷 허용.",
+        "conditions": {
+          "product_type": "deposit",
+          "channels": [
+            "영업점",
+            "스마트폰",
+            "인터넷"
+          ],
+          "min_rate": 9.0
+        }
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:34.220+09:00",
+        "stage": "analyze"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:34.228+09:00",
+        "stage": "plan"
+      },
+      {
+        "kind": "plan",
+        "at": "2026-11-20T11:12:34.235+09:00",
+        "tools": [
+          "search_products",
+          "get_product_detail"
+        ],
+        "attempt": 1
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:34.244+09:00",
+        "stage": "plan"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:34.253+09:00",
+        "stage": "execute"
+      },
+      {
+        "kind": "tool.request",
+        "at": "2026-11-20T11:12:34.260+09:00",
+        "tool": "search_products",
+        "args": {
+          "channel": "영업점",
+          "product_type": "deposit"
+        }
+      },
+      {
+        "kind": "tool.response",
+        "at": "2026-11-20T11:12:34.268+09:00",
+        "tool": "search_products",
+        "ok": false,
+        "code": "NO_DATA",
+        "elapsed_ms": 0,
+        "result": {
+          "code": "NO_DATA",
+          "message": "요청한 채널·기간·금액 조건으로 비교할 상품이 없습니다."
+        }
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:34.275+09:00",
+        "stage": "execute"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:34.283+09:00",
+        "stage": "judge"
+      },
+      {
+        "kind": "constraint.result",
+        "at": "2026-11-20T11:12:34.293+09:00",
+        "channel": "영업점",
+        "accepted": 0,
+        "excluded": 0,
+        "reason": "충족 후보가 0개로 목표 1개에 미달해 다음 가입 경로를 조회합니다.",
+        "last_exclusions": []
+      },
+      {
+        "kind": "replan",
+        "at": "2026-11-20T11:12:34.300+09:00",
+        "reason": "충족 후보가 0개로 목표 1개에 미달해 다음 가입 경로를 조회합니다.",
+        "channel": "스마트폰"
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:34.308+09:00",
+        "stage": "judge"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:34.316+09:00",
+        "stage": "plan"
+      },
+      {
+        "kind": "plan",
+        "at": "2026-11-20T11:12:34.323+09:00",
+        "tools": [
+          "search_products",
+          "get_product_detail"
+        ],
+        "attempt": 2
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:34.332+09:00",
+        "stage": "plan"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:34.341+09:00",
+        "stage": "execute"
+      },
+      {
+        "kind": "tool.request",
+        "at": "2026-11-20T11:12:34.347+09:00",
+        "tool": "search_products",
+        "args": {
+          "channel": "스마트폰",
+          "product_type": "deposit"
+        }
+      },
+      {
+        "kind": "tool.response",
+        "at": "2026-11-20T11:12:34.353+09:00",
+        "tool": "search_products",
+        "ok": true,
+        "code": null,
+        "elapsed_ms": 0,
+        "result": {
+          "candidates": [
+            "A"
+          ],
+          "matching_count": 1,
+          "basis": {
+            "source": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "requested_on": "2026-11-20",
+            "queried_on": "2026-11-20",
+            "disclosure_months": [
+              "202610"
+            ],
+            "is_estimate": true,
+            "note": "요청일의 확정 금리를 확인할 수 없어 제공된 최신 공시를 사용했습니다."
+          }
+        }
+      },
+      {
+        "kind": "tool.request",
+        "at": "2026-11-20T11:12:34.362+09:00",
+        "tool": "get_product_detail",
+        "args": {
+          "product_type": "deposit",
+          "company_code": "0000001",
+          "product_code": "A"
+        }
+      },
+      {
+        "kind": "tool.response",
+        "at": "2026-11-20T11:12:34.368+09:00",
+        "tool": "get_product_detail",
+        "ok": true,
+        "code": null,
+        "elapsed_ms": 0,
+        "result": {
+          "product_code": "A",
+          "term_status": "12개월 옵션 공시",
+          "rate_status": "기본금리 공시",
+          "options": [
+            {
+              "interest_type": null,
+              "saving_method": null,
+              "base_rate": 2.0,
+              "max_preferential_rate": null,
+              "amount_check": {
+                "amount_krw": null,
+                "minimum_krw": 10000,
+                "maximum_krw": 100000000,
+                "status": "not_requested"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:34.377+09:00",
+        "stage": "execute"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:34.384+09:00",
+        "stage": "judge"
+      },
+      {
+        "kind": "constraint.result",
+        "at": "2026-11-20T11:12:34.390+09:00",
+        "channel": "스마트폰",
+        "accepted": 0,
+        "excluded": 2,
+        "reason": "충족 후보가 0개로 목표 1개에 미달해 다음 가입 경로를 조회합니다.",
+        "last_exclusions": [
+          {
+            "product": "후보 1개",
+            "reason": "requested_channel_unconfirmed"
+          },
+          {
+            "product": "검증상품 A",
+            "reason": "기본금리 2.0%가 요청 하한 9.0% 미만"
+          }
+        ]
+      },
+      {
+        "kind": "replan",
+        "at": "2026-11-20T11:12:34.399+09:00",
+        "reason": "충족 후보가 0개로 목표 1개에 미달해 다음 가입 경로를 조회합니다.",
+        "channel": "인터넷"
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:34.405+09:00",
+        "stage": "judge"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:34.413+09:00",
+        "stage": "plan"
+      },
+      {
+        "kind": "plan",
+        "at": "2026-11-20T11:12:34.420+09:00",
+        "tools": [
+          "search_products",
+          "get_product_detail"
+        ],
+        "attempt": 3
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:34.427+09:00",
+        "stage": "plan"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:34.435+09:00",
+        "stage": "execute"
+      },
+      {
+        "kind": "tool.request",
+        "at": "2026-11-20T11:12:34.443+09:00",
+        "tool": "search_products",
+        "args": {
+          "channel": "인터넷",
+          "product_type": "deposit"
+        }
+      },
+      {
+        "kind": "tool.response",
+        "at": "2026-11-20T11:12:34.450+09:00",
+        "tool": "search_products",
+        "ok": true,
+        "code": null,
+        "elapsed_ms": 0,
+        "result": {
+          "candidates": [
+            "B",
+            "A"
+          ],
+          "matching_count": 2,
+          "basis": {
+            "source": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "requested_on": "2026-11-20",
+            "queried_on": "2026-11-20",
+            "disclosure_months": [
+              "202610"
+            ],
+            "is_estimate": true,
+            "note": "요청일의 확정 금리를 확인할 수 없어 제공된 최신 공시를 사용했습니다."
+          }
+        }
+      },
+      {
+        "kind": "tool.request",
+        "at": "2026-11-20T11:12:34.457+09:00",
+        "tool": "get_product_detail",
+        "args": {
+          "product_type": "deposit",
+          "company_code": "0000001",
+          "product_code": "B"
+        }
+      },
+      {
+        "kind": "tool.response",
+        "at": "2026-11-20T11:12:34.465+09:00",
+        "tool": "get_product_detail",
+        "ok": true,
+        "code": null,
+        "elapsed_ms": 0,
+        "result": {
+          "product_code": "B",
+          "term_status": "12개월 옵션 공시",
+          "rate_status": "기본금리 공시",
+          "options": [
+            {
+              "interest_type": null,
+              "saving_method": null,
+              "base_rate": 4.0,
+              "max_preferential_rate": null,
+              "amount_check": {
+                "amount_krw": null,
+                "minimum_krw": 10000,
+                "maximum_krw": 100000000,
+                "status": "not_requested"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "kind": "cache.hit",
+        "at": "2026-11-20T11:12:34.473+09:00",
+        "tool": "get_product_detail",
+        "args": {
+          "product_type": "deposit",
+          "company_code": "0000001",
+          "product_code": "A"
+        }
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:34.480+09:00",
+        "stage": "execute"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:34.488+09:00",
+        "stage": "judge"
+      },
+      {
+        "kind": "constraint.result",
+        "at": "2026-11-20T11:12:34.495+09:00",
+        "channel": "인터넷",
+        "accepted": 0,
+        "excluded": 4,
+        "reason": "재계획 상한 2회에 도달했습니다.",
+        "last_exclusions": [
+          {
+            "product": "검증상품 B",
+            "reason": "기본금리 4.0%가 요청 하한 9.0% 미만"
+          },
+          {
+            "product": "검증상품 A",
+            "reason": "기본금리 2.0%가 요청 하한 9.0% 미만"
+          }
+        ]
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:34.505+09:00",
+        "stage": "judge"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:34.514+09:00",
+        "stage": "respond"
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:34.521+09:00",
+        "stage": "respond"
+      },
+      {
+        "kind": "evaluation",
+        "at": "2026-11-20T11:12:36.390+09:00",
+        "status": "이상",
+        "reasons": [
+          "재계획 2회 이상"
+        ],
+        "diagnosis": "로그상 원인은 모든 가입 경로에서 충족 후보가 0개였던 것으로, 주된 이유는 검증상품들의 기본금리(2.0%, 4.0%)가 요청 하한 9.0%에 미달했기 때문이며, 이로 인해 재계획이 반복되어 상한 2회에 도달했습니다."
+      }
+    ],
+    "evaluation": {
+      "status": "이상",
+      "reasons": [
+        "재계획 2회 이상"
+      ],
+      "diagnosis": "로그상 원인은 모든 가입 경로에서 충족 후보가 0개였던 것으로, 주된 이유는 검증상품들의 기본금리(2.0%, 4.0%)가 요청 하한 9.0%에 미달했기 때문이며, 이로 인해 재계획이 반복되어 상한 2회에 도달했습니다."
+    }
+  }
+}

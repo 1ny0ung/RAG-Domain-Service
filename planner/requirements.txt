@@ -1,0 +1,13 @@
+requests==2.34.2
+python-dotenv==1.2.3
+fastapi==0.141.1
+uvicorn[standard]==0.52.4
+pydantic==2.13.5
+langgraph==1.2.10
+langchain-openai==1.4.3
+langchain-core==1.6.0
+langsmith==0.10.17
+openai==2.54.0
+typing-extensions==4.16.0
+httpx==0.28.1
+fastapi-offline==1.7.7

@@ -1,0 +1,497 @@
+{
+  "message": "스마트폰 12개월 예금에 300만원을 넣고 싶어. 은행 연락처도 알려 줘.",
+  "elapsed_seconds": 2.75,
+  "result": {
+    "run_id": "f9245157da4f40ed8801acf353636692",
+    "answer": "스마트폰 조회 · 12개월 · 세전 연 기본금리 기준\n수협은행 · 헤이(Hey)정기예금 · 3.91% · 스마트폰 가입\n토스뱅크 주식회사 · 토스뱅크 원하는 날 만기되는 정기예금 · 3.8% · 스마트폰 가입\n12개월 납입 원금 3,000,000원. 금액 조건은 공시 최저·최고 한도와 비교했습니다.\n금감원 공시월 202610 · 요청일의 확정 금리를 확인할 수 없어 제공된 최신 공시를 사용했습니다.\n금감원 공시를 비교한 결과입니다. 금융 전문가의 조언을 대신하지 않습니다.",
+    "mode": "GMS",
+    "conditions": {
+      "product_type": "deposit",
+      "channels": [
+        "스마트폰"
+      ],
+      "amount_krw": 3000000,
+      "months": 12,
+      "contacts": true
+    },
+    "accepted": [
+      {
+        "company_code": "0014807",
+        "product_code": "10120114700011",
+        "company_name": "수협은행",
+        "product_name": "헤이(Hey)정기예금",
+        "disclosure_month": "202610",
+        "interest_type": "단리",
+        "saving_method": null,
+        "base_rate": 3.91,
+        "max_preferential_rate": 3.91,
+        "amount_check": {
+          "amount_krw": 3000000,
+          "minimum_krw": 100000,
+          "maximum_krw": 1000000000,
+          "status": "within_disclosed_bounds"
+        },
+        "join_way": "인터넷,스마트폰",
+        "join_member": "실명의 개인",
+        "product_type": "deposit",
+        "company": {
+          "company_code": "0014807",
+          "company_name": "수협은행",
+          "homepage": "http://www.suhyup-bank.com",
+          "call_center": "15881515",
+          "disclosure_month": "202610"
+        },
+        "matched_channel": "스마트폰",
+        "preferential_conditions": "없음"
+      },
+      {
+        "company_code": "0017801",
+        "product_code": "1001202002014",
+        "company_name": "토스뱅크 주식회사",
+        "product_name": "토스뱅크 원하는 날 만기되는 정기예금",
+        "disclosure_month": "202610",
+        "interest_type": "단리",
+        "saving_method": null,
+        "base_rate": 3.8,
+        "max_preferential_rate": 3.8,
+        "amount_check": {
+          "amount_krw": 3000000,
+          "minimum_krw": 1000000,
+          "maximum_krw": 1000000000,
+          "status": "within_disclosed_bounds"
+        },
+        "join_way": "스마트폰",
+        "join_member": "토스뱅크 통장 또는 토스뱅크 서브 통장을 보유한 실명의 개인",
+        "product_type": "deposit",
+        "company": {
+          "company_code": "0017801",
+          "company_name": "토스뱅크 주식회사",
+          "homepage": "https://www.tossbank.com/product-service/savings/account",
+          "call_center": "16617654",
+          "disclosure_month": "202610"
+        },
+        "matched_channel": "스마트폰",
+        "preferential_conditions": "우대조건 없음"
+      }
+    ],
+    "excluded": [
+      {
+        "product": "WON플러스예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "e-그린세이브예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "iM함께예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "iM스마트예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "더(The) 특판 정기예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "더(The) 레벨업 정기예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "스마트모아Dream정기예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "굿스타트예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "제주Dream 정기예금 (개인/만기 지급식)",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "J정기예금 (만기지급식)",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "스마일드림 정기예금 (개인/선이자 지급식)",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "JB 다이렉트예금통장 (만기일시지급식)",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "JB 123 정기예금 (만기일시지급식)",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "내맘 쏙 정기예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "JB 다이렉트(자유만기) 예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "The든든예금(시즌2)",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "The파트너예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "IBK평생한가족통장(실세금리정기예금)",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "IBK더굴리기통장(실세금리정기예금)",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "IBK굴리기통장(정기예금)",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "KDB 정기예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "KB Star 정기예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "쏠편한 정기예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "NH왈츠회전예금 II",
+        "reason": "회전주기 공시로 12개월 가입기간 확인 필요 · 요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "NH내가Green초록세상예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "NH올원e예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "NH고향사랑기부예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "하나의정기예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "내맘대로 이자받는 정기예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "코드K 정기예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "카카오뱅크 정기예금",
+        "reason": "요청 금액의 최저·최고 범위 확인 필요"
+      },
+      {
+        "product": "후보 1개",
+        "reason": "requested_channel_unconfirmed"
+      },
+      {
+        "product": "후보 1개",
+        "reason": "outside_amount_bounds"
+      }
+    ],
+    "errors": [],
+    "basis": {
+      "source": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+      "requested_on": "2026-11-20",
+      "queried_on": "2026-11-20",
+      "disclosure_months": [
+        "202610"
+      ],
+      "is_estimate": true,
+      "note": "요청일의 확정 금리를 확인할 수 없어 제공된 최신 공시를 사용했습니다."
+    },
+    "companies": [],
+    "events": [
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:24.487+09:00",
+        "stage": "analyze"
+      },
+      {
+        "kind": "decision",
+        "at": "2026-11-20T11:12:25.778+09:00",
+        "intent": "compare",
+        "mode": "GMS",
+        "reason": "스마트폰 가입 경로의 12개월 예금 비교 요청이며 금액 300만원이 명시됨. 은행 연락처 요청도 포함되어 contacts를 true로 표시.",
+        "conditions": {
+          "product_type": "deposit",
+          "channels": [
+            "스마트폰"
+          ],
+          "amount_krw": 3000000,
+          "months": 12,
+          "contacts": true
+        }
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:25.788+09:00",
+        "stage": "analyze"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:25.799+09:00",
+        "stage": "plan"
+      },
+      {
+        "kind": "plan",
+        "at": "2026-11-20T11:12:25.807+09:00",
+        "tools": [
+          "search_products",
+          "get_product_detail",
+          "search_financial_companies"
+        ],
+        "attempt": 1
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:25.813+09:00",
+        "stage": "plan"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:25.821+09:00",
+        "stage": "execute"
+      },
+      {
+        "kind": "tool.request",
+        "at": "2026-11-20T11:12:25.829+09:00",
+        "tool": "search_products",
+        "args": {
+          "channel": "스마트폰",
+          "product_type": "deposit",
+          "amount_krw": 3000000
+        }
+      },
+      {
+        "kind": "tool.response",
+        "at": "2026-11-20T11:12:26.463+09:00",
+        "tool": "search_products",
+        "ok": true,
+        "code": null,
+        "elapsed_ms": 625,
+        "result": {
+          "candidates": [
+            "10120114700011",
+            "1001202002014"
+          ],
+          "matching_count": 7,
+          "basis": {
+            "source": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+            "requested_on": "2026-11-20",
+            "queried_on": "2026-11-20",
+            "disclosure_months": [
+              "202610"
+            ],
+            "is_estimate": true,
+            "note": "요청일의 확정 금리를 확인할 수 없어 제공된 최신 공시를 사용했습니다."
+          }
+        }
+      },
+      {
+        "kind": "tool.request",
+        "at": "2026-11-20T11:12:26.475+09:00",
+        "tool": "get_product_detail",
+        "args": {
+          "product_type": "deposit",
+          "amount_krw": 3000000,
+          "company_code": "0014807",
+          "product_code": "10120114700011"
+        }
+      },
+      {
+        "kind": "tool.response",
+        "at": "2026-11-20T11:12:26.484+09:00",
+        "tool": "get_product_detail",
+        "ok": true,
+        "code": null,
+        "elapsed_ms": 0,
+        "result": {
+          "product_code": "10120114700011",
+          "term_status": "12개월 옵션 공시",
+          "rate_status": "기본금리 공시",
+          "options": [
+            {
+              "interest_type": "단리",
+              "saving_method": null,
+              "base_rate": 3.91,
+              "max_preferential_rate": 3.91,
+              "amount_check": {
+                "amount_krw": 3000000,
+                "minimum_krw": 100000,
+                "maximum_krw": 1000000000,
+                "status": "within_disclosed_bounds"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "kind": "tool.request",
+        "at": "2026-11-20T11:12:26.491+09:00",
+        "tool": "search_financial_companies",
+        "args": {
+          "query": "0014807"
+        }
+      },
+      {
+        "kind": "tool.response",
+        "at": "2026-11-20T11:12:27.061+09:00",
+        "tool": "search_financial_companies",
+        "ok": true,
+        "code": null,
+        "elapsed_ms": 547,
+        "result": {
+          "companies": [
+            {
+              "company_code": "0014807",
+              "company_name": "수협은행",
+              "homepage": "http://www.suhyup-bank.com",
+              "call_center": "15881515",
+              "disclosure_month": "202610"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "tool.request",
+        "at": "2026-11-20T11:12:27.070+09:00",
+        "tool": "get_product_detail",
+        "args": {
+          "product_type": "deposit",
+          "amount_krw": 3000000,
+          "company_code": "0017801",
+          "product_code": "1001202002014"
+        }
+      },
+      {
+        "kind": "tool.response",
+        "at": "2026-11-20T11:12:27.079+09:00",
+        "tool": "get_product_detail",
+        "ok": true,
+        "code": null,
+        "elapsed_ms": 0,
+        "result": {
+          "product_code": "1001202002014",
+          "term_status": "12개월 옵션 공시",
+          "rate_status": "기본금리 공시",
+          "options": [
+            {
+              "interest_type": "단리",
+              "saving_method": null,
+              "base_rate": 3.8,
+              "max_preferential_rate": 3.8,
+              "amount_check": {
+                "amount_krw": 3000000,
+                "minimum_krw": 1000000,
+                "maximum_krw": 1000000000,
+                "status": "within_disclosed_bounds"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "kind": "tool.request",
+        "at": "2026-11-20T11:12:27.086+09:00",
+        "tool": "search_financial_companies",
+        "args": {
+          "query": "0017801"
+        }
+      },
+      {
+        "kind": "tool.response",
+        "at": "2026-11-20T11:12:27.093+09:00",
+        "tool": "search_financial_companies",
+        "ok": true,
+        "code": null,
+        "elapsed_ms": 0,
+        "result": {
+          "companies": [
+            {
+              "company_code": "0017801",
+              "company_name": "토스뱅크 주식회사",
+              "homepage": "https://www.tossbank.com/product-service/savings/account",
+              "call_center": "16617654",
+              "disclosure_month": "202610"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:27.100+09:00",
+        "stage": "execute"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:27.107+09:00",
+        "stage": "judge"
+      },
+      {
+        "kind": "constraint.result",
+        "at": "2026-11-20T11:12:27.114+09:00",
+        "channel": "스마트폰",
+        "accepted": 2,
+        "excluded": 33,
+        "reason": "",
+        "last_exclusions": [
+          {
+            "product": "후보 1개",
+            "reason": "requested_channel_unconfirmed"
+          },
+          {
+            "product": "후보 1개",
+            "reason": "outside_amount_bounds"
+          }
+        ]
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:27.121+09:00",
+        "stage": "judge"
+      },
+      {
+        "kind": "stage.start",
+        "at": "2026-11-20T11:12:27.128+09:00",
+        "stage": "respond"
+      },
+      {
+        "kind": "stage.end",
+        "at": "2026-11-20T11:12:27.136+09:00",
+        "stage": "respond"
+      },
+      {
+        "kind": "evaluation",
+        "at": "2026-11-20T11:12:27.143+09:00",
+        "status": "정상",
+        "reasons": [],
+        "diagnosis": null
+      }
+    ],
+    "evaluation": {
+      "status": "정상",
+      "reasons": [],
+      "diagnosis": null
+    }
+  }
+}

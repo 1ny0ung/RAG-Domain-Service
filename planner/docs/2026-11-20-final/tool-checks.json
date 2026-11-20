@@ -1,0 +1,321 @@
+{
+  "checked_at": "2026-11-20T11:12:11+09:00",
+  "sources": {
+    "deposit": {
+      "url": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+      "provider_code": "000",
+      "rows": 40,
+      "options": 164,
+      "disclosure_months": [
+        "202610"
+      ]
+    },
+    "company": {
+      "url": "https://finlife.fss.or.kr/finlifeapi/companySearch.json",
+      "provider_code": "000",
+      "rows": 17,
+      "options": 289,
+      "disclosure_months": [
+        "202610"
+      ]
+    },
+    "saving": {
+      "url": "https://finlife.fss.or.kr/finlifeapi/savingProductsSearch.json",
+      "provider_code": "000",
+      "rows": 60,
+      "options": 181,
+      "disclosure_months": [
+        "202610"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "tool": "search_products",
+      "case": "정상",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "tool": "get_product_detail",
+      "case": "정상",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "tool": "search_financial_companies",
+      "case": "정상",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "tool": "search_products",
+      "case": "빈 입력",
+      "expected": "BAD_ARGUMENT",
+      "actual": "BAD_ARGUMENT",
+      "passed": true
+    },
+    {
+      "tool": "search_products",
+      "case": "키 누락",
+      "expected": "INVALID_KEY",
+      "actual": "INVALID_KEY",
+      "passed": true
+    },
+    {
+      "tool": "get_product_detail",
+      "case": "빈 입력",
+      "expected": "BAD_ARGUMENT",
+      "actual": "BAD_ARGUMENT",
+      "passed": true
+    },
+    {
+      "tool": "get_product_detail",
+      "case": "키 누락",
+      "expected": "INVALID_KEY",
+      "actual": "INVALID_KEY",
+      "passed": true
+    },
+    {
+      "tool": "search_financial_companies",
+      "case": "빈 입력",
+      "expected": "BAD_ARGUMENT",
+      "actual": "BAD_ARGUMENT",
+      "passed": true
+    },
+    {
+      "tool": "search_financial_companies",
+      "case": "키 누락",
+      "expected": "INVALID_KEY",
+      "actual": "INVALID_KEY",
+      "passed": true
+    },
+    {
+      "tool": "search_financial_companies",
+      "case": "검색 결과 없음",
+      "expected": "NO_DATA",
+      "actual": "NO_DATA",
+      "passed": true
+    },
+    {
+      "tool": "get_product_detail",
+      "case": "없는 상품",
+      "expected": "NOT_FOUND",
+      "actual": "NOT_FOUND",
+      "passed": true
+    }
+  ],
+  "examples": {
+    "목돈 300만 원": {
+      "criteria": {
+        "product_type": "deposit",
+        "months": 12,
+        "channel": "스마트폰",
+        "saving_method": null,
+        "amount_krw": 3000000
+      },
+      "basis": {
+        "source": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+        "requested_on": "2026-11-20",
+        "queried_on": "2026-11-20",
+        "disclosure_months": [
+          "202610"
+        ],
+        "is_estimate": true,
+        "note": "요청일의 확정 금리를 확인할 수 없어 제공된 최신 공시를 사용했습니다."
+      },
+      "candidates": [
+        {
+          "company_code": "0014807",
+          "product_code": "10120114700011",
+          "company_name": "수협은행",
+          "product_name": "헤이(Hey)정기예금",
+          "disclosure_month": "202610",
+          "interest_type": "단리",
+          "saving_method": null,
+          "base_rate": 3.91,
+          "max_preferential_rate": 3.91,
+          "amount_check": {
+            "amount_krw": 3000000,
+            "minimum_krw": 100000,
+            "maximum_krw": 1000000000,
+            "status": "within_disclosed_bounds"
+          },
+          "join_way": "인터넷,스마트폰",
+          "join_member": "실명의 개인"
+        },
+        {
+          "company_code": "0017801",
+          "product_code": "1001202002014",
+          "company_name": "토스뱅크 주식회사",
+          "product_name": "토스뱅크 원하는 날 만기되는 정기예금",
+          "disclosure_month": "202610",
+          "interest_type": "단리",
+          "saving_method": null,
+          "base_rate": 3.8,
+          "max_preferential_rate": 3.8,
+          "amount_check": {
+            "amount_krw": 3000000,
+            "minimum_krw": 1000000,
+            "maximum_krw": 1000000000,
+            "status": "within_disclosed_bounds"
+          },
+          "join_way": "스마트폰",
+          "join_member": "토스뱅크 통장 또는 토스뱅크 서브 통장을 보유한 실명의 개인"
+        }
+      ],
+      "needs_confirmation_count": 31
+    },
+    "월 20만 원 정액적금": {
+      "criteria": {
+        "product_type": "saving",
+        "months": 12,
+        "channel": "스마트폰",
+        "saving_method": "정액적립식",
+        "amount_krw": 200000
+      },
+      "basis": {
+        "source": "https://finlife.fss.or.kr/finlifeapi/savingProductsSearch.json",
+        "requested_on": "2026-11-20",
+        "queried_on": "2026-11-20",
+        "disclosure_months": [
+          "202610"
+        ],
+        "is_estimate": true,
+        "note": "요청일의 확정 금리를 확인할 수 없어 제공된 최신 공시를 사용했습니다."
+      },
+      "candidates": [
+        {
+          "company_code": "0013909",
+          "product_code": "53",
+          "company_name": "주식회사 하나은행",
+          "product_name": "내맘적금",
+          "disclosure_month": "202610",
+          "interest_type": "단리",
+          "saving_method": "정액적립식",
+          "base_rate": 2.3,
+          "max_preferential_rate": 2.8,
+          "amount_check": {
+            "amount_krw": 200000,
+            "minimum_krw": 1000,
+            "maximum_krw": 10000000,
+            "status": "within_disclosed_bounds"
+          },
+          "join_way": "영업점,인터넷,스마트폰,전화(텔레뱅킹)",
+          "join_member": "실명의 개인 또는 개인사업자(1인 다계좌 가능)"
+        },
+        {
+          "company_code": "0010017",
+          "product_code": "01020400490002",
+          "company_name": "부산은행",
+          "product_name": "펫 적금",
+          "disclosure_month": "202610",
+          "interest_type": "단리",
+          "saving_method": "정액적립식",
+          "base_rate": 2.2,
+          "max_preferential_rate": 3.1,
+          "amount_check": {
+            "amount_krw": 200000,
+            "minimum_krw": 10000,
+            "maximum_krw": 500000,
+            "status": "within_disclosed_bounds"
+          },
+          "join_way": "영업점,스마트폰",
+          "join_member": "실명의 개인고객(1인 1계좌)"
+        }
+      ],
+      "needs_confirmation_count": 15
+    },
+    "가입 경로 변경": {
+      "criteria": {
+        "product_type": "deposit",
+        "months": 12,
+        "channel": "인터넷",
+        "saving_method": null,
+        "amount_krw": 3000000
+      },
+      "basis": {
+        "source": "https://finlife.fss.or.kr/finlifeapi/depositProductsSearch.json",
+        "requested_on": "2026-11-20",
+        "queried_on": "2026-11-20",
+        "disclosure_months": [
+          "202610"
+        ],
+        "is_estimate": true,
+        "note": "요청일의 확정 금리를 확인할 수 없어 제공된 최신 공시를 사용했습니다."
+      },
+      "candidates": [
+        {
+          "company_code": "0014807",
+          "product_code": "10120114700011",
+          "company_name": "수협은행",
+          "product_name": "헤이(Hey)정기예금",
+          "disclosure_month": "202610",
+          "interest_type": "단리",
+          "saving_method": null,
+          "base_rate": 3.91,
+          "max_preferential_rate": 3.91,
+          "amount_check": {
+            "amount_krw": 3000000,
+            "minimum_krw": 100000,
+            "maximum_krw": 1000000000,
+            "status": "within_disclosed_bounds"
+          },
+          "join_way": "인터넷,스마트폰",
+          "join_member": "실명의 개인"
+        },
+        {
+          "company_code": "0014807",
+          "product_code": "10120114300011",
+          "company_name": "수협은행",
+          "product_name": "Sh해양플라스틱Zero!예금 (만기일시지급식)",
+          "disclosure_month": "202610",
+          "interest_type": "단리",
+          "saving_method": null,
+          "base_rate": 3.46,
+          "max_preferential_rate": 3.91,
+          "amount_check": {
+            "amount_krw": 3000000,
+            "minimum_krw": 1000000,
+            "maximum_krw": 500000000,
+            "status": "within_disclosed_bounds"
+          },
+          "join_way": "영업점,인터넷,스마트폰",
+          "join_member": "실명의 개인"
+        }
+      ],
+      "needs_confirmation_count": 21
+    }
+  },
+  "detail_example": {
+    "product_name": "JB 다이렉트예금통장 (만기일시지급식)",
+    "disclosure_month": "202610",
+    "options": [
+      {
+        "interest_type": "단리",
+        "saving_method": null,
+        "base_rate": 3.98,
+        "max_preferential_rate": 3.98,
+        "amount_check": {
+          "amount_krw": null,
+          "minimum_krw": null,
+          "maximum_krw": null,
+          "status": "not_requested"
+        }
+      }
+    ]
+  },
+  "company_example": [
+    {
+      "company_code": "0010022",
+      "company_name": "전북은행",
+      "homepage": "https://www.jbbank.co.kr/EFINANCE_MAIN.act",
+      "call_center": "15884477",
+      "disclosure_month": "202610"
+    }
+  ],
+  "passed": true
+}

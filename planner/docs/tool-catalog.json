@@ -1,0 +1,104 @@
+[
+  {
+    "name": "search_products",
+    "description": "예치·납입 방식과 가입 경로에 맞는 은행권 12개월 상품을 기본금리순으로 최대 두 개 찾을 때 사용합니다.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "product_type": {
+          "type": "string",
+          "enum": [
+            "deposit",
+            "saving"
+          ],
+          "description": "목돈 예금 또는 월납 적금"
+        },
+        "channel": {
+          "type": "string",
+          "enum": [
+            "스마트폰",
+            "인터넷",
+            "영업점"
+          ]
+        },
+        "amount_krw": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "예금은 예치액, 적금은 월 납입액(원)"
+        },
+        "requested_on": {
+          "type": "string",
+          "format": "date",
+          "description": "비교 기준 희망일"
+        },
+        "saving_method": {
+          "type": "string",
+          "enum": [
+            "정액적립식",
+            "자유적립식"
+          ]
+        }
+      },
+      "required": [
+        "product_type",
+        "channel"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_product_detail",
+    "description": "선택한 상품의 12개월 금리 유형, 우대조건과 납입 한도를 확인할 때 사용합니다.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "product_type": {
+          "type": "string",
+          "enum": [
+            "deposit",
+            "saving"
+          ],
+          "description": "목돈 예금 또는 월납 적금"
+        },
+        "company_code": {
+          "type": "string"
+        },
+        "product_code": {
+          "type": "string"
+        },
+        "amount_krw": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "예금은 예치액, 적금은 월 납입액(원)"
+        },
+        "requested_on": {
+          "type": "string",
+          "format": "date",
+          "description": "비교 기준 희망일"
+        }
+      },
+      "required": [
+        "product_type",
+        "company_code",
+        "product_code"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_financial_companies",
+    "description": "선택한 금융회사의 공식 홈페이지·콜센터를 코드 또는 회사명으로 찾을 때 사용합니다.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

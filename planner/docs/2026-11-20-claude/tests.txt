@@ -1,0 +1,24 @@
+test_company_search_and_empty (planner.test_tools.DomainTests.test_company_search_and_empty) ... ok
+test_detail_missing_rate_and_rotating_term (planner.test_tools.DomainTests.test_detail_missing_rate_and_rotating_term) ... ok
+test_disclosure_month_and_zero_are_preserved (planner.test_tools.DomainTests.test_disclosure_month_and_zero_are_preserved) ... ok
+test_filter_does_not_relax_channel (planner.test_tools.DomainTests.test_filter_does_not_relax_channel) ... ok
+test_monthly_bounds_and_saving_options (planner.test_tools.DomainTests.test_monthly_bounds_and_saving_options) ... ok
+test_previous_deposit_snapshot (planner.test_tools.DomainTests.test_previous_deposit_snapshot) ... ok
+test_unique_numeric_order_and_missing_rate (planner.test_tools.DomainTests.test_unique_numeric_order_and_missing_rate) ... ok
+test_validation_precedes_network (planner.test_tools.DomainTests.test_validation_precedes_network) ... ok
+test_broken_response (planner.test_tools.TransportTests.test_broken_response) ... ok
+test_failure_codes_and_no_credential_in_message (planner.test_tools.TransportTests.test_failure_codes_and_no_credential_in_message) ... ok
+test_missing_key (planner.test_tools.TransportTests.test_missing_key) ... ok
+test_options_join_across_pages_and_inconsistent_counts_fail (planner.test_tools.TransportTests.test_options_join_across_pages_and_inconsistent_counts_fail) ... ok
+test_anomaly_diagnosis (planner.test_service.ServiceTests.test_anomaly_diagnosis) ... ok
+test_clarify_and_resume (planner.test_service.ServiceTests.test_clarify_and_resume) ... ok
+test_logging_optional (planner.test_service.ServiceTests.test_logging_optional) ... ok
+test_memory_and_logs (planner.test_service.ServiceTests.test_memory_and_logs) ... ok
+test_scenarios (planner.test_service.ServiceTests.test_scenarios) ... ok
+test_schedule (planner.test_service.ServiceTests.test_schedule) ... ok
+test_structured_model_routing (planner.test_service.ServiceTests.test_structured_model_routing) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.373s
+
+OK

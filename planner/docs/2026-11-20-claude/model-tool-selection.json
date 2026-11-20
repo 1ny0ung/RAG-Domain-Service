@@ -1,0 +1,12 @@
+{
+  "model": "claude-haiku-5-5",
+  "input": "우리은행 홈페이지와 대표 전화번호",
+  "calls": [
+    {
+      "name": "search_financial_companies",
+      "args": {
+        "query": "우리은행"
+      }
+    }
+  ]
+}
