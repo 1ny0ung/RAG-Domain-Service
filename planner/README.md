@@ -98,3 +98,5 @@ python -m unittest -v planner.test_tools
 ## 11월 20일 Claude 전환 후 재점검
 
 [필수 기능별 판정과 실행 화면 6장](docs/2026-11-20-claude/report.html) · [수정 전 세 가지 오류의 재현 기록](docs/2026-11-20-claude/challenge.json)
+
+[공식 셀프 체크리스트 작성본](docs/2026-11-20-final/Finlens_셀프체크리스트.xlsx) · [추가 검증 기록](docs/2026-11-20-final/checklist-evidence.json)
